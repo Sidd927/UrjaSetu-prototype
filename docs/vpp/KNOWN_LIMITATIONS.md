@@ -127,3 +127,7 @@ vpp-1.0 without the grid check and were not changed.*
     **Cause, traced:** 16 of the 576 sine and cosine values that describe the time of day differ in their last digit between the two systems. Boosted trees can turn that into another split. With
     the Mac's values put in, all ten match. The typical, favourable and adverse evenings use the linear model, and they and both demonstration manifests match on Linux. The tests that fail are
     `test_the_evenings_left_out_can_be_run_again` and the browser test "a quiet forecast does not promise a quiet evening". Both were left strict.
+
+## Outside the product
+
+The older reliability workbench at `/workbench` has three known faults that can mislead when readings are missing: [`EARLIER_WORK.md`](../EARLIER_WORK.md#known-faults-in-the-reliability-workbench).

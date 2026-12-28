@@ -404,4 +404,4 @@ Technology. None of them has reviewed or endorsed this work.
 **AI assistance.** Software, tests and documents were built with substantial AI coding assistance (Anthropic's Claude, through Claude Code). The team directed,
 reviewed and tested the work and is responsible for every claim.
 
-This is a public release without the earlier development history. What that means: [`ABOUT_THIS_COPY.md`](ABOUT_THIS_COPY.md).
+This is a public release without the earlier commits. What that means: [`ABOUT_THIS_COPY.md`](ABOUT_THIS_COPY.md). How the project developed, by date: [`docs/DEVELOPMENT_HISTORY.md`](docs/DEVELOPMENT_HISTORY.md).

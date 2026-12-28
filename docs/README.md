@@ -38,6 +38,6 @@ Start with the first table. Everything below it is supporting detail. All result
 
 ## Earlier prototypes
 
-The team tested other ideas for the same problem first. [`EARLIER_WORK.md`](EARLIER_WORK.md) sums up each one and how its test ended, and
+[`DEVELOPMENT_HISTORY.md`](DEVELOPMENT_HISTORY.md) tells the story by date. The team tested other ideas for the same problem first. [`EARLIER_WORK.md`](EARLIER_WORK.md) sums up each one and how its test ended, and
 [`EARLIER_PROTOTYPES_GUIDE.md`](EARLIER_PROTOTYPES_GUIDE.md) says how to run them. Their protocols and results are in `prototype/`, `phase3/`, `phase4/`, `phase5/`,
 `provenance/`, `results/` and `workbench/`. None of their figures belongs to the product.

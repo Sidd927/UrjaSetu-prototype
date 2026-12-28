@@ -11,10 +11,23 @@ published results are here, **also where the idea failed**. All of it is simulat
 | Targeted advice and operator support (phase 3) | `src/urjasetu/flex3/` | [Protocol and gate](phase3/02_PROTOCOL_V3_AND_DECISION_GATE.md) | [Results](phase3/03_RESULTS.md). **Every arm failed** |
 | Which transformer to inspect first (phase 4) | `src/urjasetu/flex4/`, `/watchlist` | [Protocol](phase4/02_PROTOCOL_V1.md) | [Results](phase4/06_RESULTS.md). **Claim not supported**: a simple list by event history was the better choice |
 | Which supply problem to look into first (phase 5) | `src/urjasetu/di/`, `/earlywarning` | [Protocol](phase5/05_BASELINES_AND_EVALUATION_PROTOCOL.md) | [Results](phase5/07_RESULTS_AND_DECISION_VALUE.md). **Not shown.** No real data was obtained |
-| Reliability workbench | `src/urjasetu/investigate/`, `/workbench` | None | [Decision](workbench/00_PRODUCT_DECISION.md). It orders cases by event history, because no model did better |
+| Reliability workbench | `src/urjasetu/investigate/`, `/workbench` | None | [Decision](workbench/00_PRODUCT_DECISION.md). It orders cases by event history, because no model did better. **It has [known faults](#known-faults-in-the-reliability-workbench)** |
 | Pipeline for public Pune data | `src/urjasetu/*.py`, `/console/` | None | Runs on synthetic data unless you prepare the public files ([guide](EARLIER_PROTOTYPES_GUIDE.md#real-data-optional)) |
 
 **Do not run a registered test again.** Its seeds were used once. The commands with `holdout` in the name exist so that the published files can be checked against the code.
+
+## Known faults in the reliability workbench
+
+The workbench at `/workbench` (version inv-1.0) is an earlier prototype on made-up data. **It is not part of the product, and no product result uses it.** A review on 26 December 2026
+found three faults. We ran this copy again on 28 December and all three are in it:
+
+1. **The order ignores days without readings.** Places are ranked by a plain count of long interruptions. In the default view, Site 14 has 5 in 18 days with enough readings and ranks below
+   Site 10, which has 7 in 28. For each such day, Site 14 has more.
+2. **A place with many interruptions can be told to wait.** Site 08 has 5 recorded, but too few complete days to be ranked. The first advice is "Wait for more observed days".
+3. **Silence can look like good supply.** A meter that stops for the last 2.9 days, or gives nothing from 18:00 to 22:00 every evening, is shown as "No recent interruption" without a
+   warning about the gap.
+
+Do not use its order to plan visits. The team has a later version that changes these rules. It is not here, because it was not tested together with this release.
 
 How to run them: [`EARLIER_PROTOTYPES_GUIDE.md`](EARLIER_PROTOTYPES_GUIDE.md).
 

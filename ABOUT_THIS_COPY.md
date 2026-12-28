@@ -24,6 +24,7 @@ the working repository the prototype has the tag `urjasetu-vpp-prototype-2026-12
   `docs/EARLIER_PROTOTYPES_GUIDE.md`; `docs/README.md` and `scripts/check_documents.py` are new; the README's pictures in `docs/assets/readme/` are cropped, compressed copies of the
   submission's screenshots. `.github/workflows/ci.yml` was rewritten, `linux-full-suite.yml` is new, and four workflows of finished studies are gone, because they read files that are not
   here. No product code, test, protocol, experiment or result was changed for this.
+- Added after publication, also on 28 December 2026: `docs/DEVELOPMENT_HISTORY.md`, and a note in `docs/EARLIER_WORK.md` on three known faults of the older reliability workbench. Its code was not changed.
 
 **Two tests are known to fail on Linux.** Ten of 200 published evenings come out different there, because the sine and cosine of the two systems
 differ in the last digit. The totals do not change ([limitation 51](docs/vpp/KNOWN_LIMITATIONS.md), where both tests are named). The tests were left strict. On the team's Mac no test fails.

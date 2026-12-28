@@ -22,6 +22,8 @@ Everything here is SYNTHETIC or SIMULATED unless you prepare the public datasets
 - [Layout of the whole repository, file by file](#layout-of-the-whole-repository-file-by-file)
 
 ## Reliability investigation workbench (the product before the virtual power plant; SYNTHETIC fixture)
+**Known faults:** its order and its "No recent interruption" can mislead when readings are missing ([details](EARLIER_WORK.md#known-faults-in-the-reliability-workbench)).
+
 Open `/workbench` after `make serve`. It needs no data download, credentials or network access: the fixture is
 generated in memory from seed 20261224 in the Prayas ESMI v2.0 minute-wise layout (16 SYNTHETIC premises, 35 days,
 2025 dates on purpose). Real ESMI data is listed as `NOT_OBTAINED` and is refused with 409.
