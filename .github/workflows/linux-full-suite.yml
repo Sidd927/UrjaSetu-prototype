@@ -1,0 +1,39 @@
+# The complete, unfiltered test suite on Linux. IT IS EXPECTED TO FAIL, on exactly two tests:
+#   Python   tests/vpp/...::test_the_evenings_left_out_can_be_run_again
+#   Browser  "a quiet forecast does not promise a quiet evening"
+# Ten of the 200 published evenings differ on Linux because 16 of 576 sine and cosine values differ in their last digit.
+# The totals do not change. The tests were left strict on purpose (docs/vpp/KNOWN_LIMITATIONS.md, point 51).
+# Run by hand, so that a known difference does not hide a new one behind a permanently red main workflow (ci.yml).
+name: linux full suite (2 known failures)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  full:
+    name: Every Python and browser test on Linux, nothing left out
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install and build (the documented set-up)
+        run: |
+          make setup PY=python
+          make web-install
+          make build
+          cd web && npx playwright install --with-deps chromium
+      - name: Python tests
+        run: .venv/bin/pytest
+      - name: Browser tests (run even if a Python test failed; the job still ends red)
+        if: success() || failure()
+        working-directory: web
+        run: npx playwright test

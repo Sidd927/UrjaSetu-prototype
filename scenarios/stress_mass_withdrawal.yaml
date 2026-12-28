@@ -1,0 +1,4 @@
+description: >-
+  Stress: participants withdraw mid-event at 10% per active 15-minute block (most events end early by opt-out).
+  Withdrawals must reconnect the home at once and be counted as curtailed, not delivered.
+devices: {midevent_optout_per_block: 0.10}

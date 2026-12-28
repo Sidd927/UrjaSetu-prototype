@@ -1,0 +1,5 @@
+description: >-
+  Stress: operator SOC estimates are biased +15 points high and the fleet is older (mean SOH 0.65).
+  Tests whether reserve protection survives optimistic telemetry.
+fleet: {soh_mean: 0.65}
+faults: {soc_estimate_bias: 0.15}

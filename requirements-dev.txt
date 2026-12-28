@@ -1,0 +1,8 @@
+# Development: the runtime pins plus test and quality tools. `make setup` and CI install this file.
+-r requirements.txt
+pytest==9.2.0
+httpx==0.28.1
+hypothesis==6.170.5
+ruff==0.17.1
+mypy==2.4.0
+types-PyYAML==6.0.12.20260906

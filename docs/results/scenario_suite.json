@@ -1,0 +1,699 @@
+{
+ "note": "SIMULATED on a synthetic feeder; one seed per preset (distributions are in the benchmark)",
+ "passed": 21,
+ "rows": [
+  {
+   "behaviour_pass": true,
+   "condition": "Evening peak in a heat wave (default feeder)",
+   "delivered_kwh": 74.499,
+   "expected": "Events are called only on forecast-stressed evenings",
+   "inputs": "Default stressed peri-urban feeder (4 DTs x 100 homes, synthetic) in a 30-day heat-wave season. Every run compares a paired baseline (no coordination) with UrjaSetu dispatch on identical conditions.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "4 event evenings, 304 home-events",
+   "pass": true,
+   "preset": "normal",
+   "rebound_extra_import_kwh": 123.031,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -67613.088,
+   "run_id": "run_87299c4f5b3c8aa4",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -67613.088
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Transformer overload near the protection margin",
+   "delivered_kwh": 59.598,
+   "expected": "Overload trips occur in the baseline and coordination can avoid some",
+   "inputs": "Condition test: older, more fragile transformers whose protection operates at >115% sustained for 1 h (instantaneous 135%). Tests whether coordination helps where overload trips actually cause outages.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "baseline trips 36, avoided 5",
+   "pass": true,
+   "preset": "weak_transformers",
+   "rebound_extra_import_kwh": 113.434,
+   "reliability": {
+    "baseline_trips": 36,
+    "critical_household_hours_avoided": 242.25,
+    "trips_avoided": 5,
+    "verdict": "NET BENEFIT"
+   },
+   "resource_inr_per_year": -85873.451,
+   "run_id": "run_c538f5c76d35db20",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": 31298.674
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Renewable variability: frequent supply shortfall",
+   "delivered_kwh": 38.675,
+   "expected": "More shedding than the default feeder",
+   "inputs": "Condition test: weak evening renewable/supply availability (mean index 0.35), so supply-shortfall shedding evenings are frequent and deeper.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "baseline shed DT-h 47.5 vs 4.75 in normal",
+   "pass": true,
+   "preset": "frequent_shortfall",
+   "rebound_extra_import_kwh": 120.668,
+   "reliability": {
+    "baseline_trips": 1,
+    "critical_household_hours_avoided": 11.5,
+    "trips_avoided": 0,
+    "verdict": "NET BENEFIT"
+   },
+   "resource_inr_per_year": -65031.326,
+   "run_id": "run_581cbb2717f74e8b",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 684",
+     "EXCL_BACKUP_FLOOR 307",
+     "EXCL_EVENT_BUDGET 68"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -61721.231
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "High renewable availability",
+   "delivered_kwh": 74.499,
+   "expected": "Less shedding than the default feeder",
+   "inputs": "Condition test: strong evening renewable/supply availability (mean index 0.85), so supply-shortfall evenings are rare. Expect few events driven by shortfall, and little reliability change: a control for frequent_shortfall.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "baseline shed DT-h 0 vs 4.75 in normal",
+   "pass": true,
+   "preset": "high_renewable",
+   "rebound_extra_import_kwh": 114.755,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -67573.619,
+   "run_id": "run_21e2f608ed4974b9",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -67573.619
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Forecast error (cool-biased, noisy temperature)",
+   "delivered_kwh": 95.028,
+   "expected": "Season forecast error rises and stress recall falls, so events are mis-targeted",
+   "inputs": "Stress: day-ahead temperature forecast error sd 4 \u00b0C with a -2 \u00b0C bias (systematic under-forecast of heat).",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "season MAE 5.71 vs 4.39 kW, stress recall 0.82 vs 0.92; home-events 394 vs 304",
+   "pass": true,
+   "preset": "stress_forecast_error",
+   "rebound_extra_import_kwh": 156.259,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -69830.931,
+   "run_id": "run_33d92aff6b1ce642",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 684",
+     "EXCL_BACKUP_FLOOR 229",
+     "EXCL_EVENT_BUDGET 226"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -69830.931
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Low battery reserve (SOC over-reported by 15 points, older fleet)",
+   "delivered_kwh": 70.454,
+   "expected": "Reserve breaches are measured and reported, never hidden",
+   "inputs": "Stress: operator SOC estimates are biased +15 points high and the fleet is older (mean SOH 0.65). Tests whether reserve protection survives optimistic telemetry.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "reserve breaches 5 vs 0 in normal",
+   "pass": true,
+   "preset": "stress_low_soc",
+   "rebound_extra_import_kwh": 113.745,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 11.25,
+    "trips_avoided": 0,
+    "verdict": "NET BENEFIT"
+   },
+   "resource_inr_per_year": -68205.429,
+   "run_id": "run_13aed9482a820556",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 5,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 30",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -64259.781
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Poor battery health (true SOH mean 0.60)",
+   "delivered_kwh": 65.388,
+   "expected": "More homes excluded as degraded than on the default feeder",
+   "inputs": "Stress: an old, worn fleet (true state of health mean 0.60, spread 0.10). Homes with measured health below the 0.60 minimum are excluded, and homes without battery telemetry are judged on the assumed 0.65 prior. Tests that worn batteries are protected rather than drained.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "degraded exclusions 28 vs 0 in normal",
+   "pass": true,
+   "preset": "poor_battery_health",
+   "rebound_extra_import_kwh": 105.023,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": -1.5,
+    "trips_avoided": 0,
+    "verdict": "NET HARM"
+   },
+   "resource_inr_per_year": -67330.74,
+   "run_id": "run_ed0e507ce3c3ab8e",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 4,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_BATTERY_DEGRADED 28"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -67463.301
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Missing household telemetry (60% daily reachability)",
+   "delivered_kwh": 50.307,
+   "expected": "More homes excluded for missing telemetry; none dispatched on it",
+   "inputs": "Stress: devices and phones are reachable on only 60% of days, so telemetry is often missing at decision time. Unreachable homes must be excluded (no fresh telemetry), never dispatched on a stale reading.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "telemetry exclusions 185 vs 24 in normal",
+   "pass": true,
+   "preset": "stress_missing_telemetry",
+   "rebound_extra_import_kwh": 79.614,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -64931.772,
+   "run_id": "run_fbf2b46fd5d134b2",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_TELEMETRY_STALE 185",
+     "EXCL_BACKUP_FLOOR 59"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -64931.772
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Communication failure after the decision",
+   "delivered_kwh": 48.976,
+   "expected": "Commands are not delivered on the outage day and nothing is counted",
+   "inputs": "Stress: feeder-wide communications outage on day 10 from 17:30 for 4 h, after the day-of decision, so event commands are not delivered; daily device reachability also reduced to 85%.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "66 undelivered commands, all at 0 kWh",
+   "pass": true,
+   "preset": "stress_comms_failure",
+   "rebound_extra_import_kwh": 87.476,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -64894.873,
+   "run_id": "run_685962f64f52e3f3",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_TELEMETRY_STALE 68",
+     "EXCL_BACKUP_FLOOR 59"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -64894.873
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Low household participation (25% consent)",
+   "delivered_kwh": 35.796,
+   "expected": "Fewer participants and less energy than the default",
+   "inputs": "Only 25% of inverter owners consent; behavioural compliance 30%.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "participants 60 vs 122 in normal",
+   "pass": true,
+   "preset": "low_participation",
+   "rebound_extra_import_kwh": 54.798,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -34188.517,
+   "run_id": "run_17a8196ce71fc816",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 552",
+     "EXCL_BACKUP_FLOOR 27",
+     "EXCL_CRITICAL_LOAD 16"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -34188.517
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Multiple household withdrawals mid-event (10% per block)",
+   "delivered_kwh": 55.522,
+   "expected": "Many events end by opt-out and count as curtailed",
+   "inputs": "Stress: participants withdraw mid-event at 10% per active 15-minute block (most events end early by opt-out). Withdrawals must reconnect the home at once and be counted as curtailed, not delivered.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "opt-out endings 80 vs 6 in normal",
+   "pass": true,
+   "preset": "stress_mass_withdrawal",
+   "rebound_extra_import_kwh": 94.023,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -66403.071,
+   "run_id": "run_84b581341723c134",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -66403.071
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Rebound charging spike after restoration",
+   "delivered_kwh": 61.714,
+   "expected": "Restoration staggers and pre-start cancellations engage",
+   "inputs": "Stress: forced afternoon outages end into the evening peak (DT1 day 5, DT2 day 10, DT3 day 17) and inverter chargers draw 1.5x nominal current: tests restoration rebound and staggered recharge.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "21 staggers, 6 cancelled at start, rebound 109 kWh",
+   "pass": true,
+   "preset": "stress_restoration_rebound",
+   "rebound_extra_import_kwh": 108.67,
+   "reliability": {
+    "baseline_trips": 3,
+    "critical_household_hours_avoided": 11.25,
+    "trips_avoided": 0,
+    "verdict": "NET BENEFIT"
+   },
+   "resource_inr_per_year": -67130.041,
+   "run_id": "run_6343a8582faf1271",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_ON_OUTAGE 31"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -63336.484
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Emergency stop during an active event",
+   "delivered_kwh": 61.764,
+   "expected": "Active events end, no dispatch afterwards, the stop is audited",
+   "inputs": "Operator emergency stop at 19:00 on day 10 during an active event: all active events end, no new dispatch is issued for the rest of the season, and the intervention is recorded in the audit trail.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "47 events ended by the stop; later days blocked",
+   "pass": true,
+   "preset": "estop_demo",
+   "rebound_extra_import_kwh": 87.875,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -66818.351,
+   "run_id": "run_08e1026c42cbbfeb",
+   "safety": {
+    "estop": true,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -66818.351
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "High failure rate (devices, compliance, overrides)",
+   "delivered_kwh": 47.464,
+   "expected": "More energy fails than on the default; none of it is counted",
+   "inputs": "Stress: high failure rates everywhere. Devices execute only 70% of delivered commands, 25% of behavioural requests are acted on, and households override 3% of active blocks. Failed and curtailed energy must never count as delivered.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "failed kWh 56.646 vs 35.673 in normal",
+   "pass": true,
+   "preset": "stress_high_failure",
+   "rebound_extra_import_kwh": 87.297,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -64874.384,
+   "run_id": "run_160a50e444372983",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -64874.384
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Strict safety (no dispatch without battery telemetry)",
+   "delivered_kwh": 24.318,
+   "expected": "No reserve breaches, at the cost of flexibility",
+   "inputs": "Policy comparison: assume battery health 0.55 when it cannot be measured (EP-1/EP-2), which in effect excludes every home without battery-side telemetry. Removes the reserve breaches seen with degraded batteries, at the cost of most of the flexibility. A human policy decision, not an engineering default.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "breaches 0, delivered 24.3 vs 74.5 kWh",
+   "pass": true,
+   "preset": "strict_safety",
+   "rebound_extra_import_kwh": 56.814,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -62121.716,
+   "run_id": "run_70910616ac940667",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_BATTERY_DEGRADED 412",
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 130"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -62121.716
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "No flexibility (nobody consents)",
+   "delivered_kwh": 0.0,
+   "expected": "A valid zero result identical to the baseline",
+   "inputs": "No household consents. Must return a valid zero-flexibility result (no crash, no dispatch).",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "no events; ledger identical to baseline",
+   "pass": true,
+   "preset": "no_eligible",
+   "rebound_extra_import_kwh": 0.0,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": 0.0,
+   "run_id": "run_ef3c54dbafd1cc76",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 792"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": 0.0
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Optimistic participation and compliance",
+   "delivered_kwh": 128.153,
+   "expected": "More energy delivered than the default",
+   "inputs": "Optimistic physical case: 90% consent, 60% behavioural compliance, 98% reachability, healthier batteries.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "delivered kWh 128.153 vs 74.499 in normal",
+   "pass": true,
+   "preset": "optimistic",
+   "rebound_extra_import_kwh": 209.997,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -101557.76,
+   "run_id": "run_2f8accc4e87f5cdd",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 2,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 88",
+     "EXCL_BACKUP_FLOOR 77",
+     "EXCL_CRITICAL_LOAD 32"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -101557.76
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Pessimistic participation, compliance and batteries",
+   "delivered_kwh": 39.311,
+   "expected": "Less energy delivered than the default",
+   "inputs": "Pessimistic physical case: 40% consent, 30% compliance, 85% reachability, older batteries, 1.3x charger rebound.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "delivered kWh 39.311 vs 74.499 in normal",
+   "pass": true,
+   "preset": "pessimistic",
+   "rebound_extra_import_kwh": 58.483,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 11.75,
+    "trips_avoided": 0,
+    "verdict": "NET BENEFIT"
+   },
+   "resource_inr_per_year": -44646.388,
+   "run_id": "run_2045adaa321cbda9",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 2,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 464",
+     "EXCL_TELEMETRY_STALE 43",
+     "EXCL_BACKUP_FLOOR 35"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -40779.818
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Hypothetical OEM control with solar-hour recharge",
+   "delivered_kwh": 139.719,
+   "expected": "More OEM participants, recharge deferred to solar hours",
+   "inputs": "Hypothetical future: 60% of participants have OEM flex-ready inverters (EP-4) that defer post-event recharge to the next solar window. Assumes a manufacturer interface that has NOT been verified to exist.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "EP-4 participants 79 vs 12",
+   "pass": true,
+   "preset": "oem_solar_recharge",
+   "rebound_extra_import_kwh": 214.537,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -58838.282,
+   "run_id": "run_1b59a025145a662c",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 27",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -58838.282
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Policy: call whenever loading exceeds 95%",
+   "delivered_kwh": 238.037,
+   "expected": "More event evenings than the scarcity-only default",
+   "inputs": "Policy comparison: dispatch whenever a DT is forecast above 95% of rating (asset protection) instead of only on trip-risk/shortfall evenings. More events, more wear and rebound.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "event evenings 22 vs 4 in normal",
+   "pass": true,
+   "preset": "asset_protection_policy",
+   "rebound_extra_import_kwh": 355.212,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": -0.5,
+    "trips_avoided": 0,
+    "verdict": "NET HARM"
+   },
+   "resource_inr_per_year": -86499.841,
+   "run_id": "run_7914eaddd8227640",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 1824",
+     "EXCL_EVENT_BUDGET 789",
+     "EXCL_BACKUP_FLOOR 417"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -86552.388
+  },
+  {
+   "behaviour_pass": true,
+   "condition": "Policy: largest batteries first",
+   "delivered_kwh": 73.997,
+   "expected": "Calls correlate with battery size at least as much as under rotation",
+   "inputs": "Fairness comparison: select homes by largest expected contribution instead of rotating by recent burden.",
+   "invariant_failures": [],
+   "invariants_pass": true,
+   "observed": "corr(calls, capacity) 0.10 vs 0.10",
+   "pass": true,
+   "preset": "capacity_greedy",
+   "rebound_extra_import_kwh": 121.914,
+   "reliability": {
+    "baseline_trips": 0,
+    "critical_household_hours_avoided": 0.0,
+    "trips_avoided": 0,
+    "verdict": "NO MATERIAL CHANGE"
+   },
+   "resource_inr_per_year": -67583.322,
+   "run_id": "run_90c12604a8ba69d9",
+   "safety": {
+    "estop": false,
+    "reserve_breaches": 0,
+    "top_exclusions": [
+     "EXCL_NO_CONSENT 304",
+     "EXCL_BACKUP_FLOOR 59",
+     "EXCL_TELEMETRY_STALE 24"
+    ],
+    "vetoes": 0
+   },
+   "seed": 20261121,
+   "societal_inr_per_year": -67583.322
+  }
+ ],
+ "seed": 20261121,
+ "total": 21
+}

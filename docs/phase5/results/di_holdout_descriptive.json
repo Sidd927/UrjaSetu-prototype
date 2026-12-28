@@ -1,0 +1,3251 @@
+{
+ "label": "SYNTHETIC - DESCRIPTIVE, computed after the protocol-v5 Track S holdout; never a gate",
+ "note": "Gate verdicts are in gate.json and di_holdout_summary.json. Intervals: seed_boot, B = 2000, own labels",
+ "purpose": "holdout-descriptive",
+ "source": {
+  "file_check": "manifest SHA-256 verified",
+  "git": {
+   "git_commit": "31b21e6f4fe587e0b0ffa8fcf8950fbc5ac2c414",
+   "git_dirty": false,
+   "git_dirty_files_sha256": null
+  },
+  "manifest_sha256": "1b7240006e989c40fbfe633e283f72007410450f8276dae0da77ef44e42c59ad",
+  "run_dir": "runs/di/20261223T213342Z-dcad7b09",
+  "script": "scripts/di_describe_holdout.py",
+  "script_sha256": "24ea3f2d53d684c03cddc5e4c883871e91e31823b20519a02078e98d141cfa36"
+ },
+ "types": {
+  "G": {
+   "abstention": {
+    "calibration_degraded_weeks": 0.040913,
+    "defer_to_history_weeks": 0.266673,
+    "eligible_share": 0.719783,
+    "out_of_range_share_picks": 0.179813,
+    "out_of_range_share_q": 0.053451,
+    "quiet_share": 0.222036,
+    "wide_band_share_picks": 0.246368,
+    "wide_band_share_q": 0.055689
+   },
+   "exclusion_rates": {
+    "INCOMPLETE": 0.103723,
+    "MAPPING_UNCERTAIN": 0.097083,
+    "ROSTER_PATTERN": 0.101971,
+    "SHORT_HISTORY": 0.045162,
+    "STALE": 0.092036
+   },
+   "full_list_p_at_k": {
+    "Full": 0.947662,
+    "G-LR": 0.529833,
+    "H*": 0.93929,
+    "H-LR": 0.940947,
+    "H28": 0.903172,
+    "H7": 0.899408,
+    "H84": 0.931897,
+    "HG-LR": 0.9425,
+    "HS-LR": 0.948227,
+    "Hall28": 0.89344,
+    "Hrec": 0.826198,
+    "M": 0.948544,
+    "MG": 0.947054,
+    "Oracle": 1.0,
+    "R": 0.358707,
+    "S": 0.880242,
+    "V-LR": 0.721192,
+    "Vrule": 0.636505
+   },
+   "h_star_choice_new": {
+    "H-LR": 5,
+    "H84": 3,
+    "Hall28": 6,
+    "Hrec": 1
+   },
+   "intervals": {
+    "HLR_minus_Hstar": {
+     "hi": 0.017896,
+     "lo": -0.003033,
+     "mean": 0.006266
+    },
+    "K10%_M_minus_Hstar": {
+     "hi": 0.03081,
+     "lo": 0.015185,
+     "mean": 0.023167
+    },
+    "K2.5%_M_minus_Hstar": {
+     "hi": 0.102396,
+     "lo": 0.057902,
+     "mean": 0.079117
+    },
+    "MG_minus_M": {
+     "hi": 0.006884,
+     "lo": -0.006419,
+     "mean": 0.000281
+    },
+    "M_minus_HLR": {
+     "hi": 0.059068,
+     "lo": 0.030307,
+     "mean": 0.044848
+    },
+    "M_minus_Hstar": {
+     "hi": 0.067458,
+     "lo": 0.036042,
+     "mean": 0.051114
+    },
+    "allhours_Mall_minus_Hstar_all": {
+     "hi": 0.033158,
+     "lo": 0.002615,
+     "mean": 0.015405
+    },
+    "bss_M": {
+     "hi": 0.082624,
+     "lo": 0.060344,
+     "mean": 0.071439
+    },
+    "evening_minus_allhours": {
+     "hi": 0.056787,
+     "lo": 0.01238,
+     "mean": 0.03571
+    },
+    "false_alerts_M_minus_Hstar": {
+     "hi": -0.548354,
+     "lo": -1.131235,
+     "mean": -0.841027
+    },
+    "full_list_M_minus_Hstar": {
+     "hi": 0.015604,
+     "lo": 0.003173,
+     "mean": 0.009253
+    },
+    "severe_recall_M_minus_Hstar": {
+     "hi": 0.156086,
+     "lo": 0.040954,
+     "mean": 0.099014
+    },
+    "system_minus_Hstar": {
+     "hi": 0.055501,
+     "lo": 0.024017,
+     "mean": 0.03913
+    }
+   },
+   "mean_standardised_coefficients": {
+    "H-LR|new": {
+     "h_all28": 0.232967,
+     "h_all7": 0.074931,
+     "h_all84": 0.235557,
+     "h_ev84": 0.057123,
+     "h_evmin84": -0.056167,
+     "lh_rec": -0.169838
+    },
+    "MG|new": {
+     "g_expo84": 0.097279,
+     "g_int": -0.076024,
+     "g_stress7": 0.01029,
+     "h_all28": 0.178489,
+     "h_all7": 0.017046,
+     "h_all84": 0.336174,
+     "h_ev84": 0.10537,
+     "h_evmin84": -0.065657,
+     "lh_rec": -0.198341,
+     "v_brief7": 0.083014,
+     "v_brief_d": 0.002405,
+     "v_drop": -0.34255,
+     "v_low7": -0.008796,
+     "v_low_d": 0.090277
+    },
+    "M|new": {
+     "h_all28": 0.180194,
+     "h_all7": 0.020179,
+     "h_all84": 0.327262,
+     "h_ev84": 0.128007,
+     "h_evmin84": -0.08105,
+     "lh_rec": -0.198475,
+     "v_brief7": 0.07942,
+     "v_brief_d": 0.006807,
+     "v_drop": -0.341692,
+     "v_low7": -0.008616,
+     "v_low_d": 0.090416
+    }
+   },
+   "new_list": {
+    "Full": {
+     "auprc": 0.31634,
+     "bss": 0.038117,
+     "cal_intercept": -0.479793,
+     "cal_intercept_range_over_worlds": [
+      -1.273,
+      -0.1061
+     ],
+     "cal_slope": 0.690393,
+     "cal_slope_range_over_worlds": [
+      0.0989,
+      1.0766
+     ],
+     "earliness_weeks_mean": 0.7246,
+     "false_alerts_per_100": 11.754853,
+     "lead_median_h_mean_of_world_medians": 81.291333,
+     "lead_share_ge48_mean": 0.65328,
+     "p_at_k": 0.333488,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3910,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 176,
+      "tp": 1302
+     },
+     "prevalence": 0.167752,
+     "recall": 0.350647,
+     "severe_recall": 0.512872,
+     "visits_per_finding": 3.0388
+    },
+    "G-LR": {
+     "auprc": 0.181775,
+     "bss": -0.002109,
+     "cal_intercept": -1.66006,
+     "cal_intercept_range_over_worlds": [
+      -4.5591,
+      0.2947
+     ],
+     "cal_slope": -0.052467,
+     "cal_slope_range_over_worlds": [
+      -1.8801,
+      1.0482
+     ],
+     "earliness_weeks_mean": 1.052067,
+     "false_alerts_per_100": 14.27954,
+     "lead_median_h_mean_of_world_medians": 84.616667,
+     "lead_share_ge48_mean": 0.65076,
+     "p_at_k": 0.189683,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3910,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 76,
+      "tp": 743
+     },
+     "prevalence": 0.167752,
+     "recall": 0.200328,
+     "severe_recall": 0.221805,
+     "visits_per_finding": 5.435867
+    },
+    "H*": {
+     "auprc": 0.277534,
+     "bss": 0.045326,
+     "cal_intercept": -0.23652,
+     "cal_intercept_range_over_worlds": [
+      -0.5463,
+      -0.008
+     ],
+     "cal_slope": 0.85818,
+     "cal_slope_range_over_worlds": [
+      0.679,
+      1.0076
+     ],
+     "earliness_weeks_mean": 0.8102,
+     "false_alerts_per_100": 12.461167,
+     "lead_median_h_mean_of_world_medians": 84.178667,
+     "lead_share_ge48_mean": 0.671673,
+     "p_at_k": 0.287687,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3883,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 142,
+      "tp": 1114
+     },
+     "prevalence": 0.167752,
+     "recall": 0.301597,
+     "severe_recall": 0.421696,
+     "visits_per_finding": 3.530133
+    },
+    "H-LR": {
+     "auprc": 0.291047,
+     "bss": 0.044496,
+     "cal_intercept": -0.15754,
+     "cal_intercept_range_over_worlds": [
+      -0.5463,
+      0.2467
+     ],
+     "cal_slope": 0.892527,
+     "cal_slope_range_over_worlds": [
+      0.679,
+      1.2287
+     ],
+     "earliness_weeks_mean": 0.826533,
+     "false_alerts_per_100": 12.445487,
+     "lead_median_h_mean_of_world_medians": 82.059333,
+     "lead_share_ge48_mean": 0.658787,
+     "p_at_k": 0.293953,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3908,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 167,
+      "tp": 1147
+     },
+     "prevalence": 0.167752,
+     "recall": 0.309831,
+     "severe_recall": 0.489514,
+     "visits_per_finding": 3.416733
+    },
+    "H28": {
+     "auprc": 0.167752,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.903667,
+     "false_alerts_per_100": 12.4294,
+     "lead_median_h_mean_of_world_medians": 80.617333,
+     "lead_share_ge48_mean": 0.67154,
+     "p_at_k": 0.293055,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3900,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 148,
+      "tp": 1141
+     },
+     "prevalence": 0.167752,
+     "recall": 0.307583,
+     "severe_recall": 0.437112,
+     "visits_per_finding": 3.439533
+    },
+    "H7": {
+     "auprc": 0.167752,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.903667,
+     "false_alerts_per_100": 12.4294,
+     "lead_median_h_mean_of_world_medians": 80.617333,
+     "lead_share_ge48_mean": 0.67154,
+     "p_at_k": 0.293055,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3900,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 148,
+      "tp": 1141
+     },
+     "prevalence": 0.167752,
+     "recall": 0.307583,
+     "severe_recall": 0.437112,
+     "visits_per_finding": 3.439533
+    },
+    "H84": {
+     "auprc": 0.245277,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.839867,
+     "false_alerts_per_100": 12.852193,
+     "lead_median_h_mean_of_world_medians": 86.964667,
+     "lead_share_ge48_mean": 0.690813,
+     "p_at_k": 0.264843,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3878,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 122,
+      "tp": 1026
+     },
+     "prevalence": 0.167752,
+     "recall": 0.27723,
+     "severe_recall": 0.35959,
+     "visits_per_finding": 3.807867
+    },
+    "HG-LR": {
+     "auprc": 0.285685,
+     "bss": 0.039589,
+     "cal_intercept": -0.246847,
+     "cal_intercept_range_over_worlds": [
+      -0.6085,
+      0.227
+     ],
+     "cal_slope": 0.825967,
+     "cal_slope_range_over_worlds": [
+      0.6394,
+      1.0909
+     ],
+     "earliness_weeks_mean": 0.832133,
+     "false_alerts_per_100": 12.419,
+     "lead_median_h_mean_of_world_medians": 82.528667,
+     "lead_share_ge48_mean": 0.653713,
+     "p_at_k": 0.296089,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3913,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 166,
+      "tp": 1157
+     },
+     "prevalence": 0.167752,
+     "recall": 0.312614,
+     "severe_recall": 0.484031,
+     "visits_per_finding": 3.391067
+    },
+    "HS-LR": {
+     "auprc": 0.276758,
+     "bss": 0.019292,
+     "cal_intercept": -0.473287,
+     "cal_intercept_range_over_worlds": [
+      -1.8628,
+      0.2693
+     ],
+     "cal_slope": 0.707253,
+     "cal_slope_range_over_worlds": [
+      -0.1425,
+      1.1603
+     ],
+     "earliness_weeks_mean": 0.83,
+     "false_alerts_per_100": 12.622533,
+     "lead_median_h_mean_of_world_medians": 79.522667,
+     "lead_share_ge48_mean": 0.666787,
+     "p_at_k": 0.282397,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3898,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 160,
+      "tp": 1099
+     },
+     "prevalence": 0.167752,
+     "recall": 0.296921,
+     "severe_recall": 0.468938,
+     "visits_per_finding": 3.5962
+    },
+    "Hall28": {
+     "auprc": 0.285338,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.9062,
+     "false_alerts_per_100": 12.370453,
+     "lead_median_h_mean_of_world_medians": 83.215333,
+     "lead_share_ge48_mean": 0.668173,
+     "p_at_k": 0.296315,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3900,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 147,
+      "tp": 1154
+     },
+     "prevalence": 0.167752,
+     "recall": 0.311088,
+     "severe_recall": 0.434824,
+     "visits_per_finding": 3.400267
+    },
+    "Hrec": {
+     "auprc": 0.214026,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.217267,
+     "false_alerts_per_100": 13.521807,
+     "lead_median_h_mean_of_world_medians": 84.091333,
+     "lead_share_ge48_mean": 0.689093,
+     "p_at_k": 0.227826,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3886,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 100,
+      "tp": 885
+     },
+     "prevalence": 0.167752,
+     "recall": 0.238782,
+     "severe_recall": 0.288117,
+     "visits_per_finding": 4.438467
+    },
+    "M": {
+     "auprc": 0.337201,
+     "bss": 0.071439,
+     "cal_intercept": -0.214327,
+     "cal_intercept_range_over_worlds": [
+      -0.528,
+      0.3435
+     ],
+     "cal_slope": 0.858527,
+     "cal_slope_range_over_worlds": [
+      0.6901,
+      1.2835
+     ],
+     "earliness_weeks_mean": 0.728067,
+     "false_alerts_per_100": 11.62014,
+     "lead_median_h_mean_of_world_medians": 79.691333,
+     "lead_share_ge48_mean": 0.649827,
+     "p_at_k": 0.338801,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3900,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 179,
+      "tp": 1319
+     },
+     "prevalence": 0.167752,
+     "recall": 0.355263,
+     "severe_recall": 0.520711,
+     "visits_per_finding": 2.989933
+    },
+    "MG": {
+     "auprc": 0.333125,
+     "bss": 0.068193,
+     "cal_intercept": -0.255867,
+     "cal_intercept_range_over_worlds": [
+      -0.5404,
+      0.3695
+     ],
+     "cal_slope": 0.824293,
+     "cal_slope_range_over_worlds": [
+      0.6816,
+      1.2206
+     ],
+     "earliness_weeks_mean": 0.703267,
+     "false_alerts_per_100": 11.61922,
+     "lead_median_h_mean_of_world_medians": 78.237333,
+     "lead_share_ge48_mean": 0.649393,
+     "p_at_k": 0.339082,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3903,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 180,
+      "tp": 1322
+     },
+     "prevalence": 0.167752,
+     "recall": 0.356386,
+     "severe_recall": 0.523808,
+     "visits_per_finding": 2.974867
+    },
+    "Oracle": {
+     "auprc": 1.0,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.057533,
+     "false_alerts_per_100": 1.849687,
+     "lead_median_h_mean_of_world_medians": 89.612667,
+     "lead_share_ge48_mean": 0.69344,
+     "p_at_k": 0.88839,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3655,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 308,
+      "tp": 3248
+     },
+     "prevalence": 0.167752,
+     "recall": 0.874277,
+     "severe_recall": 0.887114,
+     "visits_per_finding": 1.126467
+    },
+    "R": {
+     "auprc": 0.166568,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.147533,
+     "false_alerts_per_100": 14.80222,
+     "lead_median_h_mean_of_world_medians": 81.837333,
+     "lead_share_ge48_mean": 0.689933,
+     "p_at_k": 0.16133,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3914,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 59,
+      "tp": 632
+     },
+     "prevalence": 0.167752,
+     "recall": 0.170224,
+     "severe_recall": 0.168256,
+     "visits_per_finding": 6.305733
+    },
+    "S": {
+     "auprc": 0.240184,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.984,
+     "false_alerts_per_100": 13.128033,
+     "lead_median_h_mean_of_world_medians": 83.820667,
+     "lead_share_ge48_mean": 0.68176,
+     "p_at_k": 0.255337,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3915,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 122,
+      "tp": 999
+     },
+     "prevalence": 0.167752,
+     "recall": 0.269631,
+     "severe_recall": 0.358042,
+     "visits_per_finding": 3.9684
+    },
+    "V-LR": {
+     "auprc": 0.257655,
+     "bss": 0.023359,
+     "cal_intercept": -0.2812,
+     "cal_intercept_range_over_worlds": [
+      -0.7061,
+      0.5286
+     ],
+     "cal_slope": 0.821967,
+     "cal_slope_range_over_worlds": [
+      0.5313,
+      1.3896
+     ],
+     "earliness_weeks_mean": 0.919867,
+     "false_alerts_per_100": 12.775973,
+     "lead_median_h_mean_of_world_medians": 81.818667,
+     "lead_share_ge48_mean": 0.692273,
+     "p_at_k": 0.279622,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3933,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 139,
+      "tp": 1098
+     },
+     "prevalence": 0.167752,
+     "recall": 0.295631,
+     "severe_recall": 0.404949,
+     "visits_per_finding": 3.606133
+    },
+    "Vrule": {
+     "auprc": 0.230065,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 1.407933,
+     "false_alerts_per_100": 13.29958,
+     "lead_median_h_mean_of_world_medians": 83.825333,
+     "lead_share_ge48_mean": 0.67938,
+     "p_at_k": 0.24719,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3917,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 120,
+      "tp": 966
+     },
+     "prevalence": 0.167752,
+     "recall": 0.260937,
+     "severe_recall": 0.351064,
+     "visits_per_finding": 4.092333
+    },
+    "system": {
+     "auprc": 0.167752,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.75,
+     "false_alerts_per_100": 11.8194,
+     "lead_median_h_mean_of_world_medians": 77.688,
+     "lead_share_ge48_mean": 0.64642,
+     "p_at_k": 0.326817,
+     "pooled": {
+      "picks": 4109,
+      "picks_known": 3895,
+      "pos_known": 3724,
+      "sev_pos": 345,
+      "sev_tp": 171,
+      "tp": 1271
+     },
+     "prevalence": 0.167752,
+     "recall": 0.342432,
+     "severe_recall": 0.496487,
+     "visits_per_finding": 3.100267
+    }
+   },
+   "s5_controls": {
+    "all_rows_minus_prevalence_mean": 0.031969,
+    "all_rows_minus_realised_R_mean": 0.038391,
+    "no_label_null_minus_prevalence_mean": 0.027081,
+    "reference": "the new-list prevalence (the expected P@K of a random order), as the engine computes S-5",
+    "within_weeks_minus_prevalence_mean": 0.010431,
+    "within_weeks_minus_realised_R_mean": 0.016853
+   },
+   "sensitivity_p_at_k": {
+    "K10%": {
+     "H*": 0.250799,
+     "M": 0.273966
+    },
+    "K2.5%": {
+     "H*": 0.325469,
+     "M": 0.404586
+    }
+   },
+   "sizes": {
+    "E_mean": 115.1652,
+    "K_mean": 6.225867,
+    "Q_mean": 35.5258,
+    "k_new_mean": 6.225867,
+    "q_share": 0.30842,
+    "weeks": 44.0
+   },
+   "subgroups": {
+    "area:rural": {
+     "M_minus_Hstar_mean": 0.022493,
+     "worlds_reported": 15
+    },
+    "area:urban": {
+     "M_minus_Hstar_mean": 0.06259,
+     "worlds_reported": 15
+    },
+    "connection:domestic": {
+     "M_minus_Hstar_mean": 0.048775,
+     "worlds_reported": 15
+    },
+    "connection:non-domestic": {
+     "M_minus_Hstar_mean": 0.060602,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:high": {
+     "M_minus_Hstar_mean": 0.056573,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:low": {
+     "M_minus_Hstar_mean": 0.039849,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:mid": {
+     "M_minus_Hstar_mean": 0.054179,
+     "worlds_reported": 15
+    },
+    "region:MH": {
+     "M_minus_Hstar_mean": 0.059162,
+     "worlds_reported": 15
+    },
+    "region:other": {
+     "M_minus_Hstar_mean": 0.045701,
+     "worlds_reported": 15
+    }
+   },
+   "worlds": 15
+  },
+  "I": {
+   "abstention": {
+    "calibration_degraded_weeks": 0.028793,
+    "defer_to_history_weeks": 0.12272,
+    "eligible_share": 0.722642,
+    "out_of_range_share_picks": 0.218419,
+    "out_of_range_share_q": 0.059078,
+    "quiet_share": 0.263541,
+    "wide_band_share_picks": 0.269651,
+    "wide_band_share_q": 0.049807
+   },
+   "exclusion_rates": {
+    "INCOMPLETE": 0.104857,
+    "MAPPING_UNCERTAIN": 0.1,
+    "ROSTER_PATTERN": 0.095587,
+    "SHORT_HISTORY": 0.045739,
+    "STALE": 0.093381
+   },
+   "full_list_p_at_k": {
+    "Full": 0.908817,
+    "G-LR": 0.443953,
+    "H*": 0.88674,
+    "H-LR": 0.894231,
+    "H28": 0.827586,
+    "H7": 0.837374,
+    "H84": 0.844962,
+    "HG-LR": 0.888419,
+    "HS-LR": 0.89731,
+    "Hall28": 0.825295,
+    "Hrec": 0.713441,
+    "M": 0.909453,
+    "MG": 0.905578,
+    "Oracle": 1.0,
+    "R": 0.290966,
+    "S": 0.813289,
+    "V-LR": 0.665509,
+    "Vrule": 0.575741
+   },
+   "h_star_choice_new": {
+    "H-LR": 7,
+    "Hall28": 8
+   },
+   "intervals": {
+    "HLR_minus_Hstar": {
+     "hi": 0.015411,
+     "lo": -0.000629,
+     "mean": 0.006626
+    },
+    "K10%_M_minus_Hstar": {
+     "hi": 0.032621,
+     "lo": 0.019435,
+     "mean": 0.0256
+    },
+    "K2.5%_M_minus_Hstar": {
+     "hi": 0.073415,
+     "lo": 0.049334,
+     "mean": 0.062173
+    },
+    "MG_minus_M": {
+     "hi": 0.000893,
+     "lo": -0.007272,
+     "mean": -0.003011
+    },
+    "M_minus_HLR": {
+     "hi": 0.051305,
+     "lo": 0.030759,
+     "mean": 0.04127
+    },
+    "M_minus_Hstar": {
+     "hi": 0.058943,
+     "lo": 0.036778,
+     "mean": 0.047896
+    },
+    "allhours_Mall_minus_Hstar_all": {
+     "hi": 0.029872,
+     "lo": 0.003508,
+     "mean": 0.015904
+    },
+    "bss_M": {
+     "hi": 0.083712,
+     "lo": 0.064916,
+     "mean": 0.074223
+    },
+    "evening_minus_allhours": {
+     "hi": 0.045029,
+     "lo": 0.016663,
+     "mean": 0.031992
+    },
+    "false_alerts_M_minus_Hstar": {
+     "hi": -0.513298,
+     "lo": -0.867743,
+     "mean": -0.699193
+    },
+    "full_list_M_minus_Hstar": {
+     "hi": 0.032173,
+     "lo": 0.015304,
+     "mean": 0.022712
+    },
+    "severe_recall_M_minus_Hstar": {
+     "hi": 0.170264,
+     "lo": 0.077553,
+     "mean": 0.12322
+    },
+    "system_minus_Hstar": {
+     "hi": 0.05069,
+     "lo": 0.026391,
+     "mean": 0.039044
+    }
+   },
+   "mean_standardised_coefficients": {
+    "H-LR|new": {
+     "h_all28": 0.246627,
+     "h_all7": 0.059783,
+     "h_all84": 0.330478,
+     "h_ev84": -0.115136,
+     "h_evmin84": 0.032587,
+     "lh_rec": -0.174581
+    },
+    "MG|new": {
+     "g_expo84": 0.075574,
+     "g_int": -0.082601,
+     "g_stress7": 0.004444,
+     "h_all28": 0.200643,
+     "h_all7": 0.003329,
+     "h_all84": 0.428449,
+     "h_ev84": -0.056466,
+     "h_evmin84": 0.013003,
+     "lh_rec": -0.183095,
+     "v_brief7": 0.035267,
+     "v_brief_d": 0.050087,
+     "v_drop": -0.385168,
+     "v_low7": 0.034927,
+     "v_low_d": -0.004124
+    },
+    "M|new": {
+     "h_all28": 0.195733,
+     "h_all7": 0.009758,
+     "h_all84": 0.417289,
+     "h_ev84": -0.053239,
+     "h_evmin84": 0.009196,
+     "lh_rec": -0.187324,
+     "v_brief7": 0.043329,
+     "v_brief_d": 0.043377,
+     "v_drop": -0.379121,
+     "v_low7": 0.03699,
+     "v_low_d": -0.005031
+    }
+   },
+   "new_list": {
+    "Full": {
+     "auprc": 0.299558,
+     "bss": 0.047787,
+     "cal_intercept": -0.43824,
+     "cal_intercept_range_over_worlds": [
+      -1.053,
+      -0.0654
+     ],
+     "cal_slope": 0.7616,
+     "cal_slope_range_over_worlds": [
+      0.5876,
+      0.9169
+     ],
+     "earliness_weeks_mean": 0.830267,
+     "false_alerts_per_100": 9.897587,
+     "lead_median_h_mean_of_world_medians": 81.004667,
+     "lead_share_ge48_mean": 0.665947,
+     "p_at_k": 0.332349,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3911,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 163,
+      "tp": 1301
+     },
+     "prevalence": 0.145991,
+     "recall": 0.337245,
+     "severe_recall": 0.475893,
+     "visits_per_finding": 3.0378
+    },
+    "G-LR": {
+     "auprc": 0.160262,
+     "bss": -0.001477,
+     "cal_intercept": -2.72836,
+     "cal_intercept_range_over_worlds": [
+      -16.7521,
+      1.1781
+     ],
+     "cal_slope": -0.516313,
+     "cal_slope_range_over_worlds": [
+      -7.9591,
+      1.656
+     ],
+     "earliness_weeks_mean": 1.009,
+     "false_alerts_per_100": 12.2565,
+     "lead_median_h_mean_of_world_medians": 89.533333,
+     "lead_share_ge48_mean": 0.693587,
+     "p_at_k": 0.170907,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3894,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 56,
+      "tp": 666
+     },
+     "prevalence": 0.145991,
+     "recall": 0.173027,
+     "severe_recall": 0.165138,
+     "visits_per_finding": 5.943067
+    },
+    "H*": {
+     "auprc": 0.27099,
+     "bss": 0.052699,
+     "cal_intercept": -0.195914,
+     "cal_intercept_range_over_worlds": [
+      -0.3714,
+      0.0105
+     ],
+     "cal_slope": 0.901771,
+     "cal_slope_range_over_worlds": [
+      0.7449,
+      1.0458
+     ],
+     "earliness_weeks_mean": 0.984067,
+     "false_alerts_per_100": 10.440253,
+     "lead_median_h_mean_of_world_medians": 82.176667,
+     "lead_share_ge48_mean": 0.654427,
+     "p_at_k": 0.293424,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3900,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 126,
+      "tp": 1145
+     },
+     "prevalence": 0.145991,
+     "recall": 0.297188,
+     "severe_recall": 0.359526,
+     "visits_per_finding": 3.437533
+    },
+    "H-LR": {
+     "auprc": 0.276236,
+     "bss": 0.048845,
+     "cal_intercept": -0.225353,
+     "cal_intercept_range_over_worlds": [
+      -0.6791,
+      0.2915
+     ],
+     "cal_slope": 0.885907,
+     "cal_slope_range_over_worlds": [
+      0.7089,
+      1.0744
+     ],
+     "earliness_weeks_mean": 0.9968,
+     "false_alerts_per_100": 10.34854,
+     "lead_median_h_mean_of_world_medians": 84.266,
+     "lead_share_ge48_mean": 0.655253,
+     "p_at_k": 0.30005,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3900,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 133,
+      "tp": 1170
+     },
+     "prevalence": 0.145991,
+     "recall": 0.303777,
+     "severe_recall": 0.376547,
+     "visits_per_finding": 3.361933
+    },
+    "H28": {
+     "auprc": 0.145991,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.991133,
+     "false_alerts_per_100": 10.540327,
+     "lead_median_h_mean_of_world_medians": 79.128667,
+     "lead_share_ge48_mean": 0.63956,
+     "p_at_k": 0.287374,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3902,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 126,
+      "tp": 1122
+     },
+     "prevalence": 0.145991,
+     "recall": 0.29125,
+     "severe_recall": 0.36424,
+     "visits_per_finding": 3.5022
+    },
+    "H7": {
+     "auprc": 0.145991,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.991133,
+     "false_alerts_per_100": 10.540327,
+     "lead_median_h_mean_of_world_medians": 79.128667,
+     "lead_share_ge48_mean": 0.63956,
+     "p_at_k": 0.287374,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3902,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 126,
+      "tp": 1122
+     },
+     "prevalence": 0.145991,
+     "recall": 0.29125,
+     "severe_recall": 0.36424,
+     "visits_per_finding": 3.5022
+    },
+    "H84": {
+     "auprc": 0.214446,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.9202,
+     "false_alerts_per_100": 11.112953,
+     "lead_median_h_mean_of_world_medians": 86.911333,
+     "lead_share_ge48_mean": 0.68508,
+     "p_at_k": 0.245557,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3881,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 97,
+      "tp": 953
+     },
+     "prevalence": 0.145991,
+     "recall": 0.247832,
+     "severe_recall": 0.271442,
+     "visits_per_finding": 4.0922
+    },
+    "HG-LR": {
+     "auprc": 0.272681,
+     "bss": 0.044518,
+     "cal_intercept": -0.304947,
+     "cal_intercept_range_over_worlds": [
+      -0.7613,
+      0.0604
+     ],
+     "cal_slope": 0.83834,
+     "cal_slope_range_over_worlds": [
+      0.6667,
+      1.0403
+     ],
+     "earliness_weeks_mean": 1.015133,
+     "false_alerts_per_100": 10.427367,
+     "lead_median_h_mean_of_world_medians": 83.588667,
+     "lead_share_ge48_mean": 0.654513,
+     "p_at_k": 0.294566,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3898,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 127,
+      "tp": 1148
+     },
+     "prevalence": 0.145991,
+     "recall": 0.298302,
+     "severe_recall": 0.360211,
+     "visits_per_finding": 3.412
+    },
+    "HS-LR": {
+     "auprc": 0.262588,
+     "bss": 0.020833,
+     "cal_intercept": -0.484413,
+     "cal_intercept_range_over_worlds": [
+      -1.1981,
+      0.1834
+     ],
+     "cal_slope": 0.74432,
+     "cal_slope_range_over_worlds": [
+      0.4258,
+      1.0377
+     ],
+     "earliness_weeks_mean": 0.987133,
+     "false_alerts_per_100": 10.57468,
+     "lead_median_h_mean_of_world_medians": 82.560667,
+     "lead_share_ge48_mean": 0.664393,
+     "p_at_k": 0.285866,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3908,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 120,
+      "tp": 1117
+     },
+     "prevalence": 0.145991,
+     "recall": 0.289709,
+     "severe_recall": 0.338,
+     "visits_per_finding": 3.5574
+    },
+    "Hall28": {
+     "auprc": 0.267906,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.9892,
+     "false_alerts_per_100": 10.520633,
+     "lead_median_h_mean_of_world_medians": 80.644667,
+     "lead_share_ge48_mean": 0.642967,
+     "p_at_k": 0.288286,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3900,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 126,
+      "tp": 1125
+     },
+     "prevalence": 0.145991,
+     "recall": 0.292058,
+     "severe_recall": 0.36424,
+     "visits_per_finding": 3.491533
+    },
+    "Hrec": {
+     "auprc": 0.187434,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.167533,
+     "false_alerts_per_100": 11.68846,
+     "lead_median_h_mean_of_world_medians": 85.698667,
+     "lead_share_ge48_mean": 0.69578,
+     "p_at_k": 0.20453,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3874,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 80,
+      "tp": 793
+     },
+     "prevalence": 0.145991,
+     "recall": 0.20607,
+     "severe_recall": 0.234732,
+     "visits_per_finding": 4.930333
+    },
+    "M": {
+     "auprc": 0.314618,
+     "bss": 0.074223,
+     "cal_intercept": -0.244467,
+     "cal_intercept_range_over_worlds": [
+      -0.5132,
+      0.1961
+     ],
+     "cal_slope": 0.87358,
+     "cal_slope_range_over_worlds": [
+      0.7175,
+      1.167
+     ],
+     "earliness_weeks_mean": 0.829867,
+     "false_alerts_per_100": 9.74106,
+     "lead_median_h_mean_of_world_medians": 82.960667,
+     "lead_share_ge48_mean": 0.66156,
+     "p_at_k": 0.34132,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3900,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 165,
+      "tp": 1332
+     },
+     "prevalence": 0.145991,
+     "recall": 0.345715,
+     "severe_recall": 0.482746,
+     "visits_per_finding": 2.945867
+    },
+    "MG": {
+     "auprc": 0.311362,
+     "bss": 0.069326,
+     "cal_intercept": -0.314287,
+     "cal_intercept_range_over_worlds": [
+      -0.611,
+      0.1021
+     ],
+     "cal_slope": 0.832227,
+     "cal_slope_range_over_worlds": [
+      0.6717,
+      1.0779
+     ],
+     "earliness_weeks_mean": 0.8584,
+     "false_alerts_per_100": 9.798213,
+     "lead_median_h_mean_of_world_medians": 81.562,
+     "lead_share_ge48_mean": 0.65958,
+     "p_at_k": 0.338309,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3905,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 161,
+      "tp": 1322
+     },
+     "prevalence": 0.145991,
+     "recall": 0.343114,
+     "severe_recall": 0.467473,
+     "visits_per_finding": 2.970333
+    },
+    "Oracle": {
+     "auprc": 1.0,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.048533,
+     "false_alerts_per_100": 1.111453,
+     "lead_median_h_mean_of_world_medians": 89.86,
+     "lead_share_ge48_mean": 0.683607,
+     "p_at_k": 0.919725,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3620,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 303,
+      "tp": 3330
+     },
+     "prevalence": 0.145991,
+     "recall": 0.865731,
+     "severe_recall": 0.862966,
+     "visits_per_finding": 1.088333
+    },
+    "R": {
+     "auprc": 0.147682,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.1384,
+     "false_alerts_per_100": 12.700587,
+     "lead_median_h_mean_of_world_medians": 90.353333,
+     "lead_share_ge48_mean": 0.670647,
+     "p_at_k": 0.146829,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3922,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 48,
+      "tp": 577
+     },
+     "prevalence": 0.145991,
+     "recall": 0.149775,
+     "severe_recall": 0.13554,
+     "visits_per_finding": 6.996467
+    },
+    "S": {
+     "auprc": 0.209469,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 1.007267,
+     "false_alerts_per_100": 11.252293,
+     "lead_median_h_mean_of_world_medians": 88.582,
+     "lead_share_ge48_mean": 0.697227,
+     "p_at_k": 0.23562,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3884,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 94,
+      "tp": 914
+     },
+     "prevalence": 0.145991,
+     "recall": 0.238304,
+     "severe_recall": 0.261736,
+     "visits_per_finding": 4.343467
+    },
+    "V-LR": {
+     "auprc": 0.236092,
+     "bss": 0.024987,
+     "cal_intercept": -0.19476,
+     "cal_intercept_range_over_worlds": [
+      -0.8708,
+      1.0865
+     ],
+     "cal_slope": 0.892253,
+     "cal_slope_range_over_worlds": [
+      0.472,
+      1.6647
+     ],
+     "earliness_weeks_mean": 0.961133,
+     "false_alerts_per_100": 10.92262,
+     "lead_median_h_mean_of_world_medians": 84.483333,
+     "lead_share_ge48_mean": 0.659273,
+     "p_at_k": 0.265616,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3918,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 138,
+      "tp": 1041
+     },
+     "prevalence": 0.145991,
+     "recall": 0.270573,
+     "severe_recall": 0.413811,
+     "visits_per_finding": 3.787933
+    },
+    "Vrule": {
+     "auprc": 0.202892,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 1.7708,
+     "false_alerts_per_100": 11.592807,
+     "lead_median_h_mean_of_world_medians": 85.836667,
+     "lead_share_ge48_mean": 0.667213,
+     "p_at_k": 0.220231,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3923,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 104,
+      "tp": 865
+     },
+     "prevalence": 0.145991,
+     "recall": 0.224295,
+     "severe_recall": 0.305766,
+     "visits_per_finding": 4.6336
+    },
+    "system": {
+     "auprc": 0.145991,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.846533,
+     "false_alerts_per_100": 9.87122,
+     "lead_median_h_mean_of_world_medians": 84.982,
+     "lead_share_ge48_mean": 0.660893,
+     "p_at_k": 0.332468,
+     "pooled": {
+      "picks": 4095,
+      "picks_known": 3899,
+      "pos_known": 3852,
+      "sev_pos": 354,
+      "sev_tp": 157,
+      "tp": 1297
+     },
+     "prevalence": 0.145991,
+     "recall": 0.336522,
+     "severe_recall": 0.460083,
+     "visits_per_finding": 3.0278
+    }
+   },
+   "s5_controls": {
+    "all_rows_minus_prevalence_mean": 0.040535,
+    "all_rows_minus_realised_R_mean": 0.039697,
+    "no_label_null_minus_prevalence_mean": 0.034354,
+    "reference": "the new-list prevalence (the expected P@K of a random order), as the engine computes S-5",
+    "within_weeks_minus_prevalence_mean": 0.044328,
+    "within_weeks_minus_realised_R_mean": 0.04349
+   },
+   "sensitivity_p_at_k": {
+    "K10%": {
+     "H*": 0.246474,
+     "M": 0.272074
+    },
+    "K2.5%": {
+     "H*": 0.329957,
+     "M": 0.39213
+    }
+   },
+   "sizes": {
+    "E_mean": 115.622733,
+    "K_mean": 6.2046,
+    "Q_mean": 42.166733,
+    "k_new_mean": 6.2046,
+    "q_share": 0.364433,
+    "weeks": 44.0
+   },
+   "subgroups": {
+    "area:rural": {
+     "M_minus_Hstar_mean": 0.027259,
+     "worlds_reported": 15
+    },
+    "area:urban": {
+     "M_minus_Hstar_mean": 0.065362,
+     "worlds_reported": 15
+    },
+    "connection:domestic": {
+     "M_minus_Hstar_mean": 0.046899,
+     "worlds_reported": 15
+    },
+    "connection:non-domestic": {
+     "M_minus_Hstar_mean": 0.04587,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:high": {
+     "M_minus_Hstar_mean": 0.050046,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:low": {
+     "M_minus_Hstar_mean": 0.055732,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:mid": {
+     "M_minus_Hstar_mean": 0.036682,
+     "worlds_reported": 15
+    },
+    "region:MH": {
+     "M_minus_Hstar_mean": 0.032171,
+     "worlds_reported": 15
+    },
+    "region:other": {
+     "M_minus_Hstar_mean": 0.060843,
+     "worlds_reported": 15
+    }
+   },
+   "worlds": 15
+  },
+  "IW": {
+   "abstention": {
+    "calibration_degraded_weeks": 0.028793,
+    "defer_to_history_weeks": 0.454547,
+    "eligible_share": 0.707595,
+    "out_of_range_share_picks": 0.179617,
+    "out_of_range_share_q": 0.059221,
+    "quiet_share": 0.250009,
+    "wide_band_share_picks": 0.205559,
+    "wide_band_share_q": 0.039107
+   },
+   "exclusion_rates": {
+    "INCOMPLETE": 0.112396,
+    "MAPPING_UNCERTAIN": 0.099583,
+    "ROSTER_PATTERN": 0.106554,
+    "SHORT_HISTORY": 0.052727,
+    "STALE": 0.101154
+   },
+   "full_list_p_at_k": {
+    "Full": 0.900524,
+    "G-LR": 0.483643,
+    "H*": 0.882211,
+    "H-LR": 0.890745,
+    "H28": 0.8359,
+    "H7": 0.828846,
+    "H84": 0.838568,
+    "HG-LR": 0.88857,
+    "HS-LR": 0.893919,
+    "Hall28": 0.812073,
+    "Hrec": 0.713537,
+    "M": 0.894414,
+    "MG": 0.89413,
+    "Oracle": 1.0,
+    "R": 0.298335,
+    "S": 0.80426,
+    "V-LR": 0.589341,
+    "Vrule": 0.483915
+   },
+   "h_star_choice_new": {
+    "H-LR": 7,
+    "Hall28": 8
+   },
+   "intervals": {
+    "HLR_minus_Hstar": {
+     "hi": 0.013549,
+     "lo": -0.001592,
+     "mean": 0.005983
+    },
+    "K10%_M_minus_Hstar": {
+     "hi": 0.015858,
+     "lo": 0.005158,
+     "mean": 0.010081
+    },
+    "K2.5%_M_minus_Hstar": {
+     "hi": 0.025555,
+     "lo": -0.004176,
+     "mean": 0.010846
+    },
+    "MG_minus_M": {
+     "hi": 0.002986,
+     "lo": -0.008518,
+     "mean": -0.002608
+    },
+    "M_minus_HLR": {
+     "hi": 0.021959,
+     "lo": -0.001208,
+     "mean": 0.010241
+    },
+    "M_minus_Hstar": {
+     "hi": 0.031077,
+     "lo": 0.001363,
+     "mean": 0.016223
+    },
+    "allhours_Mall_minus_Hstar_all": {
+     "hi": 0.015831,
+     "lo": -0.007527,
+     "mean": 0.003599
+    },
+    "bss_M": {
+     "hi": 0.072816,
+     "lo": 0.056074,
+     "mean": 0.064572
+    },
+    "evening_minus_allhours": {
+     "hi": 0.025152,
+     "lo": -0.001435,
+     "mean": 0.012624
+    },
+    "false_alerts_M_minus_Hstar": {
+     "hi": -0.015074,
+     "lo": -0.46588,
+     "mean": -0.22782
+    },
+    "full_list_M_minus_Hstar": {
+     "hi": 0.022844,
+     "lo": 0.003539,
+     "mean": 0.012204
+    },
+    "severe_recall_M_minus_Hstar": {
+     "hi": 0.099847,
+     "lo": 0.011689,
+     "mean": 0.055261
+    },
+    "system_minus_Hstar": {
+     "hi": 0.019102,
+     "lo": -0.003708,
+     "mean": 0.006205
+    }
+   },
+   "mean_standardised_coefficients": {
+    "H-LR|new": {
+     "h_all28": 0.202226,
+     "h_all7": 0.058232,
+     "h_all84": 0.375351,
+     "h_ev84": -0.119925,
+     "h_evmin84": -0.038895,
+     "lh_rec": -0.153019
+    },
+    "MG|new": {
+     "g_expo84": 0.148144,
+     "g_int": -0.122867,
+     "g_stress7": -0.016783,
+     "h_all28": 0.164988,
+     "h_all7": 0.032033,
+     "h_all84": 0.435236,
+     "h_ev84": -0.118719,
+     "h_evmin84": -0.023809,
+     "lh_rec": -0.145231,
+     "v_brief7": 0.064795,
+     "v_brief_d": 0.009166,
+     "v_drop": -0.253226,
+     "v_low7": 0.017383,
+     "v_low_d": 0.076912
+    },
+    "M|new": {
+     "h_all28": 0.169463,
+     "h_all7": 0.03432,
+     "h_all84": 0.418221,
+     "h_ev84": -0.108069,
+     "h_evmin84": -0.021225,
+     "lh_rec": -0.148771,
+     "v_brief7": 0.064201,
+     "v_brief_d": 0.009879,
+     "v_drop": -0.25025,
+     "v_low7": 0.018737,
+     "v_low_d": 0.076364
+    }
+   },
+   "new_list": {
+    "Full": {
+     "auprc": 0.30144,
+     "bss": 0.047481,
+     "cal_intercept": -0.432233,
+     "cal_intercept_range_over_worlds": [
+      -0.8122,
+      0.0802
+     ],
+     "cal_slope": 0.78924,
+     "cal_slope_range_over_worlds": [
+      0.5878,
+      1.0101
+     ],
+     "earliness_weeks_mean": 0.785267,
+     "false_alerts_per_100": 10.517253,
+     "lead_median_h_mean_of_world_medians": 82.746667,
+     "lead_share_ge48_mean": 0.6615,
+     "p_at_k": 0.318111,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3857,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 146,
+      "tp": 1230
+     },
+     "prevalence": 0.154219,
+     "recall": 0.317615,
+     "severe_recall": 0.436814,
+     "visits_per_finding": 3.196
+    },
+    "G-LR": {
+     "auprc": 0.168272,
+     "bss": -0.00365,
+     "cal_intercept": -1.570033,
+     "cal_intercept_range_over_worlds": [
+      -3.2493,
+      -0.4212
+     ],
+     "cal_slope": 0.08258,
+     "cal_slope_range_over_worlds": [
+      -0.8309,
+      0.7136
+     ],
+     "earliness_weeks_mean": 1.206267,
+     "false_alerts_per_100": 12.54052,
+     "lead_median_h_mean_of_world_medians": 83.856,
+     "lead_share_ge48_mean": 0.681367,
+     "p_at_k": 0.184851,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3851,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 68,
+      "tp": 710
+     },
+     "prevalence": 0.154219,
+     "recall": 0.184747,
+     "severe_recall": 0.196572,
+     "visits_per_finding": 5.539667
+    },
+    "H*": {
+     "auprc": 0.288994,
+     "bss": 0.052216,
+     "cal_intercept": -0.131143,
+     "cal_intercept_range_over_worlds": [
+      -0.4319,
+      0.3547
+     ],
+     "cal_slope": 0.937429,
+     "cal_slope_range_over_worlds": [
+      0.7171,
+      1.263
+     ],
+     "earliness_weeks_mean": 0.901533,
+     "false_alerts_per_100": 10.66494,
+     "lead_median_h_mean_of_world_medians": 77.768667,
+     "lead_share_ge48_mean": 0.657453,
+     "p_at_k": 0.306093,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3845,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 132,
+      "tp": 1177
+     },
+     "prevalence": 0.154219,
+     "recall": 0.305691,
+     "severe_recall": 0.400794,
+     "visits_per_finding": 3.336933
+    },
+    "H-LR": {
+     "auprc": 0.292324,
+     "bss": 0.055386,
+     "cal_intercept": -0.05022,
+     "cal_intercept_range_over_worlds": [
+      -0.4513,
+      0.4213
+     ],
+     "cal_slope": 0.97722,
+     "cal_slope_range_over_worlds": [
+      0.7171,
+      1.263
+     ],
+     "earliness_weeks_mean": 0.9086,
+     "false_alerts_per_100": 10.5677,
+     "lead_median_h_mean_of_world_medians": 79.192,
+     "lead_share_ge48_mean": 0.650147,
+     "p_at_k": 0.312076,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3841,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 141,
+      "tp": 1200
+     },
+     "prevalence": 0.154219,
+     "recall": 0.311642,
+     "severe_recall": 0.43018,
+     "visits_per_finding": 3.2618
+    },
+    "H28": {
+     "auprc": 0.154219,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.8598,
+     "false_alerts_per_100": 10.719273,
+     "lead_median_h_mean_of_world_medians": 78.483333,
+     "lead_share_ge48_mean": 0.653827,
+     "p_at_k": 0.301692,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3841,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 125,
+      "tp": 1159
+     },
+     "prevalence": 0.154219,
+     "recall": 0.300814,
+     "severe_recall": 0.381005,
+     "visits_per_finding": 3.361667
+    },
+    "H7": {
+     "auprc": 0.154219,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.8598,
+     "false_alerts_per_100": 10.719273,
+     "lead_median_h_mean_of_world_medians": 78.483333,
+     "lead_share_ge48_mean": 0.653827,
+     "p_at_k": 0.301692,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3841,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 125,
+      "tp": 1159
+     },
+     "prevalence": 0.154219,
+     "recall": 0.300814,
+     "severe_recall": 0.381005,
+     "visits_per_finding": 3.361667
+    },
+    "H84": {
+     "auprc": 0.227977,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.881867,
+     "false_alerts_per_100": 11.50826,
+     "lead_median_h_mean_of_world_medians": 77.965333,
+     "lead_share_ge48_mean": 0.661507,
+     "p_at_k": 0.254718,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3864,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 113,
+      "tp": 985
+     },
+     "prevalence": 0.154219,
+     "recall": 0.255859,
+     "severe_recall": 0.348921,
+     "visits_per_finding": 4.008067
+    },
+    "HG-LR": {
+     "auprc": 0.286915,
+     "bss": 0.050267,
+     "cal_intercept": -0.142613,
+     "cal_intercept_range_over_worlds": [
+      -0.6463,
+      0.4384
+     ],
+     "cal_slope": 0.916813,
+     "cal_slope_range_over_worlds": [
+      0.6286,
+      1.2362
+     ],
+     "earliness_weeks_mean": 0.899133,
+     "false_alerts_per_100": 10.71594,
+     "lead_median_h_mean_of_world_medians": 82.169333,
+     "lead_share_ge48_mean": 0.653147,
+     "p_at_k": 0.301549,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3836,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 134,
+      "tp": 1158
+     },
+     "prevalence": 0.154219,
+     "recall": 0.300297,
+     "severe_recall": 0.406957,
+     "visits_per_finding": 3.3836
+    },
+    "HS-LR": {
+     "auprc": 0.290346,
+     "bss": 0.040437,
+     "cal_intercept": -0.369553,
+     "cal_intercept_range_over_worlds": [
+      -0.9195,
+      0.3775
+     ],
+     "cal_slope": 0.84482,
+     "cal_slope_range_over_worlds": [
+      0.5538,
+      1.247
+     ],
+     "earliness_weeks_mean": 0.943467,
+     "false_alerts_per_100": 10.616,
+     "lead_median_h_mean_of_world_medians": 79.186,
+     "lead_share_ge48_mean": 0.656253,
+     "p_at_k": 0.309317,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3844,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 137,
+      "tp": 1189
+     },
+     "prevalence": 0.154219,
+     "recall": 0.309002,
+     "severe_recall": 0.41703,
+     "visits_per_finding": 3.2934
+    },
+    "Hall28": {
+     "auprc": 0.284287,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.8748,
+     "false_alerts_per_100": 10.721253,
+     "lead_median_h_mean_of_world_medians": 77.008667,
+     "lead_share_ge48_mean": 0.648587,
+     "p_at_k": 0.301647,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3842,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 126,
+      "tp": 1159
+     },
+     "prevalence": 0.154219,
+     "recall": 0.300871,
+     "severe_recall": 0.38243,
+     "visits_per_finding": 3.364
+    },
+    "Hrec": {
+     "auprc": 0.197849,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.167533,
+     "false_alerts_per_100": 12.019607,
+     "lead_median_h_mean_of_world_medians": 81.34,
+     "lead_share_ge48_mean": 0.683587,
+     "p_at_k": 0.222003,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3864,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 86,
+      "tp": 858
+     },
+     "prevalence": 0.154219,
+     "recall": 0.222872,
+     "severe_recall": 0.260292,
+     "visits_per_finding": 4.553267
+    },
+    "M": {
+     "auprc": 0.307267,
+     "bss": 0.064572,
+     "cal_intercept": -0.121787,
+     "cal_intercept_range_over_worlds": [
+      -0.4471,
+      0.2684
+     ],
+     "cal_slope": 0.92856,
+     "cal_slope_range_over_worlds": [
+      0.6845,
+      1.1203
+     ],
+     "earliness_weeks_mean": 0.7608,
+     "false_alerts_per_100": 10.43712,
+     "lead_median_h_mean_of_world_medians": 81.841333,
+     "lead_share_ge48_mean": 0.64754,
+     "p_at_k": 0.322316,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3850,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 150,
+      "tp": 1244
+     },
+     "prevalence": 0.154219,
+     "recall": 0.321403,
+     "severe_recall": 0.456055,
+     "visits_per_finding": 3.157133
+    },
+    "MG": {
+     "auprc": 0.302085,
+     "bss": 0.059074,
+     "cal_intercept": -0.205713,
+     "cal_intercept_range_over_worlds": [
+      -0.589,
+      0.1837
+     ],
+     "cal_slope": 0.872553,
+     "cal_slope_range_over_worlds": [
+      0.614,
+      1.1024
+     ],
+     "earliness_weeks_mean": 0.752533,
+     "false_alerts_per_100": 10.482227,
+     "lead_median_h_mean_of_world_medians": 79.212,
+     "lead_share_ge48_mean": 0.644647,
+     "p_at_k": 0.319708,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3853,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 145,
+      "tp": 1235
+     },
+     "prevalence": 0.154219,
+     "recall": 0.318948,
+     "severe_recall": 0.437249,
+     "visits_per_finding": 3.1782
+    },
+    "Oracle": {
+     "auprc": 1.0,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.044467,
+     "false_alerts_per_100": 1.287753,
+     "lead_median_h_mean_of_world_medians": 88.085333,
+     "lead_share_ge48_mean": 0.67812,
+     "p_at_k": 0.911311,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3596,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 287,
+      "tp": 3278
+     },
+     "prevalence": 0.154219,
+     "recall": 0.850766,
+     "severe_recall": 0.870638,
+     "visits_per_finding": 1.098267
+    },
+    "R": {
+     "auprc": 0.157768,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.1258,
+     "false_alerts_per_100": 12.873733,
+     "lead_median_h_mean_of_world_medians": 94.045333,
+     "lead_share_ge48_mean": 0.717293,
+     "p_at_k": 0.161462,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3842,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 44,
+      "tp": 619
+     },
+     "prevalence": 0.154219,
+     "recall": 0.160805,
+     "severe_recall": 0.12793,
+     "visits_per_finding": 6.3466
+    },
+    "S": {
+     "auprc": 0.218819,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.9672,
+     "false_alerts_per_100": 11.5168,
+     "lead_median_h_mean_of_world_medians": 80.185333,
+     "lead_share_ge48_mean": 0.659527,
+     "p_at_k": 0.247139,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3824,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 115,
+      "tp": 944
+     },
+     "prevalence": 0.154219,
+     "recall": 0.244741,
+     "severe_recall": 0.349315,
+     "visits_per_finding": 4.114067
+    },
+    "V-LR": {
+     "auprc": 0.2203,
+     "bss": 0.015682,
+     "cal_intercept": -0.1311,
+     "cal_intercept_range_over_worlds": [
+      -0.6749,
+      0.6568
+     ],
+     "cal_slope": 0.919407,
+     "cal_slope_range_over_worlds": [
+      0.571,
+      1.3861
+     ],
+     "earliness_weeks_mean": 0.801667,
+     "false_alerts_per_100": 11.467473,
+     "lead_median_h_mean_of_world_medians": 86.879333,
+     "lead_share_ge48_mean": 0.672107,
+     "p_at_k": 0.254382,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3846,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 99,
+      "tp": 979
+     },
+     "prevalence": 0.154219,
+     "recall": 0.253745,
+     "severe_recall": 0.30198,
+     "visits_per_finding": 3.999333
+    },
+    "Vrule": {
+     "auprc": 0.201155,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 1.831467,
+     "false_alerts_per_100": 12.076613,
+     "lead_median_h_mean_of_world_medians": 81.586,
+     "lead_share_ge48_mean": 0.647673,
+     "p_at_k": 0.214002,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3842,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 79,
+      "tp": 821
+     },
+     "prevalence": 0.154219,
+     "recall": 0.213813,
+     "severe_recall": 0.243792,
+     "visits_per_finding": 4.770067
+    },
+    "system": {
+     "auprc": 0.154219,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.819133,
+     "false_alerts_per_100": 10.62034,
+     "lead_median_h_mean_of_world_medians": 80.533333,
+     "lead_share_ge48_mean": 0.65104,
+     "p_at_k": 0.312299,
+     "pooled": {
+      "picks": 4039,
+      "picks_known": 3861,
+      "pos_known": 3863,
+      "sev_pos": 333,
+      "sev_tp": 146,
+      "tp": 1208
+     },
+     "prevalence": 0.154219,
+     "recall": 0.312588,
+     "severe_recall": 0.443346,
+     "visits_per_finding": 3.2666
+    }
+   },
+   "s5_controls": {
+    "all_rows_minus_prevalence_mean": 0.032617,
+    "all_rows_minus_realised_R_mean": 0.025373,
+    "no_label_null_minus_prevalence_mean": 0.027936,
+    "reference": "the new-list prevalence (the expected P@K of a random order), as the engine computes S-5",
+    "within_weeks_minus_prevalence_mean": 0.04997,
+    "within_weeks_minus_realised_R_mean": 0.042727
+   },
+   "sensitivity_p_at_k": {
+    "K10%": {
+     "H*": 0.255692,
+     "M": 0.265773
+    },
+    "K2.5%": {
+     "H*": 0.362514,
+     "M": 0.37336
+    }
+   },
+   "sizes": {
+    "E_mean": 113.2152,
+    "K_mean": 6.119733,
+    "Q_mean": 40.001467,
+    "k_new_mean": 6.119733,
+    "q_share": 0.353167,
+    "weeks": 44.0
+   },
+   "subgroups": {
+    "area:rural": {
+     "M_minus_Hstar_mean": -0.004983,
+     "worlds_reported": 15
+    },
+    "area:urban": {
+     "M_minus_Hstar_mean": 0.025649,
+     "worlds_reported": 15
+    },
+    "connection:domestic": {
+     "M_minus_Hstar_mean": 0.019216,
+     "worlds_reported": 15
+    },
+    "connection:non-domestic": {
+     "M_minus_Hstar_mean": -0.007613,
+     "worlds_reported": 14
+    },
+    "coverage_tercile:high": {
+     "M_minus_Hstar_mean": 0.009227,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:low": {
+     "M_minus_Hstar_mean": 0.004628,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:mid": {
+     "M_minus_Hstar_mean": 0.029071,
+     "worlds_reported": 15
+    },
+    "region:MH": {
+     "M_minus_Hstar_mean": 0.003159,
+     "worlds_reported": 15
+    },
+    "region:other": {
+     "M_minus_Hstar_mean": 0.025305,
+     "worlds_reported": 15
+    }
+   },
+   "worlds": 15
+  },
+  "N": {
+   "abstention": {
+    "calibration_degraded_weeks": 0.080307,
+    "defer_to_history_weeks": 0.450007,
+    "eligible_share": 0.704783,
+    "out_of_range_share_picks": 0.152969,
+    "out_of_range_share_q": 0.052427,
+    "quiet_share": 0.249356,
+    "wide_band_share_picks": 0.197091,
+    "wide_band_share_q": 0.034399
+   },
+   "exclusion_rates": {
+    "INCOMPLETE": 0.107632,
+    "MAPPING_UNCERTAIN": 0.107083,
+    "ROSTER_PATTERN": 0.106013,
+    "SHORT_HISTORY": 0.048058,
+    "STALE": 0.096157
+   },
+   "full_list_p_at_k": {
+    "Full": 0.907262,
+    "G-LR": 0.48839,
+    "H*": 0.87505,
+    "H-LR": 0.906508,
+    "H28": 0.841939,
+    "H7": 0.838849,
+    "H84": 0.871977,
+    "HG-LR": 0.907581,
+    "HS-LR": 0.906781,
+    "Hall28": 0.848758,
+    "Hrec": 0.736672,
+    "M": 0.906302,
+    "MG": 0.906789,
+    "Oracle": 1.0,
+    "R": 0.296514,
+    "S": 0.821777,
+    "V-LR": 0.48364,
+    "Vrule": 0.432614
+   },
+   "h_star_choice_new": {
+    "H-LR": 5,
+    "H84": 3,
+    "Hall28": 6,
+    "Hrec": 1
+   },
+   "intervals": {
+    "HLR_minus_Hstar": {
+     "hi": 0.031504,
+     "lo": 0.007034,
+     "mean": 0.018229
+    },
+    "K10%_M_minus_Hstar": {
+     "hi": 0.015993,
+     "lo": -0.001694,
+     "mean": 0.007234
+    },
+    "K2.5%_M_minus_Hstar": {
+     "hi": 0.053259,
+     "lo": 0.00616,
+     "mean": 0.02878
+    },
+    "MG_minus_M": {
+     "hi": 0.002119,
+     "lo": -0.006662,
+     "mean": -0.002252
+    },
+    "M_minus_HLR": {
+     "hi": 0.009713,
+     "lo": -0.005473,
+     "mean": 0.002056
+    },
+    "M_minus_Hstar": {
+     "hi": 0.034992,
+     "lo": 0.007597,
+     "mean": 0.020285
+    },
+    "allhours_Mall_minus_Hstar_all": {
+     "hi": 0.022037,
+     "lo": 0.000218,
+     "mean": 0.010567
+    },
+    "bss_M": {
+     "hi": 0.052235,
+     "lo": 0.033683,
+     "mean": 0.042984
+    },
+    "evening_minus_allhours": {
+     "hi": 0.027096,
+     "lo": -0.006779,
+     "mean": 0.009718
+    },
+    "false_alerts_M_minus_Hstar": {
+     "hi": -0.018149,
+     "lo": -0.572562,
+     "mean": -0.274313
+    },
+    "full_list_M_minus_Hstar": {
+     "hi": 0.05392,
+     "lo": 0.01159,
+     "mean": 0.031252
+    },
+    "severe_recall_M_minus_Hstar": {
+     "hi": 0.112659,
+     "lo": 0.015249,
+     "mean": 0.061104
+    },
+    "system_minus_Hstar": {
+     "hi": 0.020497,
+     "lo": -0.00188,
+     "mean": 0.008986
+    }
+   },
+   "mean_standardised_coefficients": {
+    "H-LR|new": {
+     "h_all28": 0.159749,
+     "h_all7": 0.108987,
+     "h_all84": 0.428151,
+     "h_ev84": -0.204897,
+     "h_evmin84": 0.069507,
+     "lh_rec": -0.125096
+    },
+    "MG|new": {
+     "g_expo84": -0.02113,
+     "g_int": 0.045821,
+     "g_stress7": 0.005628,
+     "h_all28": 0.150553,
+     "h_all7": 0.109273,
+     "h_all84": 0.447224,
+     "h_ev84": -0.22048,
+     "h_evmin84": 0.083316,
+     "lh_rec": -0.119933,
+     "v_brief7": -0.047317,
+     "v_brief_d": 0.075542,
+     "v_drop": 0.032168,
+     "v_low7": 0.041142,
+     "v_low_d": 0.01303
+    },
+    "M|new": {
+     "h_all28": 0.159449,
+     "h_all7": 0.10987,
+     "h_all84": 0.427348,
+     "h_ev84": -0.202336,
+     "h_evmin84": 0.070888,
+     "lh_rec": -0.122257,
+     "v_brief7": -0.037677,
+     "v_brief_d": 0.065323,
+     "v_drop": 0.033638,
+     "v_low7": 0.034417,
+     "v_low_d": 0.015656
+    }
+   },
+   "new_list": {
+    "Full": {
+     "auprc": 0.264832,
+     "bss": 0.005554,
+     "cal_intercept": -0.61692,
+     "cal_intercept_range_over_worlds": [
+      -1.7743,
+      -0.0048
+     ],
+     "cal_slope": 0.649067,
+     "cal_slope_range_over_worlds": [
+      -0.0471,
+      1.0101
+     ],
+     "earliness_weeks_mean": 0.961467,
+     "false_alerts_per_100": 11.041287,
+     "lead_median_h_mean_of_world_medians": 79.27,
+     "lead_share_ge48_mean": 0.653873,
+     "p_at_k": 0.286228,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3848,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 138,
+      "tp": 1103
+     },
+     "prevalence": 0.1532,
+     "recall": 0.291302,
+     "severe_recall": 0.393769,
+     "visits_per_finding": 3.584867
+    },
+    "G-LR": {
+     "auprc": 0.161521,
+     "bss": -0.004434,
+     "cal_intercept": -2.12118,
+     "cal_intercept_range_over_worlds": [
+      -3.498,
+      -0.4672
+     ],
+     "cal_slope": -0.2293,
+     "cal_slope_range_over_worlds": [
+      -1.1144,
+      0.809
+     ],
+     "earliness_weeks_mean": 0.928933,
+     "false_alerts_per_100": 12.69496,
+     "lead_median_h_mean_of_world_medians": 77.853333,
+     "lead_share_ge48_mean": 0.651593,
+     "p_at_k": 0.178021,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3832,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 69,
+      "tp": 683
+     },
+     "prevalence": 0.1532,
+     "recall": 0.179196,
+     "severe_recall": 0.197232,
+     "visits_per_finding": 5.696667
+    },
+    "H*": {
+     "auprc": 0.262227,
+     "bss": 0.038607,
+     "cal_intercept": -0.31844,
+     "cal_intercept_range_over_worlds": [
+      -0.6754,
+      0.2596
+     ],
+     "cal_slope": 0.78216,
+     "cal_slope_range_over_worlds": [
+      0.6046,
+      1.0187
+     ],
+     "earliness_weeks_mean": 0.8502,
+     "false_alerts_per_100": 11.1155,
+     "lead_median_h_mean_of_world_medians": 80.707333,
+     "lead_share_ge48_mean": 0.663273,
+     "p_at_k": 0.279468,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3835,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 119,
+      "tp": 1073
+     },
+     "prevalence": 0.1532,
+     "recall": 0.282518,
+     "severe_recall": 0.343272,
+     "visits_per_finding": 3.635333
+    },
+    "H-LR": {
+     "auprc": 0.280059,
+     "bss": 0.04409,
+     "cal_intercept": -0.17622,
+     "cal_intercept_range_over_worlds": [
+      -0.6754,
+      0.2596
+     ],
+     "cal_slope": 0.882087,
+     "cal_slope_range_over_worlds": [
+      0.6046,
+      1.1376
+     ],
+     "earliness_weeks_mean": 0.952067,
+     "false_alerts_per_100": 10.859333,
+     "lead_median_h_mean_of_world_medians": 80.01,
+     "lead_share_ge48_mean": 0.653827,
+     "p_at_k": 0.297697,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3846,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 136,
+      "tp": 1146
+     },
+     "prevalence": 0.1532,
+     "recall": 0.301681,
+     "severe_recall": 0.387829,
+     "visits_per_finding": 3.3752
+    },
+    "H28": {
+     "auprc": 0.1532,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.903067,
+     "false_alerts_per_100": 10.98862,
+     "lead_median_h_mean_of_world_medians": 82.945333,
+     "lead_share_ge48_mean": 0.658787,
+     "p_at_k": 0.286928,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3832,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 134,
+      "tp": 1100
+     },
+     "prevalence": 0.1532,
+     "recall": 0.289836,
+     "severe_recall": 0.381869,
+     "visits_per_finding": 3.5166
+    },
+    "H7": {
+     "auprc": 0.1532,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.903067,
+     "false_alerts_per_100": 10.98862,
+     "lead_median_h_mean_of_world_medians": 82.945333,
+     "lead_share_ge48_mean": 0.658787,
+     "p_at_k": 0.286928,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3832,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 134,
+      "tp": 1100
+     },
+     "prevalence": 0.1532,
+     "recall": 0.289836,
+     "severe_recall": 0.381869,
+     "visits_per_finding": 3.5166
+    },
+    "H84": {
+     "auprc": 0.221838,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.832333,
+     "false_alerts_per_100": 11.54078,
+     "lead_median_h_mean_of_world_medians": 85.352,
+     "lead_share_ge48_mean": 0.66502,
+     "p_at_k": 0.252021,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3835,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 103,
+      "tp": 967
+     },
+     "prevalence": 0.1532,
+     "recall": 0.254151,
+     "severe_recall": 0.297999,
+     "visits_per_finding": 4.024267
+    },
+    "HG-LR": {
+     "auprc": 0.274652,
+     "bss": 0.039564,
+     "cal_intercept": -0.24662,
+     "cal_intercept_range_over_worlds": [
+      -0.7145,
+      0.1025
+     ],
+     "cal_slope": 0.833653,
+     "cal_slope_range_over_worlds": [
+      0.5865,
+      1.0994
+     ],
+     "earliness_weeks_mean": 0.9458,
+     "false_alerts_per_100": 10.870007,
+     "lead_median_h_mean_of_world_medians": 78.300667,
+     "lead_share_ge48_mean": 0.653193,
+     "p_at_k": 0.297941,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3848,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 139,
+      "tp": 1147
+     },
+     "prevalence": 0.1532,
+     "recall": 0.302134,
+     "severe_recall": 0.397363,
+     "visits_per_finding": 3.365133
+    },
+    "HS-LR": {
+     "auprc": 0.271467,
+     "bss": 0.00838,
+     "cal_intercept": -0.517353,
+     "cal_intercept_range_over_worlds": [
+      -1.7228,
+      0.1004
+     ],
+     "cal_slope": 0.71016,
+     "cal_slope_range_over_worlds": [
+      -0.0249,
+      1.094
+     ],
+     "earliness_weeks_mean": 0.9512,
+     "false_alerts_per_100": 10.983913,
+     "lead_median_h_mean_of_world_medians": 83.321333,
+     "lead_share_ge48_mean": 0.652867,
+     "p_at_k": 0.288907,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3843,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 132,
+      "tp": 1112
+     },
+     "prevalence": 0.1532,
+     "recall": 0.293248,
+     "severe_recall": 0.374812,
+     "visits_per_finding": 3.5286
+    },
+    "Hall28": {
+     "auprc": 0.269244,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.922667,
+     "false_alerts_per_100": 10.9907,
+     "lead_median_h_mean_of_world_medians": 82.107333,
+     "lead_share_ge48_mean": 0.653507,
+     "p_at_k": 0.286879,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3832,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 134,
+      "tp": 1100
+     },
+     "prevalence": 0.1532,
+     "recall": 0.289633,
+     "severe_recall": 0.380511,
+     "visits_per_finding": 3.517
+    },
+    "Hrec": {
+     "auprc": 0.19479,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.189067,
+     "false_alerts_per_100": 12.230433,
+     "lead_median_h_mean_of_world_medians": 85.145333,
+     "lead_share_ge48_mean": 0.68028,
+     "p_at_k": 0.213943,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3863,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 97,
+      "tp": 827
+     },
+     "prevalence": 0.1532,
+     "recall": 0.217383,
+     "severe_recall": 0.277102,
+     "visits_per_finding": 4.750067
+    },
+    "M": {
+     "auprc": 0.279617,
+     "bss": 0.042984,
+     "cal_intercept": -0.234187,
+     "cal_intercept_range_over_worlds": [
+      -0.6955,
+      0.213
+     ],
+     "cal_slope": 0.850347,
+     "cal_slope_range_over_worlds": [
+      0.6004,
+      1.0813
+     ],
+     "earliness_weeks_mean": 0.929933,
+     "false_alerts_per_100": 10.841187,
+     "lead_median_h_mean_of_world_medians": 78.262,
+     "lead_share_ge48_mean": 0.651847,
+     "p_at_k": 0.299753,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3850,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 142,
+      "tp": 1155
+     },
+     "prevalence": 0.1532,
+     "recall": 0.304163,
+     "severe_recall": 0.404376,
+     "visits_per_finding": 3.349067
+    },
+    "MG": {
+     "auprc": 0.274294,
+     "bss": 0.0381,
+     "cal_intercept": -0.30806,
+     "cal_intercept_range_over_worlds": [
+      -0.7161,
+      0.0931
+     ],
+     "cal_slope": 0.799987,
+     "cal_slope_range_over_worlds": [
+      0.5851,
+      1.033
+     ],
+     "earliness_weeks_mean": 0.9226,
+     "false_alerts_per_100": 10.885653,
+     "lead_median_h_mean_of_world_medians": 79.203333,
+     "lead_share_ge48_mean": 0.6618,
+     "p_at_k": 0.297501,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3853,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 144,
+      "tp": 1147
+     },
+     "prevalence": 0.1532,
+     "recall": 0.302157,
+     "severe_recall": 0.411069,
+     "visits_per_finding": 3.3744
+    },
+    "Oracle": {
+     "auprc": 1.0,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.049867,
+     "false_alerts_per_100": 1.29404,
+     "lead_median_h_mean_of_world_medians": 89.566667,
+     "lead_share_ge48_mean": 0.684407,
+     "p_at_k": 0.910639,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3582,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 296,
+      "tp": 3264
+     },
+     "prevalence": 0.1532,
+     "recall": 0.85849,
+     "severe_recall": 0.844355,
+     "visits_per_finding": 1.0986
+    },
+    "R": {
+     "auprc": 0.154858,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.125067,
+     "false_alerts_per_100": 13.056967,
+     "lead_median_h_mean_of_world_medians": 87.498,
+     "lead_share_ge48_mean": 0.6873,
+     "p_at_k": 0.155111,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3842,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 48,
+      "tp": 596
+     },
+     "prevalence": 0.1532,
+     "recall": 0.155748,
+     "severe_recall": 0.143553,
+     "visits_per_finding": 6.773533
+    },
+    "S": {
+     "auprc": 0.216044,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 1.012533,
+     "false_alerts_per_100": 11.643673,
+     "lead_median_h_mean_of_world_medians": 79.962,
+     "lead_share_ge48_mean": 0.65856,
+     "p_at_k": 0.246235,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3840,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 90,
+      "tp": 947
+     },
+     "prevalence": 0.1532,
+     "recall": 0.248544,
+     "severe_recall": 0.25838,
+     "visits_per_finding": 4.137533
+    },
+    "V-LR": {
+     "auprc": 0.183299,
+     "bss": 0.001632,
+     "cal_intercept": -0.40166,
+     "cal_intercept_range_over_worlds": [
+      -1.4202,
+      0.5967
+     ],
+     "cal_slope": 0.751807,
+     "cal_slope_range_over_worlds": [
+      0.2577,
+      1.3508
+     ],
+     "earliness_weeks_mean": 1.420533,
+     "false_alerts_per_100": 12.434807,
+     "lead_median_h_mean_of_world_medians": 84.727333,
+     "lead_share_ge48_mean": 0.662733,
+     "p_at_k": 0.192814,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3833,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 69,
+      "tp": 738
+     },
+     "prevalence": 0.1532,
+     "recall": 0.194771,
+     "severe_recall": 0.197919,
+     "visits_per_finding": 5.2684
+    },
+    "Vrule": {
+     "auprc": 0.178856,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 1.878133,
+     "false_alerts_per_100": 12.54874,
+     "lead_median_h_mean_of_world_medians": 86.529333,
+     "lead_share_ge48_mean": 0.68224,
+     "p_at_k": 0.186296,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3842,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 61,
+      "tp": 715
+     },
+     "prevalence": 0.1532,
+     "recall": 0.188638,
+     "severe_recall": 0.175823,
+     "visits_per_finding": 5.571733
+    },
+    "system": {
+     "auprc": 0.1532,
+     "bss": null,
+     "cal_intercept": null,
+     "cal_intercept_range_over_worlds": [
+      null,
+      null
+     ],
+     "cal_slope": null,
+     "cal_slope_range_over_worlds": [
+      null,
+      null
+     ],
+     "earliness_weeks_mean": 0.871867,
+     "false_alerts_per_100": 11.000107,
+     "lead_median_h_mean_of_world_medians": 79.08,
+     "lead_share_ge48_mean": 0.65318,
+     "p_at_k": 0.288454,
+     "pooled": {
+      "picks": 4035,
+      "picks_known": 3845,
+      "pos_known": 3812,
+      "sev_pos": 351,
+      "sev_tp": 132,
+      "tp": 1110
+     },
+     "prevalence": 0.1532,
+     "recall": 0.292573,
+     "severe_recall": 0.380592,
+     "visits_per_finding": 3.490467
+    }
+   },
+   "s5_controls": {
+    "all_rows_minus_prevalence_mean": 0.022926,
+    "all_rows_minus_realised_R_mean": 0.021015,
+    "no_label_null_minus_prevalence_mean": 0.024481,
+    "reference": "the new-list prevalence (the expected P@K of a random order), as the engine computes S-5",
+    "within_weeks_minus_prevalence_mean": 0.032764,
+    "within_weeks_minus_realised_R_mean": 0.030853
+   },
+   "sensitivity_p_at_k": {
+    "K10%": {
+     "H*": 0.244077,
+     "M": 0.251311
+    },
+    "K2.5%": {
+     "H*": 0.324181,
+     "M": 0.35296
+    }
+   },
+   "sizes": {
+    "E_mean": 112.765133,
+    "K_mean": 6.113667,
+    "Q_mean": 39.897067,
+    "k_new_mean": 6.113667,
+    "q_share": 0.3536,
+    "weeks": 44.0
+   },
+   "subgroups": {
+    "area:rural": {
+     "M_minus_Hstar_mean": 0.010839,
+     "worlds_reported": 15
+    },
+    "area:urban": {
+     "M_minus_Hstar_mean": 0.019694,
+     "worlds_reported": 15
+    },
+    "connection:domestic": {
+     "M_minus_Hstar_mean": 0.020766,
+     "worlds_reported": 15
+    },
+    "connection:non-domestic": {
+     "M_minus_Hstar_mean": 0.012107,
+     "worlds_reported": 14
+    },
+    "coverage_tercile:high": {
+     "M_minus_Hstar_mean": 0.024224,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:low": {
+     "M_minus_Hstar_mean": 0.010978,
+     "worlds_reported": 15
+    },
+    "coverage_tercile:mid": {
+     "M_minus_Hstar_mean": 0.022153,
+     "worlds_reported": 15
+    },
+    "region:MH": {
+     "M_minus_Hstar_mean": 0.023902,
+     "worlds_reported": 15
+    },
+    "region:other": {
+     "M_minus_Hstar_mean": 0.018443,
+     "worlds_reported": 15
+    }
+   },
+   "worlds": 15
+  }
+ },
+ "unit": "mean over the worlds of each type; P@K is the share of picks with a known label that had a next-week evening interruption; false alerts per 100 population location-weeks; lead time in hours",
+ "versions": {
+  "code_fingerprint": "76b5d949c83a8e03",
+  "config_hash": "412383071d966cf9",
+  "engine": "di-5.0",
+  "protocol": "protocol-v5",
+  "world": "world-v5.0"
+ }
+}

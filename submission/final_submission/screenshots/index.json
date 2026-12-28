@@ -1,0 +1,125 @@
+{
+ "product": "vpp-1.1",
+ "evidence": "SIMULATED on SYNTHETIC homes",
+ "pictures": [
+  {
+   "file": "01_front_page.png",
+   "caption": "Front page: what UrjaSetu is, and the typical evening replayed on 40 synthetic homes.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:21.374Z",
+   "sha256": "8796b4a21a886ca40b6caf018b75f90fe45363a932e61832111f317f737fc81e"
+  },
+  {
+   "file": "02_operator_console.png",
+   "caption": "The operator console at 16:00: when supply runs short, what to do, and why tonight.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:23.763Z",
+   "sha256": "333bc0fdad261788c06537bcdce5b82a4b0dfa6decf8dc86eb783572271c309f"
+  },
+  {
+   "file": "03_forty_homes.png",
+   "caption": "The simulated street: forty homes on one 63 kVA transformer.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:23.861Z",
+   "sha256": "af3bb63d21cbdb3905ba7253e4f69abadd4ea74c0350213abef5bec28af5319e"
+  },
+  {
+   "file": "04_forecast.png",
+   "caption": "Demand forecast for every quarter hour with its likely range, against the power available.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:25.649Z",
+   "sha256": "cc6b326e9b1e6f0938861af8afe05a87391c4d90851a24ba6b1fa17dd65e2359"
+  },
+  {
+   "file": "05_homes_and_batteries.png",
+   "caption": "Every home and battery: who can help tonight, and the reason for each that cannot.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:27.453Z",
+   "sha256": "2d023a8457bf32d474243a9d349023ec20e4cd4f2c5ca64707ff04c7507ebac8"
+  },
+  {
+   "file": "06_event_plan.png",
+   "caption": "The planned event: requested, planned and expected energy, and what stays open.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:29.036Z",
+   "sha256": "74e7c006e10bf12dcd33da1da78d932ca01b849f1e4bf2494cc6fb11b22d5690"
+  },
+  {
+   "file": "07_safety_check.png",
+   "caption": "The independent safety check with 38 rules, why homes were left out, and the limits applied.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:29.135Z",
+   "sha256": "992dd4fb7c0aa4e49a79384ba20e3e45f23df442680d2543e591e13bdcdefeba"
+  },
+  {
+   "file": "08_grid_check.png",
+   "caption": "The grid check by phase: two homes held back because their refill would load a full phase. Phases are assumed.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:29.258Z",
+   "sha256": "6dc9082c729ead6095f27496802515769bf2de14af198e48d976a455574315f3"
+  },
+  {
+   "file": "09_household_answers.png",
+   "caption": "The simulated answers: one yes, one no, one without an answer.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:31.902Z",
+   "sha256": "6c36fa7ae8a6257ac0e06acb57e6927a5a7d002c28536db3dea8ae7edeb1586a"
+  },
+  {
+   "file": "10_event_result.png",
+   "caption": "The same evening with and without the event: 0.29 kWh from one home, shortage 1.37 to 1.14 kWh.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:33.491Z",
+   "sha256": "ae313c4e4d8284630d2c22598277eed6a50e9839eba386b61342a50af8bffb77"
+  },
+  {
+   "file": "11_battery_decisions.png",
+   "caption": "What each battery did, with the safety decision at planning and the one at its start.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:33.583Z",
+   "sha256": "1373ef24e2460e1235cef08c845e940fb92ef5007288a7661cf87faa286425f0"
+  },
+  {
+   "file": "12_refill.png",
+   "caption": "The refill after the event: 0.54 kWh comes back for 0.29 kWh given.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:33.648Z",
+   "sha256": "dc6efd28b90a6a9f3d84eadfb8d1ddab6bb53095a7a33746635036f64c6beedf"
+  },
+  {
+   "file": "13_settlement.png",
+   "caption": "The accounts of operator, homes and both together, at illustrative prices. The evening loses ₹13.40.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:35.198Z",
+   "sha256": "da00fcb032f20ad4bb862e08ed89196550f75088c0ab2ac69157f89edb2c4dc1"
+  },
+  {
+   "file": "14_conclusion.png",
+   "caption": "What worked, what did not and what nobody has tested.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:35.263Z",
+   "sha256": "b4b8fd9896d6909509400d1f0a32d57ffaadedf7acf81b93320654c4057b0a42"
+  },
+  {
+   "file": "15_audit_record.png",
+   "caption": "The event report: every step in order, in a record that shows any change.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:35.370Z",
+   "sha256": "257ea48f3e0f74fd32f88a96f29c94e72c81d34f3eb17ee409fbc825bddfed44"
+  },
+  {
+   "file": "16_three_evenings.png",
+   "caption": "Typical, favourable and adverse evening side by side. On the adverse one the event makes the shortage larger.",
+   "seed": 987071,
+   "taken": "2026-12-27T15:26:37.235Z",
+   "sha256": "1776363b77a77b11c7672ff9af0a6eca2026e9cdb92d76d858428de1f94b2f90"
+  },
+  {
+   "file": "17_adverse_evening.png",
+   "caption": "The adverse evening: the refill makes the shortage larger, 0.09 to 0.10 kWh.",
+   "seed": 987002,
+   "taken": "2026-12-27T15:26:40.698Z",
+   "sha256": "d823e418d0b11861d5d91fb0d101ac06e4d0d487718a002ad6b901ec6989d75c"
+  }
+ ]
+}

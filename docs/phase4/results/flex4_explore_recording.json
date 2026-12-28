@@ -1,0 +1,280 @@
+{
+ "label": "SIMULATED - synthetic subdivision, synthetic loads and calibrated synthetic system context; not MSEDCL data, not integrated with any utility system, no work order issued",
+ "question": "event history (H) versus UrjaSetu (U) when fewer trips are recorded as complaints",
+ "rates": [
+  0.1,
+  0.25,
+  0.5,
+  0.75
+ ],
+ "registered_rate": 0.75,
+ "seconds": 300.9,
+ "seeds": [
+  961001,
+  961002,
+  961003,
+  961004,
+  961005,
+  961006,
+  961007,
+  961008,
+  961009,
+  961010,
+  961011,
+  961012,
+  961013,
+  961014,
+  961015,
+  961016,
+  961017,
+  961018,
+  961019,
+  961020,
+  961021,
+  961022,
+  961023,
+  961024,
+  961025,
+  961026,
+  961027,
+  961028,
+  961029,
+  961030,
+  961031,
+  961032,
+  961033,
+  961034,
+  961035,
+  961036,
+  961037,
+  961038,
+  961039,
+  961040
+ ],
+ "source": {
+  "file_check": "manifest SHA-256 verified",
+  "git": {
+   "git_commit": "c379fdfd980d357df42b60066a0f40f048d94754",
+   "git_dirty": false,
+   "git_dirty_files_sha256": null
+  },
+  "manifest_sha256": "281cd7dd875ffabba6e6613448d5e584b7edac01887701a1ccaaee2d99e2c0bd",
+  "run_dir": "runs/flex4/20261223T100056Z-095f8e32",
+  "versions": {
+   "code_fingerprint": "6a87f84da1d88523",
+   "engine": "flex-4.0",
+   "gate": "gate-v4",
+   "protocol": "protocol-v4",
+   "v1_fingerprint": "1a7692718da31eec",
+   "v2_fingerprint": "b7b2498206a6416b",
+   "world": "world-v4.0"
+  }
+ },
+ "status": "EXPLORATORY: not registered, not a gate, development seeds only",
+ "summary": {
+  "0.1": {
+   "G": {
+    "avoided_gap_cih": 7302.7875,
+    "missed_critical": 8.525,
+    "p_at_12": 0.5833333333333334
+   },
+   "H": {
+    "avoided_gap_cih": 13446.4625,
+    "missed_critical": 4.25,
+    "p_at_12": 0.9479166666666667
+   },
+   "O-benefit": {
+    "avoided_gap_cih": 13906.55625,
+    "missed_critical": 3.6,
+    "p_at_12": 0.9958333333333333
+   },
+   "Q": {
+    "avoided_gap_cih": 6888.9,
+    "missed_critical": 8.25,
+    "p_at_12": 0.6166666666666667
+   },
+   "S": {
+    "avoided_gap_cih": 6945.8875,
+    "missed_critical": 8.45,
+    "p_at_12": 0.6083333333333333
+   },
+   "U": {
+    "avoided_gap_cih": 13621.75625,
+    "missed_critical": 4.4,
+    "p_at_12": 0.9229166666666666
+   },
+   "U-allhours": {
+    "avoided_gap_cih": 13535.1125,
+    "missed_critical": 4.5,
+    "p_at_12": 0.9270833333333333
+   },
+   "U_minus_H_avoided_gap_cih": {
+    "ci95": [
+     -91.64390625,
+     480.0189062499998
+    ],
+    "mean": 175.29375
+   },
+   "U_minus_H_p_at_12": {
+    "ci95": [
+     -0.04791666666666667,
+     -0.004166666666666663
+    ],
+    "mean": -0.025
+   }
+  },
+  "0.25": {
+   "G": {
+    "avoided_gap_cih": 7302.7875,
+    "missed_critical": 8.525,
+    "p_at_12": 0.5833333333333334
+   },
+   "H": {
+    "avoided_gap_cih": 13492.8875,
+    "missed_critical": 4.15,
+    "p_at_12": 0.9708333333333332
+   },
+   "O-benefit": {
+    "avoided_gap_cih": 13906.55625,
+    "missed_critical": 3.6,
+    "p_at_12": 0.9958333333333333
+   },
+   "Q": {
+    "avoided_gap_cih": 6888.9,
+    "missed_critical": 8.25,
+    "p_at_12": 0.6166666666666667
+   },
+   "S": {
+    "avoided_gap_cih": 6945.8875,
+    "missed_critical": 8.45,
+    "p_at_12": 0.6083333333333333
+   },
+   "U": {
+    "avoided_gap_cih": 13567.25,
+    "missed_critical": 4.4,
+    "p_at_12": 0.9229166666666666
+   },
+   "U-allhours": {
+    "avoided_gap_cih": 13429.65625,
+    "missed_critical": 4.5,
+    "p_at_12": 0.9270833333333333
+   },
+   "U_minus_H_avoided_gap_cih": {
+    "ci95": [
+     -175.38265625,
+     335.825
+    ],
+    "mean": 74.3625
+   },
+   "U_minus_H_p_at_12": {
+    "ci95": [
+     -0.07296874999999997,
+     -0.024999999999999988
+    ],
+    "mean": -0.04791666666666666
+   }
+  },
+  "0.5": {
+   "G": {
+    "avoided_gap_cih": 7302.7875,
+    "missed_critical": 8.525,
+    "p_at_12": 0.5833333333333334
+   },
+   "H": {
+    "avoided_gap_cih": 13426.475,
+    "missed_critical": 4.175,
+    "p_at_12": 0.9625
+   },
+   "O-benefit": {
+    "avoided_gap_cih": 13906.55625,
+    "missed_critical": 3.6,
+    "p_at_12": 0.9958333333333333
+   },
+   "Q": {
+    "avoided_gap_cih": 6888.9,
+    "missed_critical": 8.25,
+    "p_at_12": 0.6166666666666667
+   },
+   "S": {
+    "avoided_gap_cih": 6945.8875,
+    "missed_critical": 8.45,
+    "p_at_12": 0.6083333333333333
+   },
+   "U": {
+    "avoided_gap_cih": 13567.25625,
+    "missed_critical": 4.425,
+    "p_at_12": 0.9229166666666666
+   },
+   "U-allhours": {
+    "avoided_gap_cih": 13429.6625,
+    "missed_critical": 4.5,
+    "p_at_12": 0.9270833333333333
+   },
+   "U_minus_H_avoided_gap_cih": {
+    "ci95": [
+     -129.5153125,
+     423.72999999999985
+    ],
+    "mean": 140.78125
+   },
+   "U_minus_H_p_at_12": {
+    "ci95": [
+     -0.0625,
+     -0.018750000000000006
+    ],
+    "mean": -0.03958333333333334
+   }
+  },
+  "0.75": {
+   "G": {
+    "avoided_gap_cih": 7302.7875,
+    "missed_critical": 8.525,
+    "p_at_12": 0.5833333333333334
+   },
+   "H": {
+    "avoided_gap_cih": 13509.53125,
+    "missed_critical": 4.175,
+    "p_at_12": 0.9645833333333332
+   },
+   "O-benefit": {
+    "avoided_gap_cih": 13906.55625,
+    "missed_critical": 3.6,
+    "p_at_12": 0.9958333333333333
+   },
+   "Q": {
+    "avoided_gap_cih": 6888.9,
+    "missed_critical": 8.25,
+    "p_at_12": 0.6166666666666667
+   },
+   "S": {
+    "avoided_gap_cih": 6945.8875,
+    "missed_critical": 8.45,
+    "p_at_12": 0.6083333333333333
+   },
+   "U": {
+    "avoided_gap_cih": 13549.25625,
+    "missed_critical": 4.425,
+    "p_at_12": 0.925
+   },
+   "U-allhours": {
+    "avoided_gap_cih": 13429.6625,
+    "missed_critical": 4.5,
+    "p_at_12": 0.9270833333333333
+   },
+   "U_minus_H_avoided_gap_cih": {
+    "ci95": [
+     -213.16921875,
+     310.9475
+    ],
+    "mean": 39.725
+   },
+   "U_minus_H_p_at_12": {
+    "ci95": [
+     -0.060416666666666674,
+     -0.01875000000000001
+    ],
+    "mean": -0.03958333333333334
+   }
+  }
+ }
+}

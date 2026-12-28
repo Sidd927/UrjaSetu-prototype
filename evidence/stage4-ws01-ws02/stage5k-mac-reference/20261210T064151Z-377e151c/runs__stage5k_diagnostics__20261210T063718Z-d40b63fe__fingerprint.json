@@ -1,0 +1,448 @@
+{
+ "binaries_sha256": {
+  "numpy/_core/_multiarray_umath.cpython-312-darwin.so": "b96123b811488473c23efa6d45f196641463c928372ff896785813b821aed652",
+  "numpy/linalg/_umath_linalg.cpython-312-darwin.so": "86f2c3a5e1a516211e144ba13d90c18b9db903477fa66154ee5cdc4cc59c3067",
+  "numpy/random/_bounded_integers.cpython-312-darwin.so": "0e08cf005eb9fb8378086928485ce30cfb12cd2bba411b6dd7202124734c2b75",
+  "numpy/random/_common.cpython-312-darwin.so": "ecd16f24eea4c44bf28cb718300f4156cc99c1725dbeda82bb447066976cacdd",
+  "numpy/random/_generator.cpython-312-darwin.so": "391cf5d6d41959c14abe10d1108a6bfe664dd12677ae9f88abf57d35447524a8",
+  "numpy/random/_pcg64.cpython-312-darwin.so": "0230f385549bca10636d49991e15c021ced23c705bedde086fc72a6276c611b4",
+  "numpy/random/bit_generator.cpython-312-darwin.so": "8a1bba22fafd2ed834c3cd7e95cc2a5a4abc09fe27004949d18e04ab2dd4d277",
+  "scipy/.dylibs/libgcc_s.1.1.dylib": "76ef5f8847dbf656bc2b2cb91f8a08f47589259151e809b11fb30334485503a9",
+  "scipy/.dylibs/libgfortran.5.dylib": "309aa581ea231790ecd99932f5be4b77e99e3fb820d2b127ab8ec3993160095f",
+  "scipy/.dylibs/libquadmath.0.dylib": "240cd8c9bc65a7f61f8f0c69db2699eb1fdb7f5dc226ebfce01559f9a33ade6d",
+  "scipy/linalg/_fblas.cpython-312-darwin.so": "6502e4e093d03932479317d45bfea018ef0999bc5c4bd46687253322c13e9448",
+  "scipy/linalg/_flapack.cpython-312-darwin.so": "430d25bffa6a2d20794bd36289064101af7d58b77a5a9d3ce561df60329eff7b",
+  "sklearn/.dylibs/libomp.dylib": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+  "sklearn/_loss/_loss.cpython-312-darwin.so": "39d4f323d9cf2fab5dbd68fddf8b32650b9f3b2e25e44a1ccfb3ced9437ed96d",
+  "sklearn/_loss/_loss.pyx.tp": "3ca0415f79fa01222de48b99629f05e1f59e7b974add14cd57232b24a81f12b0",
+  "sklearn/ensemble/_hist_gradient_boosting/_binning.cpython-312-darwin.so": "b7abb3eb145372d7fcc34a060e34bc91493afa5f534dcfda8342badc6a600726",
+  "sklearn/ensemble/_hist_gradient_boosting/_bitset.cpython-312-darwin.so": "4a52fb227dd298cfbc7a4dc3ff75a4c2efd1b5086f08da22e052ff4ed5f5da9a",
+  "sklearn/ensemble/_hist_gradient_boosting/_gradient_boosting.cpython-312-darwin.so": "99b627c6753bfa405d770d43422d4433aacc90abab06a0d33195b77e9e9f51d0",
+  "sklearn/ensemble/_hist_gradient_boosting/_predictor.cpython-312-darwin.so": "c163e5428d205bdf57517822856ebe86088bc1d5190d59886550129dcf122654",
+  "sklearn/ensemble/_hist_gradient_boosting/common.cpython-312-darwin.so": "eb7ab5b01fd121f836bffbdcfd436c47ce3492dbfdda06d6062e4f18e2107ce8",
+  "sklearn/ensemble/_hist_gradient_boosting/histogram.cpython-312-darwin.so": "8ea5a68412d8fdd0dbf9136dec5aacd153112ccb68fd9e46461bc3eca6bf0e94",
+  "sklearn/ensemble/_hist_gradient_boosting/splitting.cpython-312-darwin.so": "68ad6c81ae3900bd5723f453c5881c9e1495e16a673faa90c5474de1280f56cd",
+  "sklearn/utils/_openmp_helpers.cpython-312-darwin.so": "58c17c66a5e6763e540c84fed0e73f163f4f073b9e8ac21b9bc35cd715119bbd"
+ },
+ "byteorder": "little",
+ "cpu": {
+  "hw.logicalcpu": "10",
+  "hw.model": "Mac17,4",
+  "hw.optional": [
+   "hw.optional.arm.AdvSIMD: 1",
+   "hw.optional.arm.AdvSIMD_HPFPCvt: 1",
+   "hw.optional.arm.FEAT_AES: 1",
+   "hw.optional.arm.FEAT_AFP: 1",
+   "hw.optional.arm.FEAT_BF16: 1",
+   "hw.optional.arm.FEAT_BTI: 1",
+   "hw.optional.arm.FEAT_CRC32: 1",
+   "hw.optional.arm.FEAT_CSSC: 1",
+   "hw.optional.arm.FEAT_CSV2: 1",
+   "hw.optional.arm.FEAT_CSV3: 1",
+   "hw.optional.arm.FEAT_DIT: 1",
+   "hw.optional.arm.FEAT_DPB2: 1",
+   "hw.optional.arm.FEAT_DPB: 1",
+   "hw.optional.arm.FEAT_DotProd: 1",
+   "hw.optional.arm.FEAT_EBF16: 1",
+   "hw.optional.arm.FEAT_ECV: 1",
+   "hw.optional.arm.FEAT_FCMA: 1",
+   "hw.optional.arm.FEAT_FHM: 1",
+   "hw.optional.arm.FEAT_FP16: 1",
+   "hw.optional.arm.FEAT_FPAC: 1",
+   "hw.optional.arm.FEAT_FPACCOMBINE: 1",
+   "hw.optional.arm.FEAT_FRINTTS: 1",
+   "hw.optional.arm.FEAT_FlagM2: 1",
+   "hw.optional.arm.FEAT_FlagM: 1",
+   "hw.optional.arm.FEAT_HBC: 1",
+   "hw.optional.arm.FEAT_I8MM: 1",
+   "hw.optional.arm.FEAT_JSCVT: 1",
+   "hw.optional.arm.FEAT_LRCPC2: 1",
+   "hw.optional.arm.FEAT_LRCPC: 1",
+   "hw.optional.arm.FEAT_LSE2: 1",
+   "hw.optional.arm.FEAT_LSE: 1",
+   "hw.optional.arm.FEAT_MTE2: 1",
+   "hw.optional.arm.FEAT_MTE4: 1",
+   "hw.optional.arm.FEAT_MTE: 1",
+   "hw.optional.arm.FEAT_MTE_CANONICAL_TAGS: 1",
+   "hw.optional.arm.FEAT_MTE_NO_ADDRESS_TAGS: 1",
+   "hw.optional.arm.FEAT_MTE_STORE_ONLY: 1",
+   "hw.optional.arm.FEAT_PACIMP: 1",
+   "hw.optional.arm.FEAT_PAuth2: 1",
+   "hw.optional.arm.FEAT_PAuth: 1",
+   "hw.optional.arm.FEAT_PMULL: 1",
+   "hw.optional.arm.FEAT_RDM: 1",
+   "hw.optional.arm.FEAT_RPRES: 1",
+   "hw.optional.arm.FEAT_SB: 1",
+   "hw.optional.arm.FEAT_SHA1: 1",
+   "hw.optional.arm.FEAT_SHA256: 1",
+   "hw.optional.arm.FEAT_SHA3: 1",
+   "hw.optional.arm.FEAT_SHA512: 1",
+   "hw.optional.arm.FEAT_SME2: 1",
+   "hw.optional.arm.FEAT_SME2p1: 1",
+   "hw.optional.arm.FEAT_SME: 1",
+   "hw.optional.arm.FEAT_SME_B16B16: 1",
+   "hw.optional.arm.FEAT_SME_F16F16: 1",
+   "hw.optional.arm.FEAT_SME_F64F64: 1",
+   "hw.optional.arm.FEAT_SME_I16I64: 1",
+   "hw.optional.arm.FEAT_SVE_B16B16: 1",
+   "hw.optional.arm.FEAT_WFxT: 1",
+   "hw.optional.arm.FP_SyncExceptions: 1",
+   "hw.optional.arm.SME_B16F32: 1",
+   "hw.optional.arm.SME_BI32I32: 1",
+   "hw.optional.arm.SME_F16F32: 1",
+   "hw.optional.arm.SME_F32F32: 1",
+   "hw.optional.arm.SME_I16I32: 1",
+   "hw.optional.arm.SME_I8I32: 1",
+   "hw.optional.arm64: 1",
+   "hw.optional.armv8_1_atomics: 1",
+   "hw.optional.armv8_2_fhm: 1",
+   "hw.optional.armv8_2_sha3: 1",
+   "hw.optional.armv8_2_sha512: 1",
+   "hw.optional.armv8_3_compnum: 1",
+   "hw.optional.armv8_crc32: 1",
+   "hw.optional.armv8_gpi: 1",
+   "hw.optional.floatingpoint: 1",
+   "hw.optional.neon: 1",
+   "hw.optional.neon_fp16: 1",
+   "hw.optional.neon_hpfp: 1",
+   "hw.optional.ucnormal_mem: 1"
+  ],
+  "hw.perflevel0.physicalcpu": "4",
+  "hw.perflevel1.physicalcpu": "6",
+  "hw.physicalcpu": "10",
+  "kern.osproductversion": "27.0.1",
+  "kern.osversion": "26A434",
+  "machdep.cpu.brand_string": "Apple M5",
+  "os_cpu_count": 10,
+  "sysctl.proc_translated": "0"
+ },
+ "distributions": [
+  "PyYAML==6.0.3",
+  "Pygments==2.21.0",
+  "annotated-doc==0.0.5",
+  "annotated-types==0.8.0",
+  "anyio==4.16.0",
+  "ast_serialize==0.13.1",
+  "cachebox==5.2.3",
+  "certifi==2026.10.23",
+  "charset-normalizer==3.5.2",
+  "click==8.5.0",
+  "cloudpickle==3.1.2",
+  "colorama==0.4.6",
+  "deepdiff==9.1.0",
+  "et_xmlfile==2.0.0",
+  "fastapi==0.141.1",
+  "geojson==3.3.0",
+  "h11==0.16.0",
+  "httpcore==1.0.9",
+  "httpx==0.28.1",
+  "hypothesis==6.170.5",
+  "idna==3.20",
+  "iniconfig==2.3.1",
+  "joblib==1.6.0",
+  "librt==0.16.0",
+  "lightgbm==4.7.0",
+  "llvmlite==0.50.0",
+  "mypy==2.4.0",
+  "mypy_extensions==1.1.0",
+  "narwhals==2.28.0",
+  "networkx==3.7",
+  "numba==0.68.1",
+  "numpy==2.4.6",
+  "openpyxl==3.1.5",
+  "orderly-set==5.5.0",
+  "packaging==26.3",
+  "pandapower==3.5.6",
+  "pandas==2.3.3",
+  "pandera==0.35.0",
+  "pathspec==1.1.1",
+  "pip==26.3",
+  "pluggy==1.7.0",
+  "pydantic==2.14.1",
+  "pydantic_core==2.50.1",
+  "pytest==9.2.0",
+  "python-dateutil==4.0.0",
+  "pytz==2026.6",
+  "requests==2.34.2",
+  "ruff==0.17.1",
+  "scikit-learn==1.7.2",
+  "scipy==1.18.1",
+  "sortedcontainers==2.4.0",
+  "starlette==1.10.0",
+  "threadpoolctl==3.7.0",
+  "tqdm==4.70.1",
+  "typeguard==4.6.0",
+  "types-PyYAML==6.0.12.20260906",
+  "typing-inspect==0.9.0",
+  "typing-inspection==0.4.4",
+  "typing_extensions==4.16.0",
+  "tzdata==2026.6",
+  "urjasetu==0.2.0",
+  "urjasetu==0.2.0",
+  "urllib3==2.8.0",
+  "uvicorn==0.54.0"
+ ],
+ "distributions_sha256": "b84c54fdaffdefb81d773ab26e73ac2919476ff565cc77377788f1f3f3c46142",
+ "float_info": "sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1)",
+ "git_head": "4697d47809b4c1d0fa39af0f89515e82fdcbc695",
+ "git_status_porcelain": "?? scripts/stage5k_platform_trace.py",
+ "lab_fingerprints": {
+  "harness_fp": "2be1bca6bb1d2685e69421fd74b476eaa6cb4c5ddb75e9873a1fc2fd1ab15f37",
+  "measurement_fp": "4816468cb4b4d6edfc955b6d98372cf5ebb057501542e132b8417dbce86fdbdd",
+  "orchestration_fp": "b4b8c0f7296b8eab4a8b5c1672ec62d79d8c60770832c1e686f4d1fddbbb3a09",
+  "physics_fp": "895f470603ec6c4859671280989d1b7cd832208946fbba0b319d3532a1795697"
+ },
+ "label": "SIMULATED diagnostic; synthetic data",
+ "libc": [
+  "",
+  ""
+ ],
+ "mac_ver": "27.0.1",
+ "numeric_env": {
+  "KMP_DUPLICATE_LIB_OK": "True",
+  "KMP_INIT_AT_FORK": "FALSE"
+ },
+ "numpy": {
+  "cpu_baseline": [
+   "NEON",
+   "NEON_FP16",
+   "NEON_VFPV4",
+   "ASIMD"
+  ],
+  "cpu_dispatch": [
+   "ASIMDHP",
+   "ASIMDDP",
+   "ASIMDFHM"
+  ],
+  "cpu_features_available": [
+   "ASIMD",
+   "ASIMDDP",
+   "ASIMDHP",
+   "FPHP",
+   "NEON",
+   "NEON_FP16",
+   "NEON_VFPV4"
+  ],
+  "show_config": {
+   "Build Dependencies": {
+    "blas": {
+     "detection method": "system",
+     "found": true,
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "name": "accelerate",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown",
+     "version": "unknown"
+    },
+    "lapack": {
+     "detection method": "system",
+     "found": true,
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "name": "accelerate",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown",
+     "version": "unknown"
+    }
+   },
+   "Compilers": {
+    "c": {
+     "commands": "cc",
+     "linker": "ld64",
+     "name": "clang",
+     "version": "15.0.0"
+    },
+    "c++": {
+     "commands": "c++",
+     "linker": "ld64",
+     "name": "clang",
+     "version": "15.0.0"
+    },
+    "cython": {
+     "commands": "cython",
+     "linker": "cython",
+     "name": "cython",
+     "version": "3.2.4"
+    }
+   },
+   "Machine Information": {
+    "build": {
+     "cpu": "aarch64",
+     "endian": "little",
+     "family": "aarch64",
+     "system": "darwin"
+    },
+    "host": {
+     "cpu": "aarch64",
+     "endian": "little",
+     "family": "aarch64",
+     "system": "darwin"
+    }
+   },
+   "Python Information": {
+    "path": "/private/var/folders/k4/_09nqs851t35bpkk8lr_p43c0000gn/T/build-env-06m09v1u/bin/python",
+    "version": "3.12"
+   },
+   "SIMD Extensions": {
+    "baseline": [
+     "NEON",
+     "NEON_FP16",
+     "NEON_VFPV4",
+     "ASIMD"
+    ],
+    "found": [
+     "ASIMDHP",
+     "ASIMDDP"
+    ],
+    "not found": [
+     "ASIMDFHM"
+    ]
+   }
+  },
+  "show_runtime": "[{'numpy_version': '2.4.6',\n  'python': '3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 21.0.0 '\n            '(clang-2100.0.123.102)]',\n  'uname': uname_result(system='Darwin', node='<host>', release='27.0.0', version='Darwin Kernel Version 27.0.0: Tue Aug 11 21:02:59 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T8142', machine='arm64')},\n {'simd_extensions': {'baseline': ['NEON', 'NEON_FP16', 'NEON_VFPV4', 'ASIMD'],\n                      'found': ['ASIMDHP', 'ASIMDDP'],\n                      'not_found': ['ASIMDFHM']}},\n {'ignore_floating_point_errors_in_matmul': True},\n {'filepath': '/Users/<user>/Projects/UrjaSetu/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib',\n  'internal_api': 'openmp',\n  'num_threads': 10,\n  'prefix': 'libomp',\n  'user_api': 'openmp',\n  'version': None}]\n",
+  "version": "2.4.6"
+ },
+ "platform": "macOS-27.0.1-arm64-arm-64bit",
+ "python": {
+  "build": [
+   "main",
+   "Mar  3 2026 12:39:30"
+  ],
+  "compiler": "Clang 21.0.0 (clang-2100.0.123.102)",
+  "implementation": "CPython",
+  "version": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 21.0.0 (clang-2100.0.123.102)]"
+ },
+ "reference_platform": {
+  "actual": {
+   "machine": "arm64",
+   "numpy": "2.4.6",
+   "python": "3.12",
+   "scikit-learn": "1.7.2",
+   "scipy": "1.18.1",
+   "system": "Darwin"
+  },
+  "expected": {
+   "machine": "arm64",
+   "numpy": "2.4.6",
+   "python": "3.12",
+   "scikit-learn": "1.7.2",
+   "scipy": "1.18.1",
+   "system": "Darwin"
+  },
+  "is_reference": true,
+  "mismatches": {}
+ },
+ "scipy": {
+  "show_config": {
+   "Build Dependencies": {
+    "blas": {
+     "cython blas ilp64": false,
+     "detection method": "extraframeworks",
+     "found": true,
+     "has ilp64": false,
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "name": "Accelerate",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown",
+     "version": "unknown"
+    },
+    "lapack": {
+     "detection method": "extraframeworks",
+     "found": true,
+     "has ilp64": false,
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "name": "Accelerate",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown",
+     "version": "unknown"
+    },
+    "pybind11": {
+     "detection method": "config-tool",
+     "include directory": "unknown",
+     "name": "pybind11",
+     "version": "3.0.4"
+    }
+   },
+   "Compilers": {
+    "c": {
+     "commands": "cc",
+     "linker": "ld64",
+     "name": "clang",
+     "version": "15.0.0"
+    },
+    "c++": {
+     "commands": "c++",
+     "linker": "ld64",
+     "name": "clang",
+     "version": "15.0.0"
+    },
+    "cython": {
+     "commands": "cython",
+     "linker": "cython",
+     "name": "cython",
+     "version": "3.2.9"
+    },
+    "fortran": {
+     "commands": "gfortran",
+     "linker": "ld64",
+     "name": "gcc",
+     "version": "13.4.0"
+    },
+    "pythran": {
+     "include directory": "../../../../../../../private/var/folders/g3/pffjr_y96bq06blnkf72x_hw0000gn/T/build-env-qsdhhi00/lib/python3.12/site-packages/pythran",
+     "version": "0.19.0"
+    }
+   },
+   "Machine Information": {
+    "build": {
+     "cpu": "aarch64",
+     "endian": "little",
+     "family": "aarch64",
+     "system": "darwin"
+    },
+    "cross-compiled": false,
+    "host": {
+     "cpu": "aarch64",
+     "endian": "little",
+     "family": "aarch64",
+     "system": "darwin"
+    }
+   },
+   "Python Information": {
+    "path": "/private/var/folders/g3/pffjr_y96bq06blnkf72x_hw0000gn/T/build-env-qsdhhi00/bin/python",
+    "version": "3.12"
+   }
+  },
+  "version": "1.18.1"
+ },
+ "sklearn": {
+  "openmp_effective_n_threads": 10,
+  "openmp_enabled": true,
+  "version": "1.7.2"
+ },
+ "threadpoolctl": {
+  "info": [
+   {
+    "filepath": "/Users/<user>/Projects/UrjaSetu/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+    "internal_api": "openmp",
+    "num_threads": 10,
+    "prefix": "libomp",
+    "user_api": "openmp",
+    "version": null
+   }
+  ],
+  "version": "3.7.0"
+ },
+ "tool": "stage5k-trace-2",
+ "uname": {
+  "machine": "arm64",
+  "node": "<host>",
+  "processor": "arm",
+  "release": "27.0.0",
+  "system": "Darwin",
+  "version": "Darwin Kernel Version 27.0.0: Tue Aug 11 21:02:59 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T8142"
+ }
+}

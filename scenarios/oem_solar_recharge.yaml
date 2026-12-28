@@ -1,0 +1,6 @@
+description: >-
+  Hypothetical future: 60% of participants have OEM flex-ready inverters (EP-4) that defer post-event
+  recharge to the next solar window. Assumes a manufacturer interface that has NOT been verified to exist.
+fleet:
+  mechanism_mix: {EP1: 0.2, EP2: 0.15, EP3: 0.05, EP4: 0.6}
+dispatch: {ep4_charge_defer_to_solar: true}

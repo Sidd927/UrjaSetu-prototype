@@ -1,0 +1,312 @@
+{
+ "legacy_code_fingerprint": "98e61ff58153",
+ "presets": {
+  "estop_demo": {
+   "meta": {
+    "config_hash": "b50554452a89d19f919efdff77e28627f8a5043c68bbf5a6fc21765657d2ad8c",
+    "description": "Operator emergency stop at 19:00 on day 10 during an active event: all active events end, no new dispatch is issued for the rest of the season, and the intervention is recorded in the audit trail.",
+    "mode": "SIMULATION \u2014 synthetic data; no real devices or households",
+    "provenance": {
+     "data": "SYNTHETIC",
+     "prices_costs": "ASSUMPTION",
+     "results": "SIMULATED"
+    },
+    "scenario": "estop_demo",
+    "seed": 20261121
+   },
+   "projection_sha256": "2862b12a3020c95289a59aaf7a1672ad9bb8ed1217d4f8456e7b9bdadbe3f98d",
+   "sections": {
+    "assumptions": "8285461e754a472c1ac2cc5989a726ba9edd5a18c3198c03b2881d724b8f3f14",
+    "audit": "a5ca00fa2837415e6a951626f6ad217d5b332c07ff14ebcdb423178c0747e593",
+    "config": "b50554452a89d19f919efdff77e28627f8a5043c68bbf5a6fc21765657d2ad8c",
+    "decisions": "dec22f74dedde9549c8bfce8b17552b1c6793ba7ed3cfaaea5d2794a5bd9342b",
+    "economics": "49ca9d5e3710ebcb2dfad5bbc074dbd9aa8e3b3a04b1e3130bf269d51f4ac59a",
+    "events": "a79277a3fcbedd7cd57d3e641dff3a7d3508d0b837f86ea8bf5556fe70e02da0",
+    "fairness": "607369bf0e1338e8fadcccb190c5cb76248897dd0711b7d111426ccfd7f8770b",
+    "forecast": "98be4e8723dbd713381fc70f2ecd035feb8635a114145526412dabfaa41535e4",
+    "households": "1c08d9060b32cca32adcdfcb6997f74c6087d58e1c4d5214627f8f23a549441b",
+    "ledger": "d53792d29e17e7188cbfd31090b3e6f12c075165e97dad23c7cd12441e81ca65",
+    "limitations": "fd16800786187abc77697b1cf33c3cc3cdd2fb61daa6be06dc45e0fce990c95f",
+    "messages_sample": "28716256632053a085ed45706558420662a886c4f5a7a59b8a700939e2062774",
+    "outcomes": "866f7fd0f3bddd431afa68196d42052523ca49ce88120e721e75236623a946aa",
+    "reference": "72bf67dc09f93f19183e6a8972351714c8fbc8dc93bfc42b22bda269f34cd5fc",
+    "summary": "f5b2344448b6b71a4083dabd1ed624991922c5c2c04dd4f9352d7bf08fc68165",
+    "timeseries": "230fe75db62700c610683ddfc88fa86f06bfa7bb276570eaeb464664e246b21f"
+   },
+   "top_level_keys": [
+    "assumptions",
+    "audit",
+    "config",
+    "decisions",
+    "economics",
+    "events",
+    "fairness",
+    "forecast",
+    "households",
+    "ledger",
+    "limitations",
+    "messages_sample",
+    "outcomes",
+    "reference",
+    "summary",
+    "timeseries"
+   ]
+  },
+  "normal": {
+   "meta": {
+    "config_hash": "6e65088f5bdd2d3e78242ae5729f0bd048181d555fd772867e4868224c886c90",
+    "description": "Default stressed peri-urban feeder (4 DTs x 100 homes, synthetic) in a 30-day heat-wave season. Every run compares a paired baseline (no coordination) with UrjaSetu dispatch on identical conditions.",
+    "mode": "SIMULATION \u2014 synthetic data; no real devices or households",
+    "provenance": {
+     "data": "SYNTHETIC",
+     "prices_costs": "ASSUMPTION",
+     "results": "SIMULATED"
+    },
+    "scenario": "normal",
+    "seed": 20261121
+   },
+   "projection_sha256": "71cd9bd7ce2f1017c753a670225487ec7b2ec256d11cb17b09f5237d1d451ffd",
+   "sections": {
+    "assumptions": "ac8ec3e8355558f843f28841322564d4ef7f60afffcbd24a31c63c578a1807a1",
+    "audit": "c847b330d17acc9cc1ce086460e28c16229d0d5e95da169d20151adab479233d",
+    "config": "6e65088f5bdd2d3e78242ae5729f0bd048181d555fd772867e4868224c886c90",
+    "decisions": "1caa0e44c73df3e95089ca971aa9e1770d3d00641d9405666a97a568eefda2fe",
+    "economics": "cd82d537e3c7fe046565e3259f385d55763149ab2c80b0f43b449635ae961e0a",
+    "events": "9382cc4704be4e935fee30add88449a45de67bc19f3672dd202737fb1d7690fe",
+    "fairness": "3a6570f7663e480170e2bd9d8dc6bcadf4c8b32389bd5c657fcfbd1c63d78770",
+    "forecast": "98be4e8723dbd713381fc70f2ecd035feb8635a114145526412dabfaa41535e4",
+    "households": "ea20a407ee245950ff625499358be902474c17f29992aca6459cdeaa67150473",
+    "ledger": "6ec07051bfa89395422624689af20e810b95f83ca6a6bf50611f20358f68c353",
+    "limitations": "fd16800786187abc77697b1cf33c3cc3cdd2fb61daa6be06dc45e0fce990c95f",
+    "messages_sample": "28716256632053a085ed45706558420662a886c4f5a7a59b8a700939e2062774",
+    "outcomes": "8bd3a674259d9f2b177f550c6b5eb431a1bf2ed98d5d8e04633d35c6f5197316",
+    "reference": "72bf67dc09f93f19183e6a8972351714c8fbc8dc93bfc42b22bda269f34cd5fc",
+    "summary": "7267d62d4609060ff10fdaf2ecdaf8deb95b21f3a6b809d540b20417bd884d63",
+    "timeseries": "ede626d228956b3e6d8503c347082d268d3bb5ff1897d659bd02116de19432eb"
+   },
+   "top_level_keys": [
+    "assumptions",
+    "audit",
+    "config",
+    "decisions",
+    "economics",
+    "events",
+    "fairness",
+    "forecast",
+    "households",
+    "ledger",
+    "limitations",
+    "messages_sample",
+    "outcomes",
+    "reference",
+    "summary",
+    "timeseries"
+   ]
+  },
+  "oem_solar_recharge": {
+   "meta": {
+    "config_hash": "1e5fe358dc2d95f6db97a2841a2c2b5831180d321db70d3872e4249b92a01e9f",
+    "description": "Hypothetical future: 60% of participants have OEM flex-ready inverters (EP-4) that defer post-event recharge to the next solar window. Assumes a manufacturer interface that has NOT been verified to exist.",
+    "mode": "SIMULATION \u2014 synthetic data; no real devices or households",
+    "provenance": {
+     "data": "SYNTHETIC",
+     "prices_costs": "ASSUMPTION",
+     "results": "SIMULATED"
+    },
+    "scenario": "oem_solar_recharge",
+    "seed": 20261121
+   },
+   "projection_sha256": "22013635eab898c02dc7004ce178d46d1cb110b8226ef0099b13ed31761fc857",
+   "sections": {
+    "assumptions": "dfaec1b632eb13b26e65e61fe485c810dad6be3127a406620e7d70ae4eb24bf9",
+    "audit": "ba4c330170eef5305f31a2133726f9f3e06267ca4e8295ba94cbeb17e1d9b5f3",
+    "config": "1e5fe358dc2d95f6db97a2841a2c2b5831180d321db70d3872e4249b92a01e9f",
+    "decisions": "a1ddfb273c82f631e9d3873dfc2efd2bfd244f550daaa6788f159ad3989dff26",
+    "economics": "06867d8bbac810996c8f20988bf2aa2ad2847d491707bbcc0c3497889a0364b9",
+    "events": "d6ecb599a93f79494f335018a8f16af2deb18ab2796f3c6e5484ef08f51887b0",
+    "fairness": "deb51f8ab34aa96ffbcc9c2b6db300a05a0033a74eea2e13ceea42842a50e78a",
+    "forecast": "98be4e8723dbd713381fc70f2ecd035feb8635a114145526412dabfaa41535e4",
+    "households": "0deef71dfe18727dec151c24ca896da88e6b259f68e7914a9c02b8a981458f77",
+    "ledger": "527cd08aed345df648d790d56b0e8cf5b7b5de1f531f69bad701d282e76de7ed",
+    "limitations": "fd16800786187abc77697b1cf33c3cc3cdd2fb61daa6be06dc45e0fce990c95f",
+    "messages_sample": "b00af6b5917cb6aa80f56b9fb3ba259475a075c6fd2d1d5369614da2dc473e89",
+    "outcomes": "3780c2f3d280e05c3e33d8ee9b1c1e040cf29671107adba105de703570e69db8",
+    "reference": "72bf67dc09f93f19183e6a8972351714c8fbc8dc93bfc42b22bda269f34cd5fc",
+    "summary": "3b6f5d5d5f17a72981235e5be7464c74efe1047abb50776a7f61b27e3510d1b2",
+    "timeseries": "e625b14809d259969adf483a6b6fbeb15c4a596fcee1a122bfb7531fede8b301"
+   },
+   "top_level_keys": [
+    "assumptions",
+    "audit",
+    "config",
+    "decisions",
+    "economics",
+    "events",
+    "fairness",
+    "forecast",
+    "households",
+    "ledger",
+    "limitations",
+    "messages_sample",
+    "outcomes",
+    "reference",
+    "summary",
+    "timeseries"
+   ]
+  },
+  "stress_restoration_rebound": {
+   "meta": {
+    "config_hash": "a27d9d4456443f6a5d7245092d12fb5d23c6ba8392e33b641358149655ce0016",
+    "description": "Stress: forced afternoon outages end into the evening peak (DT1 day 5, DT2 day 10, DT3 day 17) and inverter chargers draw 1.5x nominal current: tests restoration rebound and staggered recharge.",
+    "mode": "SIMULATION \u2014 synthetic data; no real devices or households",
+    "provenance": {
+     "data": "SYNTHETIC",
+     "prices_costs": "ASSUMPTION",
+     "results": "SIMULATED"
+    },
+    "scenario": "stress_restoration_rebound",
+    "seed": 20261121
+   },
+   "projection_sha256": "333b3bf6ae3b3edd6e0d3b75547e2a3eaad2153960c872e29d9873640e79f81f",
+   "sections": {
+    "assumptions": "175429723bf1d2cd99ef79d29ec8621f73efd0f17d6046342c3e212d00704629",
+    "audit": "fe45b8e3b119193d2d0e81012dd19a0ffecf5bebba741c85efac93f516fcbb44",
+    "config": "a27d9d4456443f6a5d7245092d12fb5d23c6ba8392e33b641358149655ce0016",
+    "decisions": "81d09fd3833d0bafba86d947a893fb848dfb5b350f34c52c1e77e0a20227ea16",
+    "economics": "28bb5bd09657e47d1346ab820a3eae86e95e97f7e8a8a6405595c6404b98ae75",
+    "events": "5e5cad441fff2307af0194a4831d767c33db238796913c18a615cfb892db69d5",
+    "fairness": "f09bbfe58009304597eb65f997d8bd9ad42f26c38666ab2c54b04b7a953a3b01",
+    "forecast": "98be4e8723dbd713381fc70f2ecd035feb8635a114145526412dabfaa41535e4",
+    "households": "b781d13d8495d4561cad8b59a71f54e3cf1aec8e3ac171ad6f36534e4cdc7303",
+    "ledger": "955e0d56a408417440baa818c8bff1bd5ff87048a8a360c3346f280b85773138",
+    "limitations": "fd16800786187abc77697b1cf33c3cc3cdd2fb61daa6be06dc45e0fce990c95f",
+    "messages_sample": "28716256632053a085ed45706558420662a886c4f5a7a59b8a700939e2062774",
+    "outcomes": "c21f0c31bd5a653efdde9c9e453837cffdd6f12baa1c66ef6c5f9316ce89b5cd",
+    "reference": "72bf67dc09f93f19183e6a8972351714c8fbc8dc93bfc42b22bda269f34cd5fc",
+    "summary": "e0d3c4e4ffe49a8fbc527ff54b868dc62fcacb323c9351f13108e73e9011c4d0",
+    "timeseries": "43fe2124a64b9c87d7cd35b94a5a17e0c91d95bde75772783f0071f733f6c8b7"
+   },
+   "top_level_keys": [
+    "assumptions",
+    "audit",
+    "config",
+    "decisions",
+    "economics",
+    "events",
+    "fairness",
+    "forecast",
+    "households",
+    "ledger",
+    "limitations",
+    "messages_sample",
+    "outcomes",
+    "reference",
+    "summary",
+    "timeseries"
+   ]
+  },
+  "weak_transformers": {
+   "meta": {
+    "config_hash": "05e8d1586ed82a9ec9f0ec802278898fe3d89c76c2ad1ce710f8d737ced37777",
+    "description": "Condition test: older, more fragile transformers whose protection operates at >115% sustained for 1 h (instantaneous 135%). Tests whether coordination helps where overload trips actually cause outages.",
+    "mode": "SIMULATION \u2014 synthetic data; no real devices or households",
+    "provenance": {
+     "data": "SYNTHETIC",
+     "prices_costs": "ASSUMPTION",
+     "results": "SIMULATED"
+    },
+    "scenario": "weak_transformers",
+    "seed": 20261121
+   },
+   "projection_sha256": "0730ce6f38c1144b521db5846fc12009a9bd0342a94d1ee925e484a693535176",
+   "sections": {
+    "assumptions": "79746b8abba77f59d933d2ccfdefabf5bb337a0ee1add7b39d9f118f52389f83",
+    "audit": "117dd98088612f58a333ef905940401f13a77fa47b7b23ce1a96c184ec739560",
+    "config": "05e8d1586ed82a9ec9f0ec802278898fe3d89c76c2ad1ce710f8d737ced37777",
+    "decisions": "1caa0e44c73df3e95089ca971aa9e1770d3d00641d9405666a97a568eefda2fe",
+    "economics": "dac404729c21e933cdc7becc9370f4db0b381df3758225722f86c12cfe5452e6",
+    "events": "867e3359b7373ad018bd09fecd5021378391eb7c8471089fc2a87ae93b8bf771",
+    "fairness": "c3e33142a304fa2c5ab279403d5578e4a713cf393d4bfaebcece9e2fd6501127",
+    "forecast": "98be4e8723dbd713381fc70f2ecd035feb8635a114145526412dabfaa41535e4",
+    "households": "2cff7fc24b3e991346b2d45a29eefb1957a29adcb40e39d0f68382a76d44aaf5",
+    "ledger": "5b6e04637c307ded9c1455473b51437cb0b2df379ea87918e7c59d586c5a2ff4",
+    "limitations": "fd16800786187abc77697b1cf33c3cc3cdd2fb61daa6be06dc45e0fce990c95f",
+    "messages_sample": "28716256632053a085ed45706558420662a886c4f5a7a59b8a700939e2062774",
+    "outcomes": "fdbb1b40365d8946fea2488689fb283f326c2980e1c09527a1ff303968c4b0c1",
+    "reference": "72bf67dc09f93f19183e6a8972351714c8fbc8dc93bfc42b22bda269f34cd5fc",
+    "summary": "3700a952047abeaa4d1245545de26c8734aea159222dcac8d23834099e94702d",
+    "timeseries": "afe3bed4cb020e422d109fbd4458d694f3b981ac1a18f83e2b00a860ea3b9b48"
+   },
+   "top_level_keys": [
+    "assumptions",
+    "audit",
+    "config",
+    "decisions",
+    "economics",
+    "events",
+    "fairness",
+    "forecast",
+    "households",
+    "ledger",
+    "limitations",
+    "messages_sample",
+    "outcomes",
+    "reference",
+    "summary",
+    "timeseries"
+   ]
+  }
+ },
+ "reference_commit": "878e18292754579cae02e2de62a1a27fa87f70f7",
+ "small_cfg_4242": {
+  "meta": {
+   "config_hash": "4cb14ae6e22ae62c7814c13cd40e92d9dc2559b73e0faa0893e2c97c7d2e8620",
+   "description": "",
+   "mode": "SIMULATION \u2014 synthetic data; no real devices or households",
+   "provenance": {
+    "data": "SYNTHETIC",
+    "prices_costs": "ASSUMPTION",
+    "results": "SIMULATED"
+   },
+   "scenario": "test_small",
+   "seed": 4242
+  },
+  "projection_sha256": "b1d375d991e80a20798e14410ebb989a7898605e71dda99836dc30f522be61e7",
+  "sections": {
+   "assumptions": "5ce599e9d69c0f306f5ba7c6805391b6bed1c477a00d6129f818a61ee5e9ba6f",
+   "audit": "623d2ef1271d50e6bff1dc10b9919256d66121303d493ea362835bbb6478d29e",
+   "config": "4cb14ae6e22ae62c7814c13cd40e92d9dc2559b73e0faa0893e2c97c7d2e8620",
+   "decisions": "50be1672207f6c07dd736e621963d6d714b24f1fe8d479c5a0f880aa37702c9b",
+   "economics": "35287535474053aade7d48dd7ac5f5c0d96a0f102516fb659ba46b3199fbca3b",
+   "events": "4ab721cb6223939484b8fc40efd6edfe6c2f27e708ee38750f16b635e9538097",
+   "fairness": "91d59c0d5844e097ab3867af7daa95ee804af980cf13b9ac371b77b3ecd17a2d",
+   "forecast": "f2387648f4efce913594d674525f0feb9f3557ff3ad8a22c1befeb5a8824a2f8",
+   "households": "bffe63c87ede0fd2755c13c5e74b3cd25a8df727331142a0a1a22e574f41119e",
+   "ledger": "6354f968a60002f50fb4a0eb761d10269ea80b728b09f223120d919afcad83f7",
+   "limitations": "fd16800786187abc77697b1cf33c3cc3cdd2fb61daa6be06dc45e0fce990c95f",
+   "messages_sample": "ac3139933e9b72712ac53b63d166dfd4c096168e5972a3fa12747826b9d4c61f",
+   "outcomes": "142763a552b428da004ae9a924132d320dfdaa19d403d6b39c56a29116db9085",
+   "reference": "72bf67dc09f93f19183e6a8972351714c8fbc8dc93bfc42b22bda269f34cd5fc",
+   "summary": "0246b5d56010cbed05daff85cad1d80f91bda41e1e9dfcf7db7542c9bf74ccd5",
+   "timeseries": "50444adfa2fbe601ce4b11a7e7c6295e48795d58f1bdf7ee1a27f8e20aa7439c"
+  },
+  "top_level_keys": [
+   "assumptions",
+   "audit",
+   "config",
+   "decisions",
+   "economics",
+   "events",
+   "fairness",
+   "forecast",
+   "households",
+   "ledger",
+   "limitations",
+   "messages_sample",
+   "outcomes",
+   "reference",
+   "summary",
+   "timeseries"
+  ]
+ }
+}

@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1131" width="1600" height="1131" font-family="'Anek Latin Variable','Anek Latin',Calibri,Arial,sans-serif" role="img" aria-label="UrjaSetu v1.1 solution architecture"><defs><marker id="m1d6b54" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d6b54"/></marker><marker id="mc77700" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c77700"/></marker><marker id="m5b4b9a" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b4b9a"/></marker><marker id="mb3352b" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3352b"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1131" fill="#fff" stroke="none" />
+<text x="40" y="52" font-size="34" font-weight="700" fill="#16211c" text-anchor="start">UrjaSetu v1.1: solution architecture</text>
+<text x="40" y="80" font-size="17" font-weight="400" fill="#4b5a53" text-anchor="start">A software prototype that runs on one laptop, offline. Every home, battery, message and payment is simulated. No utility or device is connected.</text>
+<rect x="557" y="104" width="736" height="78" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="567" y="127" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Operator console, in the browser</text>
+<rect x="1234" y="155" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1259.5" y="169.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="567" y="147" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">Sees the forecast, every home and its reason. Approves the plan, can stop it, reads the account.</text>
+<rect x="290" y="212" width="1268" height="480" fill="#e9f0ea" stroke="none" />
+<text x="40" y="240" font-size="19" font-weight="700" fill="#1d6b54" text-anchor="start">Inputs</text>
+<rect x="305" y="224" width="230" height="34" fill="#1d6b54" stroke="none" />
+<text x="420" y="247" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">SENSE</text>
+<rect x="557" y="224" width="230" height="34" fill="#1d6b54" stroke="none" />
+<text x="672" y="247" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">FORECAST</text>
+<rect x="809" y="224" width="230" height="34" fill="#1d6b54" stroke="none" />
+<text x="924" y="247" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">DECIDE</text>
+<rect x="1061" y="224" width="230" height="34" fill="#1d6b54" stroke="none" />
+<text x="1176" y="247" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">ACT</text>
+<rect x="1313" y="224" width="230" height="34" fill="#1d6b54" stroke="none" />
+<text x="1428" y="247" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">SETTLE</text>
+<text x="420" y="278" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="middle">What can each battery spare?</text>
+<text x="672" y="278" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="middle">When will supply run short?</text>
+<text x="924" y="278" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="middle">Which homes, and is it safe?</text>
+<text x="1176" y="278" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="middle">Will the family help?</text>
+<text x="1428" y="278" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="middle">What was given, at what cost?</text>
+<rect x="40" y="292" width="220" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="50" y="315" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Home and battery data</text>
+<rect x="171.39999999999998" y="349" width="80.60000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="211.7" y="363.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Simulated</text>
+<text x="50" y="335" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">charge, load, age of reading</text>
+<rect x="40" y="392" width="220" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="50" y="415" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Power available</text>
+<rect x="186.2" y="449" width="65.80000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="219.1" y="463.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Assumed</text>
+<text x="50" y="435" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">firm supply, wind, solar</text>
+<rect x="40" y="492" width="220" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="50" y="515" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Demand and weather</text>
+<rect x="171.39999999999998" y="549" width="80.60000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="211.7" y="563.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Simulated</text>
+<text x="50" y="535" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">past days and forecast</text>
+<rect x="40" y="592" width="220" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="50" y="615" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Transformer</text>
+<rect x="186.2" y="649" width="65.80000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="219.1" y="663.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Assumed</text>
+<text x="50" y="635" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">rating, phase of each home</text>
+<rect x="305" y="292" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="315" y="315" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Household record</text>
+<rect x="476" y="349" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="501.5" y="363.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="315" y="335" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">missing stays missing</text>
+<rect x="557" y="392" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="567" y="415" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Shortage window</text>
+<rect x="728" y="449" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="753.5" y="463.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="567" y="435" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">when, how long, how much</text>
+<rect x="557" y="492" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="567" y="515" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Demand forecast</text>
+<rect x="728" y="549" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="753.5" y="563.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="567" y="535" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">5 methods compete, by</text>
+<text x="567" y="553" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">quarter hour</text>
+<rect x="809" y="292" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="819" y="315" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Eligibility and limits</text>
+<rect x="980" y="349" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1005.5" y="363.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="819" y="335" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">keeps 50% charge and 2 hours</text>
+<text x="819" y="353" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">of backup</text>
+<rect x="809" y="392" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="819" y="415" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Planner</text>
+<rect x="980" y="449" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1005.5" y="463.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="819" y="435" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">turns, times, a reason for</text>
+<text x="819" y="453" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">every home</text>
+<rect x="809" y="492" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="819" y="515" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Safety check</text>
+<rect x="980" y="549" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1005.5" y="563.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="819" y="535" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">38 rules in separate code,</text>
+<text x="819" y="553" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">can only say no</text>
+<rect x="809" y="592" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="819" y="615" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Grid check</text>
+<rect x="980" y="649" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1005.5" y="663.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="819" y="635" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">refill tested on each phase</text>
+<text x="819" y="653" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">and the transformer</text>
+<rect x="1061" y="292" width="230" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="1071" y="315" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Household request</text>
+<rect x="1202.4" y="349" width="80.60000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="1242.7" y="363.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Simulated</text>
+<text x="1071" y="335" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">drafted, not sent. A no</text>
+<text x="1071" y="353" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">is final</text>
+<rect x="1061" y="392" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="1071" y="415" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Second safety check</text>
+<rect x="1232" y="449" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1257.5" y="463.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="1071" y="435" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">same rules, new reading,</text>
+<text x="1071" y="453" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">at the start</text>
+<rect x="1061" y="492" width="230" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="1071" y="515" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Event run</text>
+<rect x="1202.4" y="549" width="80.60000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="1242.7" y="563.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Simulated</text>
+<text x="1071" y="535" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">same evening with and</text>
+<text x="1071" y="553" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">without the event</text>
+<rect x="1061" y="592" width="230" height="84" fill="#fff" stroke="#c77700" stroke-width="1.6" />
+<text x="1071" y="615" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Network evaluation</text>
+<rect x="1202.4" y="649" width="80.60000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="1242.7" y="663.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Simulated</text>
+<text x="1071" y="635" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">three-phase power flow,</text>
+<text x="1071" y="653" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">assumed wires</text>
+<rect x="1313" y="292" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="1323" y="315" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Audit record</text>
+<rect x="1484" y="349" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1509.5" y="363.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="1323" y="335" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">hash chain shows a change;</text>
+<text x="1323" y="353" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">JSON, CSV</text>
+<rect x="1313" y="392" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="1323" y="415" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Money account</text>
+<rect x="1484" y="449" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1509.5" y="463.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="1323" y="435" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">operator, homes, both;</text>
+<text x="1323" y="453" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">example prices</text>
+<rect x="1313" y="492" width="230" height="84" fill="#fff" stroke="#1d6b54" stroke-width="1.6" />
+<text x="1323" y="515" font-size="17" font-weight="650" fill="#16211c" text-anchor="start">Energy account</text>
+<rect x="1484" y="549" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1509.5" y="563.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="1323" y="535" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">given, refill, losses,</text>
+<text x="1323" y="553" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">battery wear</text>
+<text x="1319" y="618" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">Accounting and record are</text>
+<text x="1319" y="636" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">real software, on simulated</text>
+<text x="1319" y="654" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">energy.</text>
+<path d="M260 334 H300" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M260 434 H552" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M260 534 H552" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M260 634 H804" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M535 334 H804" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M617 492 V481" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M787 434 H804" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M869 376 V387" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1121 376 V387" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M869 476 V487" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1121 476 V487" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M869 576 V587" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1121 576 V587" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M809 612 H798 V458 H804" fill="none" stroke="#b3352b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#mb3352b)" />
+<text x="785" y="606" font-size="14" font-weight="400" fill="#b3352b" text-anchor="end">home held back:</text>
+<text x="785" y="623" font-size="14" font-weight="400" fill="#b3352b" text-anchor="end">plan again without it</text>
+<path d="M1039 634 H1050 V334 H1056" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1050 182 V334" fill="none" stroke="#1d6b54" stroke-width="2.5"   />
+<text x="1060" y="203" font-size="14.5" font-weight="600" fill="#1d6b54" text-anchor="start">approve or stop</text>
+<path d="M1291 534 H1308" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1373 492 V481" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1373 392 V381" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<path d="M1543 334 H1570 V130 H1298" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<text x="1400" y="122" font-size="14.5" font-weight="600" fill="#1d6b54" text-anchor="start">report</text>
+<rect x="40" y="722" width="1518" height="176" fill="#fff" stroke="#a9b7b0" stroke-width="1.4"/>
+<text x="56" y="748" font-size="19" font-weight="700" fill="#c77700" text-anchor="start">The street, simulated: where electricity flows</text>
+<rect x="56" y="788" width="170" height="56" fill="#fff" stroke="#c77700" stroke-width="1.6"/>
+<text x="66" y="811" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Grid supply</text>
+<text x="66" y="830" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">limited in the evening</text>
+<rect x="300" y="788" width="190" height="56" fill="#fff" stroke="#c77700" stroke-width="1.6"/>
+<text x="310" y="811" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Transformer</text>
+<text x="310" y="830" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">63 kVA, 40 homes</text>
+<rect x="590" y="736" width="790" height="150" fill="#fbf6ec" stroke="#c77700" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text x="602" y="757" font-size="15.5" font-weight="650" fill="#16211c" text-anchor="start">One home that said yes</text>
+<rect x="700" y="766" width="240" height="48" fill="#fff" stroke="#c77700" stroke-width="1.6"/>
+<text x="710" y="789" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Rest of the house</text>
+<text x="710" y="806" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">always on the grid</text>
+<rect x="700" y="826" width="240" height="50" fill="#fff" stroke="#c77700" stroke-width="1.6"/>
+<text x="710" y="849" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Backed-up circuit</text>
+<text x="710" y="868" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">fans, lights, a socket</text>
+<rect x="1090" y="826" width="270" height="50" fill="#fff" stroke="#c77700" stroke-width="1.6"/>
+<text x="1100" y="849" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Its own inverter battery</text>
+<text x="1100" y="868" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">refills from the grid after the event</text>
+<path d="M226 816 H295" fill="none" stroke="#c77700" stroke-width="5"  marker-end="url(#mc77700)" />
+<path d="M490 804 H640 V790 H695" fill="none" stroke="#c77700" stroke-width="5"  marker-end="url(#mc77700)" />
+<path d="M640 804 V850 H695" fill="none" stroke="#c77700" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#mc77700)" />
+<path d="M1090 850 H946" fill="none" stroke="#c77700" stroke-width="5"  marker-end="url(#mc77700)" />
+<text x="1018" y="838" font-size="14" font-weight="600" fill="#c77700" text-anchor="middle">during the event</text>
+<text x="632" y="846" font-size="14" font-weight="600" fill="#c77700" text-anchor="end">off in</text>
+<text x="632" y="862" font-size="14" font-weight="600" fill="#c77700" text-anchor="end">event</text>
+<text x="975" y="786" font-size="15.5" font-weight="650" fill="#b3352b" text-anchor="start">No path from a battery to the grid or to another home.</text>
+<text x="975" y="806" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">In every simulated meter: 0.0 kWh exported.</text>
+<path d="M1231 692 V731" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<text x="1243" y="712" font-size="14.5" font-weight="600" fill="#1d6b54" text-anchor="start">simulated start and stop</text>
+<path d="M1543 434 H1586 V850 H1366" fill="none" stroke="#5b4b9a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#m5b4b9a)" />
+<path d="M1586 434 V160 H1298" fill="none" stroke="#5b4b9a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#m5b4b9a)" />
+<text x="1392" y="838" font-size="14.5" font-weight="600" fill="#5b4b9a" text-anchor="start">credits and bills,</text>
+<text x="1392" y="872" font-size="14.5" font-weight="600" fill="#5b4b9a" text-anchor="start">calculated only</text>
+<text x="1400" y="178" font-size="14.5" font-weight="600" fill="#5b4b9a" text-anchor="start">operator’s net</text>
+<rect x="40" y="914" width="1518" height="142" fill="#f6f7f6" stroke="#4b5a53" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="56" y="940" font-size="19" font-weight="700" fill="#4b5a53" text-anchor="start">Proposed for a physical pilot. Nothing here is built, bought, agreed or connected</text>
+<rect x="56" y="954" width="286" height="88" fill="#fff" stroke="#4b5a53" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="66" y="978" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Certified plug or battery mode</text>
+<text x="66" y="999" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">would replace the simulated</text>
+<text x="66" y="1017" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">start and stop</text>
+<rect x="260.8" y="1016" width="73.2" height="20" fill="#fff" stroke="#4b5a53" rx="3" stroke-dasharray="4 3"/>
+<text x="297.4" y="1030.5" font-size="13.5" font-weight="600" fill="#4b5a53" text-anchor="middle">Proposed</text>
+<rect x="355" y="954" width="286" height="88" fill="#fff" stroke="#4b5a53" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="365" y="978" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Battery monitor</text>
+<text x="365" y="999" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">would replace the simulated</text>
+<text x="365" y="1017" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">charge reading</text>
+<rect x="559.8" y="1016" width="73.2" height="20" fill="#fff" stroke="#4b5a53" rx="3" stroke-dasharray="4 3"/>
+<text x="596.4" y="1030.5" font-size="13.5" font-weight="600" fill="#4b5a53" text-anchor="middle">Proposed</text>
+<rect x="654" y="954" width="286" height="88" fill="#fff" stroke="#4b5a53" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="664" y="978" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">DISCOM data</text>
+<text x="664" y="999" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">feeder load, outages, the</text>
+<text x="664" y="1017" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">phase of each home</text>
+<rect x="858.8" y="1016" width="73.2" height="20" fill="#fff" stroke="#4b5a53" rx="3" stroke-dasharray="4 3"/>
+<text x="895.4" y="1030.5" font-size="13.5" font-weight="600" fill="#4b5a53" text-anchor="middle">Proposed</text>
+<rect x="953" y="954" width="286" height="88" fill="#fff" stroke="#4b5a53" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="963" y="978" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Approved message sender</text>
+<text x="963" y="999" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">would send the request, with</text>
+<text x="963" y="1017" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">recorded consent</text>
+<rect x="1157.8" y="1016" width="73.2" height="20" fill="#fff" stroke="#4b5a53" rx="3" stroke-dasharray="4 3"/>
+<text x="1194.4" y="1030.5" font-size="13.5" font-weight="600" fill="#4b5a53" text-anchor="middle">Proposed</text>
+<rect x="1252" y="954" width="286" height="88" fill="#fff" stroke="#4b5a53" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="1262" y="978" font-size="16.5" font-weight="650" fill="#16211c" text-anchor="start">Availability payment</text>
+<text x="1262" y="999" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">the event loses money</text>
+<text x="1262" y="1017" font-size="14.5" font-weight="400" fill="#4b5a53" text-anchor="start">without it</text>
+<rect x="1456.8" y="1016" width="73.2" height="20" fill="#fff" stroke="#4b5a53" rx="3" stroke-dasharray="4 3"/>
+<text x="1493.4" y="1030.5" font-size="13.5" font-weight="600" fill="#4b5a53" text-anchor="middle">Proposed</text>
+<path d="M40 1088 H84" fill="none" stroke="#1d6b54" stroke-width="2.5"  marker-end="url(#m1d6b54)" />
+<text x="98" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">Information</text>
+<path d="M195.9 1088 H239.9" fill="none" stroke="#c77700" stroke-width="5"  marker-end="url(#mc77700)" />
+<text x="253.9" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">Electricity in the home, simulated</text>
+<path d="M510.5 1088 H554.5" fill="none" stroke="#5b4b9a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#m5b4b9a)" />
+<text x="568.5" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">Money, calculated only</text>
+<path d="M742.3 1088 H786.3" fill="none" stroke="#b3352b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#mb3352b)" />
+<text x="800.3" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">Sent back to the planner</text>
+<rect x="987.9000000000001" y="1078" width="51" height="20" fill="#1d6b54" stroke="#1d6b54" rx="3" />
+<text x="1013.4000000000001" y="1092.5" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle">Built</text>
+<text x="1046.9" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">and tested</text>
+<rect x="1142.9" y="1078" width="80.60000000000001" height="20" fill="#f3d49a" stroke="#f3d49a" rx="3" />
+<text x="1183.2" y="1092.5" font-size="13.5" font-weight="600" fill="#16211c" text-anchor="middle">Simulated</text>
+<text x="1231.5" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">or assumed</text>
+<rect x="1327.5" y="1078" width="73.2" height="20" fill="#fff" stroke="#4b5a53" rx="3" stroke-dasharray="4 3"/>
+<text x="1364.1000000000001" y="1092.5" font-size="13.5" font-weight="600" fill="#4b5a53" text-anchor="middle">Proposed</text>
+<text x="1408.7" y="1093" font-size="15" font-weight="400" fill="#16211c" text-anchor="start">not built</text>
+<text x="40" y="1117" font-size="13.5" font-weight="400" fill="#4b5a53" text-anchor="start">Yuva Yodha Energy Tech Hackathon 2026, Challenge 03. Release v1.1, 27 December 2026.</text>
+</svg>

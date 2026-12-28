@@ -1,0 +1,2 @@
+description: No household consents. Must return a valid zero-flexibility result (no crash, no dispatch).
+fleet: {participation_rate: 0.0}

@@ -1,0 +1,389 @@
+{
+ "label": "SIMULATED on SYNTHETIC homes. Not field data.",
+ "product": "vpp-1.1",
+ "engine": "vpp-1.0",
+ "code_fingerprint": "76019a8d91ed3c69e36622619aeb46cc3f9eccf8343826e96934780ca105c26c",
+ "safety": "vpp-safety-2",
+ "grid": "vpp-grid-1",
+ "accounts": "vpp-accounts-1",
+ "evenings": {
+  "typical": {
+   "scenario": "n40",
+   "seed": 987071,
+   "config_hash": "ddb7a6f42032ba47b2cce8ea3a6a1940fcbb6399015d5b79f3d910bf3737b530",
+   "window": [
+    "18:45",
+    "20:15"
+   ],
+   "plan": {
+    "homes": 40,
+    "enrolled": 23,
+    "eligible": 5,
+    "held_back": 2,
+    "selected": 3,
+    "requested_kwh": 2.4761566851968713,
+    "planned_kwh": 0.6522501204813043
+   },
+   "grid_check": {
+    "status": "restricted",
+    "phases_checked": true,
+    "held_back": [
+     [
+      "T01-H034",
+      "C",
+      "20:15"
+     ],
+     [
+      "T01-H007",
+      "C",
+      "20:15"
+     ]
+    ],
+    "summary": "2 of 5 homes held back: their refill would add load where the grid could already be over its rating. 3 stay in the plan."
+   },
+   "homes": {
+    "T01-H038": "DECLINED",
+    "T01-H006": "NO_ANSWER",
+    "T01-H035": "COMPLETED"
+   },
+   "states": {
+    "COMPLETED": 1,
+    "DECLINED": 1,
+    "NO_ANSWER": 1
+   },
+   "protective_stops": {},
+   "result": {
+    "delivered_kwh": 0.29356936026058594,
+    "gap_kwh_without": 1.3718085189534381,
+    "gap_kwh_with": 1.137973975246318,
+    "peak_kw_without": 54.81886209081462,
+    "peak_kw_with": 54.57656088159241,
+    "overload_minutes_without": 0,
+    "overload_minutes_with": 0,
+    "evening_kwh_without": 230.5190658059631,
+    "evening_kwh_with": 230.67689775733535,
+    "recharge_total_kwh": 0.5431603673628161,
+    "rebound_kw_max": 0.23400000000000887,
+    "reserve_breaches": 0,
+    "backup_harm_h": 0.0,
+    "export_kwh": 0.0
+   },
+   "phase_minutes_over_100_percent": {
+    "A": {
+     "over_without": 0,
+     "over_with": 0,
+     "new_over": 0,
+     "worse_while_over": 0
+    },
+    "B": {
+     "over_without": 0,
+     "over_with": 0,
+     "new_over": 0,
+     "worse_while_over": 0
+    },
+    "C": {
+     "over_without": 120,
+     "over_with": 120,
+     "new_over": 0,
+     "worse_while_over": 0
+    }
+   },
+   "network_summary": "The highest demand fell by 0.2 kW, and the time with a phase over its rating stayed at 120 minutes.",
+   "net_inr": {
+    "operator": -16.8,
+    "households": 3.4,
+    "combined": -13.4
+   },
+   "operator_net_without_bills_inr": -18.8,
+   "audit": {
+    "entries": 10,
+    "verified": true
+   }
+  },
+  "favourable": {
+   "scenario": "n40",
+   "seed": 2026,
+   "config_hash": "26afb0a59286d92b08fd8b427c6466fcee8bdb3e507882418d7455e29ff74e3c",
+   "window": [
+    "18:45",
+    "20:15"
+   ],
+   "plan": {
+    "homes": 40,
+    "enrolled": 31,
+    "eligible": 10,
+    "held_back": 7,
+    "selected": 3,
+    "requested_kwh": 2.7472615111392322,
+    "planned_kwh": 0.994042862307529
+   },
+   "grid_check": {
+    "status": "restricted",
+    "phases_checked": true,
+    "held_back": [
+     [
+      "T01-H027",
+      "B",
+      "20:15"
+     ],
+     [
+      "T01-H008",
+      "A",
+      "20:15"
+     ],
+     [
+      "T01-H015",
+      "A",
+      "20:15"
+     ],
+     [
+      "T01-H026",
+      "A",
+      "20:15"
+     ],
+     [
+      "T01-H001",
+      "A",
+      "20:15"
+     ],
+     [
+      "T01-H040",
+      "B",
+      "20:15"
+     ],
+     [
+      "T01-H007",
+      "C",
+      "20:15"
+     ]
+    ],
+    "summary": "7 of 10 homes held back: their refill would add load where the grid could already be over its rating. 3 stay in the plan."
+   },
+   "homes": {
+    "T01-H024": "COMPLETED",
+    "T01-H023": "COMPLETED",
+    "T01-H032": "COMPLETED"
+   },
+   "states": {
+    "COMPLETED": 3
+   },
+   "protective_stops": {},
+   "result": {
+    "delivered_kwh": 0.9115114205648455,
+    "gap_kwh_without": 6.000813080329241,
+    "gap_kwh_with": 5.0893016597644,
+    "peak_kw_without": 60.27504741722794,
+    "peak_kw_with": 59.69848126069343,
+    "overload_minutes_without": 75,
+    "overload_minutes_with": 60,
+    "evening_kwh_without": 250.36418590164607,
+    "evening_kwh_with": 250.26335166178922,
+    "recharge_total_kwh": 1.281332672635486,
+    "rebound_kw_max": 0.9241998001644589,
+    "reserve_breaches": 0,
+    "backup_harm_h": 0.0,
+    "export_kwh": 0.0
+   },
+   "phase_minutes_over_100_percent": {
+    "A": {
+     "over_without": 75,
+     "over_with": 45,
+     "new_over": 0,
+     "worse_while_over": 0
+    },
+    "B": {
+     "over_without": 165,
+     "over_with": 165,
+     "new_over": 0,
+     "worse_while_over": 0
+    },
+    "C": {
+     "over_without": 165,
+     "over_with": 165,
+     "new_over": 0,
+     "worse_while_over": 0
+    }
+   },
+   "network_summary": "The highest demand fell by 0.6 kW, and the time with a phase over its rating stayed at 180 minutes. Phase A itself was over for 45 minutes instead of 75.",
+   "net_inr": {
+    "operator": -38.4,
+    "households": 14.46,
+    "combined": -23.94
+   },
+   "operator_net_without_bills_inr": -41.36,
+   "audit": {
+    "entries": 15,
+    "verified": true
+   }
+  },
+  "adverse": {
+   "scenario": "n40",
+   "seed": 987002,
+   "config_hash": "2646b4c2d2e7aaad5419a66e8305d939f4099c9e8cd1beb26fce11811e29564e",
+   "window": [
+    "19:00",
+    "19:45"
+   ],
+   "plan": {
+    "homes": 40,
+    "enrolled": 27,
+    "eligible": 9,
+    "held_back": 4,
+    "selected": 5,
+    "requested_kwh": 0.9587794784037307,
+    "planned_kwh": 0.5561689729315602
+   },
+   "grid_check": {
+    "status": "restricted",
+    "phases_checked": true,
+    "held_back": [
+     [
+      "T01-H012",
+      "C",
+      "19:45"
+     ],
+     [
+      "T01-H030",
+      "C",
+      "19:45"
+     ],
+     [
+      "T01-H037",
+      "A",
+      "19:45"
+     ],
+     [
+      "T01-H032",
+      "C",
+      "19:45"
+     ]
+    ],
+    "summary": "4 of 9 homes held back: their refill would add load where the grid could already be over its rating. 5 stay in the plan. If demand runs high, the refill still tips phase A over the rating for 15 minutes, by less than half a percent. The check leaves out changes that small, because the model cannot resolve them."
+   },
+   "homes": {
+    "T01-H013": "COMPLETED",
+    "T01-H017": "COMPLETED",
+    "T01-H027": "COMPLETED",
+    "T01-H038": "NO_ANSWER",
+    "T01-H009": "COMPLETED"
+   },
+   "states": {
+    "COMPLETED": 4,
+    "NO_ANSWER": 1
+   },
+   "protective_stops": {},
+   "result": {
+    "delivered_kwh": 0.4451149609234261,
+    "gap_kwh_without": 0.08644633255570433,
+    "gap_kwh_with": 0.10389553640864158,
+    "peak_kw_without": 57.841667096697854,
+    "peak_kw_with": 57.9114639121096,
+    "overload_minutes_without": 30,
+    "overload_minutes_with": 30,
+    "evening_kwh_without": 253.16261436044988,
+    "evening_kwh_with": 253.2121962137541,
+    "recharge_total_kwh": 0.8033108633955554,
+    "rebound_kw_max": 0.39544218397789876,
+    "reserve_breaches": 0,
+    "backup_harm_h": 0.0,
+    "export_kwh": 0.0
+   },
+   "phase_minutes_over_100_percent": {
+    "A": {
+     "over_without": 120,
+     "over_with": 135,
+     "new_over": 15,
+     "worse_while_over": 15
+    },
+    "B": {
+     "over_without": 0,
+     "over_with": 0,
+     "new_over": 0,
+     "worse_while_over": 0
+    },
+    "C": {
+     "over_without": 255,
+     "over_with": 255,
+     "new_over": 0,
+     "worse_while_over": 0
+    }
+   },
+   "network_summary": "The highest demand rose by 0.1 kW, and the time with a phase over its rating stayed at 255 minutes. Refilling batteries added load to phase A while it was at or over its rating.",
+   "net_inr": {
+    "operator": -51.12,
+    "households": 29.97,
+    "combined": -21.15
+   },
+   "operator_net_without_bills_inr": -53.98,
+   "audit": {
+    "entries": 12,
+    "verified": true
+   }
+  },
+  "typical_400_homes": {
+   "scenario": "n400",
+   "seed": 987071,
+   "config_hash": "1e3d8baecdaa819756faed0e06d87ccb53f8290d9ee6bcd0d803c7474cf5a5ad",
+   "window": [
+    "18:45",
+    "20:30"
+   ],
+   "plan": {
+    "homes": 400,
+    "enrolled": 267,
+    "eligible": 56,
+    "held_back": 0,
+    "selected": 56,
+    "requested_kwh": 30.54539366227354,
+    "planned_kwh": 12.019559500798346
+   },
+   "grid_check": {
+    "status": "accepted",
+    "phases_checked": false,
+    "held_back": [],
+    "summary": "All 56 homes fit: their refill puts no transformer over the rating, as long as demand stays inside the forecast's likely range. The phases could not be checked."
+   },
+   "homes": null,
+   "states": {
+    "COMPLETED": 31,
+    "DECLINED": 7,
+    "FAILED": 1,
+    "NO_ANSWER": 14,
+    "POWER_CUT": 1,
+    "PROTECTIVE_STOP": 2
+   },
+   "protective_stops": {
+    "T02-H050": "The battery read 89% at the start, against 100% at planning. Allowing for the reading's error and a higher load than the survey says, it could have ended at 42%, below its protected 50%. The event did not start in this home, and its battery gave nothing.",
+    "T03-H020": "The battery read 92% at the start, against 100% at planning. Allowing for the reading's error and a higher load than the survey says, it could have ended at 47%, below its protected 53%. The event did not start in this home, and its battery gave nothing."
+   },
+   "result": {
+    "delivered_kwh": 7.262492607336616,
+    "gap_kwh_without": 25.848596578859528,
+    "gap_kwh_with": 19.229523792344565,
+    "peak_kw_without": 528.921720457844,
+    "peak_kw_with": 525.9812214178676,
+    "overload_minutes_without": 15,
+    "overload_minutes_with": 15,
+    "evening_kwh_without": 2252.2768681869397,
+    "evening_kwh_with": 2254.1982421892762,
+    "recharge_total_kwh": 12.296503652206122,
+    "rebound_kw_max": 5.736610088391899,
+    "reserve_breaches": 0,
+    "backup_harm_h": 0.0,
+    "export_kwh": 0.0
+   },
+   "phase_minutes_over_100_percent": {},
+   "network_summary": "The highest demand fell by 2.9 kW. 1 of 4 transformers passed their rating without the event and 1 with it: 0 for longer, 0 for less time. The phases are not modelled at this size, so a phase could be over its rating without showing here.",
+   "net_inr": {
+    "operator": -458.68,
+    "households": 160.84,
+    "combined": -297.84
+   },
+   "operator_net_without_bills_inr": -498.96,
+   "audit": {
+    "entries": 12,
+    "verified": true
+   }
+  }
+ }
+}

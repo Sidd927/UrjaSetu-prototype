@@ -1,0 +1,6 @@
+description: >-
+  Stress: forced afternoon outages end into the evening peak (DT1 day 5, DT2 day 10, DT3 day 17) and
+  inverter chargers draw 1.5x nominal current: tests restoration rebound and staggered recharge.
+faults:
+  forced_outages: [[1, 5, 62, 12], [2, 10, 64, 10], [3, 17, 60, 14]]
+  charger_current_multiplier: 1.5

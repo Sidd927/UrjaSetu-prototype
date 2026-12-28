@@ -1,0 +1,29 @@
+# Protected paths (Stage 4 v1.3, REQ-PROV-02/04). No result writer in this repository may create, overwrite or
+# modify anything at or below these paths, under any CLI option. There is no override flag and no environment bypass.
+# Paths are relative to the repository root. The writer (src/urjasetu/lab/safe_io.py) also enforces a built-in
+# minimum set (docs, submission, scenarios, src, tests, top-level docs and build files, .git) that this file cannot
+# weaken. Publishing a new result is a separate, reviewed, manual step that ADDS a new versioned file.
+docs
+docs/results
+docs/screenshots
+submission
+research
+scripts
+web/src
+console/src
+.github
+HACKATHON_BUILD_PLANS.md
+
+# Stage 5B (F-07): durable verification evidence. Each archive directory is protected once created; new archives
+# are siblings under evidence/<series>/<label>/ (created by scripts/archive_evidence.py through the safe writer).
+evidence/stage4-ws01-ws02/g1-baseline/20261202T053135Z-1253d16b
+evidence/stage4-ws01-ws02/stage5b-remediation/20261202T060530Z-3f466c67
+evidence/stage4-ws01-ws02/stage5d-p1-remediation/20261202T124500Z-315584f0
+evidence/stage4-ws01-ws02/n01-paired-attribution/20261209T152127Z-1150f3a6
+evidence/stage4-ws01-ws02/stage5h-n01-fixes/20261209T173247Z-41eddbf2
+evidence/stage4-ws01-ws02/stage5j-hardening/20261210T045219Z-225ef148
+evidence/stage4-ws01-ws02/stage5k-mac-reference/20261210T064151Z-377e151c
+evidence/stage4-ws01-ws02/stage5k-platform-divergence/20261210T105956Z-9a65fb71
+evidence/stage4-ws01-ws02/stage5l-mac-reference/20261210T123316Z-b194b29a
+evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68
+evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7

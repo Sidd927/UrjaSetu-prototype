@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urjasetu"
+version = "0.2.0"
+description = "Neighbourhood feeder flexibility from household inverter batteries: real-data pipeline and paired scenario lab (simulation only)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LicenseRef-Proprietary"  # all rights reserved until the team chooses a licence (decision D-12)
+dependencies = [
+    "pydantic==2.14.1",
+    "numpy==2.4.6",
+    "pandas==2.3.3",
+    "scikit-learn==1.7.2",
+    "lightgbm==4.7.0",
+    "pandapower==3.5.6",
+    "numba==0.68.1",
+    "requests==2.34.2",
+    "openpyxl==3.1.5",
+    "PyYAML==6.0.3",
+    "fastapi==0.141.1",
+    "uvicorn==0.54.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "httpx==0.28.1",
+    "hypothesis==6.170.5",
+    "ruff==0.17.1",
+    "mypy==2.4.0",
+    "types-PyYAML==6.0.12.20260906",
+]
+
+[project.scripts]
+urjasetu = "urjasetu.lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+urjasetu = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not slow'"  # slow: the full scenario suite; run with `pytest -m slow`
+filterwarnings = ["ignore:Using .httpx. with .starlette.testclient. is deprecated:Warning"]
+markers = ["slow: longer multi-seed tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests", "tests/lab"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# UP042 (str+Enum -> StrEnum) would change str() of enum members used in reports; SIM108/RUF005 are style only.
+ignore = ["E501", "RUF001", "RUF002", "RUF003", "UP042", "SIM108", "RUF005"]
+
+[tool.ruff.lint.flake8-bugbear]
+# frozen dataclasses used as default arguments are safe
+extend-immutable-calls = ["urjasetu.settlement.SettlementAssumptions", "urjasetu.settlement.ValueAssumptions"]
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
+python_version = "3.12"
+packages = ["urjasetu"]
+mypy_path = "src"
+ignore_missing_imports = true
+warn_unused_ignores = true
+check_untyped_defs = true

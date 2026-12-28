@@ -1,0 +1,279 @@
+{
+ "taken": "2026-12-27T11:28:57Z",
+ "code": {
+  "commit": "c40a64b1e6c143910ecf92ece35ac4b37b7f4b3c",
+  "uncommitted_files": 79,
+  "worktree_sha256": "8d87058f8f454fe07c483bcddeed80bde198e47b7c6f150db0a5f13137073f84"
+ },
+ "product": "vpp-1.1",
+ "engine": "vpp-1.0",
+ "evidence": "SIMULATED on SYNTHETIC homes",
+ "typical_config_hash": "ddb7a6f42032ba47b2cce8ea3a6a1940fcbb6399015d5b79f3d910bf3737b530",
+ "audit_verified": true,
+ "pictures": [
+  {
+   "file": "01_homepage.png",
+   "caption": "Front page: what UrjaSetu is, the word simulation, and three evenings side by side.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:02.238Z",
+   "sha256": "8d612fdd288262f94053121c1676362ac96ad7790a59df54137bc0c0a2c9b066"
+  },
+  {
+   "file": "02_three_evenings.png",
+   "caption": "Typical, favourable and adverse evening beside the middle of 93, then three sizes. On the adverse evening the event makes the shortage larger.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:03.932Z",
+   "sha256": "cc01daa1ccdb58a7ae8dce71c7cd960c0e5291c9ba73baa0a0b0487de96a0571"
+  },
+  {
+   "file": "03_neighbourhood.png",
+   "caption": "The street at 16:00: when supply runs short, what to do, and the forty homes on one transformer.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:05.978Z",
+   "sha256": "c516946e6b4b84e628800dd44dee22ac8aa7c85c101f1d222ea2091a4cb0493c"
+  },
+  {
+   "file": "04_phases_before.png",
+   "caption": "Each phase by forecast, before anybody is asked. Phase C is forecast over its rating.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:06.108Z",
+   "sha256": "19102d1b9e0b36b642e6cc1bf9adf009d8088002a3042fb1185cadd271f817c2"
+  },
+  {
+   "file": "05_forecast.png",
+   "caption": "Demand forecast for every quarter hour with its range, the supply limit and the methods that competed.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:07.664Z",
+   "sha256": "cb0b12f9aeeb5ce4dfaef257fb9b2d28acdfd08de4de37ee2eccfa2ea870c170"
+  },
+  {
+   "file": "06_homes.png",
+   "caption": "Every home and battery: who can help tonight, and the reason for each that cannot.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:09.172Z",
+   "sha256": "4aa99ec295e922145a514a42fddee773dd993046f75b5858466b94902381a2f9"
+  },
+  {
+   "file": "07_event_and_grid_check.png",
+   "caption": "The planned event, and the grid check: two homes held back because their refill would load a full phase.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:10.772Z",
+   "sha256": "78e66a78d7833ecd2763cb09323fa07f6e0e6ba9c2575ee07e7a29fe18605c57"
+  },
+  {
+   "file": "08_safety_and_reasons.png",
+   "caption": "The independent safety check of every planned home, and why each home was chosen or left out.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:11.016Z",
+   "sha256": "428d255ab1ba5469525ac791d994bc13c01c8c07d1bdee43d49d378c1e967afe"
+  },
+  {
+   "file": "09_participation.png",
+   "caption": "Simulated messages and the answer of each home: one yes, one no, one without an answer.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:13.619Z",
+   "sha256": "08d05551263a298bdd564955541d9538792e676b681142c5a95c612eb26fb544"
+  },
+  {
+   "file": "10_delivered.png",
+   "caption": "The same evening with and without the event: 0.29 kWh from one home.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:13.778Z",
+   "sha256": "ae313c4e4d8284630d2c22598277eed6a50e9839eba386b61342a50af8bffb77"
+  },
+  {
+   "file": "11_phases_after.png",
+   "caption": "Each phase with and without the event. Phase C stays over its rating for 120 minutes. The event did not relieve it.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:13.909Z",
+   "sha256": "9e95bf9df07d18d49e2cb317e74e408fb6c83230ef0fa2ecd674df61347c5c1a"
+  },
+  {
+   "file": "12_batteries.png",
+   "caption": "What each battery did, with the decision at planning and the one at its start.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:14.005Z",
+   "sha256": "1373ef24e2460e1235cef08c845e940fb92ef5007288a7661cf87faa286425f0"
+  },
+  {
+   "file": "13_refill.png",
+   "caption": "The refill after the event: more energy comes back than was given.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:14.085Z",
+   "sha256": "dc6efd28b90a6a9f3d84eadfb8d1ddab6bb53095a7a33746635036f64c6beedf"
+  },
+  {
+   "file": "14_settlement.png",
+   "caption": "Energy measured, and the accounts of operator, homes and both together. The evening loses money.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:15.600Z",
+   "sha256": "3f31ebe57176820d354ab9fb257188cd21e956eddef50a338f7b0da83435cf4a"
+  },
+  {
+   "file": "15_conclusion.png",
+   "caption": "What worked, what did not and what nobody has tested.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:15.674Z",
+   "sha256": "b4b8fd9896d6909509400d1f0a32d57ffaadedf7acf81b93320654c4057b0a42"
+  },
+  {
+   "file": "16_audit_report.png",
+   "caption": "The event report: every step in order, with its hash chain.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:15.815Z",
+   "sha256": "257ea48f3e0f74fd32f88a96f29c94e72c81d34f3eb17ee409fbc825bddfed44"
+  },
+  {
+   "file": "17_adverse_evening.png",
+   "caption": "The adverse evening: the refill makes the shortage larger and loads phase A while it is over its rating.",
+   "scenario": "n40",
+   "seed": 987002,
+   "evening": "adverse",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:19.432Z",
+   "sha256": "be1aa6944bba12dc5eeeb2d085bd772e4870bdb9c4a7514f6a5f669fda09cfa3"
+  },
+  {
+   "file": "18_refused_event.png",
+   "caption": "An event the grid check refuses: every suitable home would load a full phase, so nobody can be asked.",
+   "scenario": "n40",
+   "seed": 987091,
+   "evening": "refused by the grid check",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:21.724Z",
+   "sha256": "e3882086cd29d084c1f3faaeef49847688f695000b5947b75ba64f10445c2a36"
+  },
+  {
+   "file": "19_protective_stops.png",
+   "caption": "400 homes: two passed at planning and were stopped at their start by a new reading. Their batteries gave nothing.",
+   "scenario": "n400",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:23.607Z",
+   "sha256": "35d68af82a77462cac29481c05a9197a32008d63af00cd40f59f57f17f6785fe"
+  },
+  {
+   "file": "20_one_home_stopped.png",
+   "caption": "One of them from planning to its stop, each decision with the reading it used.",
+   "scenario": "n400",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:25.056Z",
+   "sha256": "5e217e3dee9b33b843f632d8969a1f16d54bbef993284ac143d6b5e9a9fb7866"
+  },
+  {
+   "file": "21_research.png",
+   "caption": "The registered one-time test of the engine: 6 of 14 claims held. And what the grid check costs and prevents.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "desktop, 1440 px",
+   "taken": "2026-12-27T11:29:27.085Z",
+   "sha256": "fc9813779e65a0d87679a293ef161648a91dfdfb735e9b584446b3f23b3887e8"
+  },
+  {
+   "file": "22_phone_neighbourhood.png",
+   "caption": "The console on a phone.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "phone, Pixel 7 emulation",
+   "taken": "2026-12-27T11:29:31.473Z",
+   "sha256": "cbdd9be9dafa68d08e7da433c8b3452fbe081ad03d320bb92ff1ef5d6c12805d"
+  },
+  {
+   "file": "23_phone_phases.png",
+   "caption": "The phases on a phone.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "phone, Pixel 7 emulation",
+   "taken": "2026-12-27T11:29:34.010Z",
+   "sha256": "b3cfb3ca60091ff26a0663ee36f91a436c1075071e0477b51c8cfcfa01c63afc"
+  },
+  {
+   "file": "24_phone_settlement.png",
+   "caption": "The accounts on a phone.",
+   "scenario": "n40",
+   "seed": 987071,
+   "evening": "typical",
+   "evidence": "SIMULATED on SYNTHETIC homes",
+   "view": "phone, Pixel 7 emulation",
+   "taken": "2026-12-27T11:29:35.402Z",
+   "sha256": "2356b6b410caa992ce2322dedca28c6c264f1f000249a4716dc26dfd6346cfa5"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+description: >-
+  Condition test: strong evening renewable/supply availability (mean index 0.85), so supply-shortfall evenings are
+  rare. Expect few events driven by shortfall, and little reliability change: a control for frequent_shortfall.
+grid: {renewable_mean: 0.85}

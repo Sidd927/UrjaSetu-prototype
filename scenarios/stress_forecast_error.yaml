@@ -1,0 +1,3 @@
+description: >-
+  Stress: day-ahead temperature forecast error sd 4 °C with a -2 °C bias (systematic under-forecast of heat).
+forecast: {temp_forecast_error_sd_c: 4.0, temp_forecast_bias_c: -2.0}

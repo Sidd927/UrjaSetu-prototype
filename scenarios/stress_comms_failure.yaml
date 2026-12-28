@@ -1,0 +1,5 @@
+description: >-
+  Stress: feeder-wide communications outage on day 10 from 17:30 for 4 h, after the day-of decision,
+  so event commands are not delivered; daily device reachability also reduced to 85%.
+devices: {comm_availability: 0.85}
+faults: {comms_outage_day: 10, comms_outage_start_block: 70, comms_outage_blocks: 16}

@@ -1,0 +1,3 @@
+description: >-
+  Fairness comparison: select homes by largest expected contribution instead of rotating by recent burden.
+dispatch: {fairness_mode: max_contribution}

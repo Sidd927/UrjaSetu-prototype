@@ -1,0 +1,185 @@
+{
+ "note": "Archived files that the tests read. Replaced: home folder and host name only.",
+ "files": [
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5j-hardening/20261210T045219Z-225ef148/runs__benchmarks__20261210T044442Z-7b07b510__benchmark.json",
+   "sha256_original": "f0489550e587f1d3d13998bbc50a4a27b58936e7b031f8290b1182ee7020e636",
+   "sha256_here": "b325b272d9e4c7dfea2d6a779e818e369d61aa8f1710b9da0a9e305ddcd2c81f",
+   "values_replaced": 1
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5k-mac-reference/20261210T064151Z-377e151c/runs__stage5k_diagnostics__20261210T063718Z-d40b63fe__fingerprint.json",
+   "sha256_original": "08125ab2f0d4b12dc41ec90a60af64606879a7c69a9f5a010d32e6d994a6a80b",
+   "sha256_here": "c0a6e8f9b78550ced14b8dafa696020588b96e91a5887ec20b97f3eaa65ef5fb",
+   "values_replaced": 4
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5k-mac-reference/20261210T064151Z-377e151c/runs__stage5k_diagnostics__20261210T063718Z-d40b63fe__kernels.npz",
+   "sha256_original": "eaf64cece6a19b4a99f0943aada78dcd9bdca3f90a5dcf600a80b395f632498d",
+   "sha256_here": "eaf64cece6a19b4a99f0943aada78dcd9bdca3f90a5dcf600a80b395f632498d",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5k-platform-divergence/20261210T105956Z-9a65fb71/external__mac-reference-mac-subset-a-veclib-maximum-threads-1-omp-num-threads-1.20261210T100752Z-ebbc9b44__fingerprint.json",
+   "sha256_original": "4f5c21e9c008a06446d246540bb70d6bef21ed355549b674176268c6df1fadd1",
+   "sha256_here": "4f5c21e9c008a06446d246540bb70d6bef21ed355549b674176268c6df1fadd1",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5k-platform-divergence/20261210T105956Z-9a65fb71/external__r1-linux-x86-64-native-all-kernels-vs-mac.20261210T064648Z-8e63b86b__fingerprint.json",
+   "sha256_original": "6da3e0885d74d352ce5df604c8f1905ebb709fa221463d2dd8a79e8d7da06bea",
+   "sha256_here": "6da3e0885d74d352ce5df604c8f1905ebb709fa221463d2dd8a79e8d7da06bea",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5k-platform-divergence/20261210T105956Z-9a65fb71/external__r1-macos-arm64-light-kernels-vs-mac.20261210T064642Z-a8a9049e__fingerprint.json",
+   "sha256_original": "9f451a4fa7aa122a9792ee12c43ad6bb727c47988cf6c41ffa4a23209945ca3d",
+   "sha256_here": "9f451a4fa7aa122a9792ee12c43ad6bb727c47988cf6c41ffa4a23209945ca3d",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5k-platform-divergence/20261210T105956Z-9a65fb71/external__r2-macos-x86-64-medium-kernels-vs-mac.20261210T100645Z-6082cab5__fingerprint.json",
+   "sha256_original": "0e2ebcab86ad68c85be10e719de98dcab9921f1f9760191b4d4b519942a79d6c",
+   "sha256_here": "0e2ebcab86ad68c85be10e719de98dcab9921f1f9760191b4d4b519942a79d6c",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T124457Z-86feb730__fingerprint.json",
+   "sha256_original": "de763c05d2ce8441935a539245f8eb805f6b650fb551fa400ac214a76f82dcf3",
+   "sha256_here": "de763c05d2ce8441935a539245f8eb805f6b650fb551fa400ac214a76f82dcf3",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125329Z-112ca0af__environment.json",
+   "sha256_original": "c961b5171126757241be3c96a032878c0356ddc9178607940db964ec5b333bd7",
+   "sha256_here": "c961b5171126757241be3c96a032878c0356ddc9178607940db964ec5b333bd7",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125331Z-7b20b07a__environment.json",
+   "sha256_original": "052c95f17a630ee3a1ae1c26fda7bc59707d324ca71ecc5aad3bed67a764d688",
+   "sha256_here": "052c95f17a630ee3a1ae1c26fda7bc59707d324ca71ecc5aad3bed67a764d688",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125345Z-89876a5c__environment.json",
+   "sha256_original": "4c054fde084175d26d778edc4167f78b27a2db6f80aeaa1f6c341e1d3d2b3716",
+   "sha256_here": "4c054fde084175d26d778edc4167f78b27a2db6f80aeaa1f6c341e1d3d2b3716",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125346Z-bd81b110__environment.json",
+   "sha256_original": "e31ce84fb8d3213b6c1c3b8d7d393352f924b00a55977f5fb0b1b0d3afea2e01",
+   "sha256_here": "e31ce84fb8d3213b6c1c3b8d7d393352f924b00a55977f5fb0b1b0d3afea2e01",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125348Z-0b3d3574__environment.json",
+   "sha256_original": "5cd591a994c42ce63e969574489fae661350b5cdcf4ce57bbbace9bd107c9fee",
+   "sha256_here": "5cd591a994c42ce63e969574489fae661350b5cdcf4ce57bbbace9bd107c9fee",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125348Z-d014e131__environment.json",
+   "sha256_original": "a4a83eebd106071e058aee08722489676dcc8e958076a7cfbcc4b9cf5496018f",
+   "sha256_here": "a4a83eebd106071e058aee08722489676dcc8e958076a7cfbcc4b9cf5496018f",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125349Z-8ac8e28a__environment.json",
+   "sha256_original": "de2f9766faadb9918d10dce4c9829895de9c055226bd785d8d2b9351fec92ef5",
+   "sha256_here": "de2f9766faadb9918d10dce4c9829895de9c055226bd785d8d2b9351fec92ef5",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125349Z-e1be5f8a__environment.json",
+   "sha256_original": "fe686fc882c110c9316f8481a5417787b213737cf388c3be521da8a1df30f646",
+   "sha256_here": "fe686fc882c110c9316f8481a5417787b213737cf388c3be521da8a1df30f646",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T125350Z-4d96426e__environment.json",
+   "sha256_original": "2d8fc9683492a3ee4eadb383bb41c51ea9b8b3ebbc651eec398e3e0247e8066d",
+   "sha256_here": "2d8fc9683492a3ee4eadb383bb41c51ea9b8b3ebbc651eec398e3e0247e8066d",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-canonical-benchmark/20261210T153730Z-cb706b68/external__20261210T130521Z-66208a16__benchmark.json",
+   "sha256_original": "d4a26d7402b5302704cff6ec8d003f4a475d360e32cd707ea1630d73b9cd27ae",
+   "sha256_here": "d4a26d7402b5302704cff6ec8d003f4a475d360e32cd707ea1630d73b9cd27ae",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-mac-reference/20261210T123316Z-b194b29a/external__20261210T123225Z-f740ab8a__fixture.json",
+   "sha256_original": "a14361636869e3c20146035813283ff20bc3daef14a19e096ec975511f551178",
+   "sha256_here": "a14361636869e3c20146035813283ff20bc3daef14a19e096ec975511f551178",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5l-mac-reference/20261210T123316Z-b194b29a/external__20261210T123225Z-f740ab8a__fixture.npz",
+   "sha256_original": "3a184e6b04dd5d1c8169c3b63a5085ee82100d60d4912bbf4ae6973466e46521",
+   "sha256_here": "3a184e6b04dd5d1c8169c3b63a5085ee82100d60d4912bbf4ae6973466e46521",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190705Z-bb269b6b__environment.json",
+   "sha256_original": "bf176a5e6ed8966cf85180023af0e643dd8ee42bc36b459cc168fa27af233cdb",
+   "sha256_here": "bf176a5e6ed8966cf85180023af0e643dd8ee42bc36b459cc168fa27af233cdb",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190707Z-d7efe3e3__environment.json",
+   "sha256_original": "b2e4c4b399d1ecd02ed68708268725cbfaafb56b3514149f14067fc40d2cbf9f",
+   "sha256_here": "b2e4c4b399d1ecd02ed68708268725cbfaafb56b3514149f14067fc40d2cbf9f",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190720Z-774623a0__environment.json",
+   "sha256_original": "a7da3ac67e431a296f95d8e619fdbfc8a04ca75cc24246e446b185994e7aea34",
+   "sha256_here": "a7da3ac67e431a296f95d8e619fdbfc8a04ca75cc24246e446b185994e7aea34",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190721Z-e637ba2f__environment.json",
+   "sha256_original": "0f975788a5aff3fe129ae367bf9428d9df4f19f20197485c1c5bf604415b27a9",
+   "sha256_here": "0f975788a5aff3fe129ae367bf9428d9df4f19f20197485c1c5bf604415b27a9",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190723Z-71833b37__environment.json",
+   "sha256_original": "575e4219dba76b9a43b92667cdf260385be97500d80a186b810b15fbd861e47a",
+   "sha256_here": "575e4219dba76b9a43b92667cdf260385be97500d80a186b810b15fbd861e47a",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190724Z-1fcdc02e__environment.json",
+   "sha256_original": "92899caffe730e04686e8fb391a82a358381ade59ba3227ae96f5a78fc6c5b2e",
+   "sha256_here": "92899caffe730e04686e8fb391a82a358381ade59ba3227ae96f5a78fc6c5b2e",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190725Z-07ecdf25__environment.json",
+   "sha256_original": "df71c161d4eb2cd90af2d498a2846806e08eda570f13764cca6abd222089bf81",
+   "sha256_here": "df71c161d4eb2cd90af2d498a2846806e08eda570f13764cca6abd222089bf81",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190726Z-c4789653__environment.json",
+   "sha256_original": "574eae916fe51b260e302641e031dda1b994c049b04254f3634dd533ef572f75",
+   "sha256_here": "574eae916fe51b260e302641e031dda1b994c049b04254f3634dd533ef572f75",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190726Z-e595e965__environment.json",
+   "sha256_original": "e560b5471bbbd49ad4bb2cf377231b36618a3c3333a71d416adbb73bcb338490",
+   "sha256_here": "e560b5471bbbd49ad4bb2cf377231b36618a3c3333a71d416adbb73bcb338490",
+   "values_replaced": 0
+  },
+  {
+   "file": "evidence/stage4-ws01-ws02/stage5m-math-library/20261210T203323Z-3e8df1b7/external__20261210T190728Z-49451179__environment.json",
+   "sha256_original": "54291c1c69234e9a89d58b91e337f41682ef6c59a6263b321b1146149b435abf",
+   "sha256_here": "54291c1c69234e9a89d58b91e337f41682ef6c59a6263b321b1146149b435abf",
+   "values_replaced": 0
+  }
+ ]
+}

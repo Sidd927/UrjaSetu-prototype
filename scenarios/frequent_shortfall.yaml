@@ -1,0 +1,4 @@
+description: >-
+  Condition test: weak evening renewable/supply availability (mean index 0.35), so supply-shortfall
+  shedding evenings are frequent and deeper.
+grid: {renewable_mean: 0.35, shortfall_max_depth: 0.25}

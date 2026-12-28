@@ -1,0 +1,4 @@
+description: >-
+  Stress: devices and phones are reachable on only 60% of days, so telemetry is often missing at decision time.
+  Unreachable homes must be excluded (no fresh telemetry), never dispatched on a stale reading.
+devices: {comm_availability: 0.60}

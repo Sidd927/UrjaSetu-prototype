@@ -1,0 +1,4 @@
+description: >-
+  Stress: high failure rates everywhere. Devices execute only 70% of delivered commands, 25% of behavioural requests
+  are acted on, and households override 3% of active blocks. Failed and curtailed energy must never count as delivered.
+devices: {device_reliability: 0.70, ep1_compliance: 0.25, midevent_optout_per_block: 0.03}

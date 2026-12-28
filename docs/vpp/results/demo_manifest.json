@@ -1,0 +1,56 @@
+{
+ "label": "SIMULATED on SYNTHETIC homes. Not field data.",
+ "scenario": "n40",
+ "seed": 2026,
+ "engine": "vpp-1.0",
+ "safety": "vpp-safety-2",
+ "code_fingerprint": "76019a8d91ed3c69e36622619aeb46cc3f9eccf8343826e96934780ca105c26c",
+ "config_hash": "26afb0a59286d92b08fd8b427c6466fcee8bdb3e507882418d7455e29ff74e3c",
+ "date": "2026-05-21",
+ "window": [
+  "18:45",
+  "20:15"
+ ],
+ "plan": {
+  "homes": 40,
+  "enrolled": 31,
+  "eligible": 10,
+  "selected": 10,
+  "requested_kwh": 2.7472615111392322,
+  "planned_kwh": 2.418046989457231,
+  "expected_kwh": 1.8958583980988373
+ },
+ "outcomes": {
+  "completed": 9,
+  "refused_at_start": 1
+ },
+ "result": {
+  "delivered_kwh": 2.1982934711315756,
+  "gap_kwh_without": 6.000813080329241,
+  "gap_kwh_with": 4.401255100283766,
+  "peak_kw_without": 60.27504741722794,
+  "peak_kw_with": 59.47105713697305,
+  "overload_minutes_without": 75,
+  "overload_minutes_with": 30,
+  "evening_kwh_without": 250.36418590164607,
+  "evening_kwh_with": 251.03610903971648,
+  "recharge_total_kwh": 3.678886457340634,
+  "rebound_kw_max": 1.503041777720206,
+  "reserve_breaches": 0,
+  "backup_harm_h": 0.0,
+  "export_kwh": 0.0
+ },
+ "busiest_phase_minutes_over_100_percent": [
+  135,
+  150
+ ],
+ "value_inr": {
+  "whole_system_net_inr": -73.14045879365068,
+  "operator_net_inr": -130.20091782194106,
+  "household_net_inr": 45.215715138617945
+ },
+ "audit": {
+  "entries": 8,
+  "verified": true
+ }
+}

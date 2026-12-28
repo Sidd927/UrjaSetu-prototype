@@ -1,0 +1,4 @@
+description: >-
+  Condition test: older, more fragile transformers whose protection operates at >115% sustained for 1 h
+  (instantaneous 135%). Tests whether coordination helps where overload trips actually cause outages.
+grid: {sustained_overload_ratio: 1.15, overload_trip_ratio: 1.35}

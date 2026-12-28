@@ -1,0 +1,3 @@
+description: Only 25% of inverter owners consent; behavioural compliance 30%.
+fleet: {participation_rate: 0.25}
+devices: {ep1_compliance: 0.30}

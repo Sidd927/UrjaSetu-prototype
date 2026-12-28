@@ -1,0 +1,557 @@
+{
+ "binaries_sha256": {
+  "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+  "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+  "numpy.libs/libscipy_openblas64_-32a4b2a6.so": "05c9f9eb89ee68a4b9d673184fa91c99587e736392c0c2d49180a8aa5303d080",
+  "numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "2bd8ea4ada756eb29d34bcb5049df8d48710721b57c2c23cbdd87d77cdf5fa77",
+  "numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so": "d826c92d6a98bda58ddb2f5a6f086d9581937538c2c2aef5b8879ed43282b995",
+  "numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so": "caad7426c528b281d09db4a22feda5b22b5329ae34b84407494a674dad0fd61f",
+  "numpy/random/_common.cpython-312-x86_64-linux-gnu.so": "9be2b66ae0012c6d27840d0c9e17b79793371d559375d2e9133f9f49107f9427",
+  "numpy/random/_generator.cpython-312-x86_64-linux-gnu.so": "ed8b6189ef166c39ec222110070ff1f79e3822d3caa7f753950460ff10450a1a",
+  "numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so": "b0056b5b520e494b48484d8fd90aa466693df82bee0c08373351cb8c88e14d41",
+  "numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so": "69362a3f6c0bd7ce400c2544fe9246716fa4da8590f83006a16340b444480ed1",
+  "scikit_learn.libs/libgomp-a34b3233.so.1.0.0": "3a7eaece7231911be2fbb1b3e7cb4cb5c2e0f84e0c2bb73739472b5a1feec8c1",
+  "scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+  "scipy.libs/libgfortran-83c28eba.so.5.0.0": "468e71e59e1d784821a76702e5ecd1e0dbcfc024499f74a552d1bea4b26f27ad",
+  "scipy.libs/libquadmath-2284e583.so.0.0.0": "a9307bbaa353623fa014e8b682d50c4629f5e5c7d61daa9a8652f7d165cd421a",
+  "scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+  "scipy.libs/libscipy_openblas-5f890258.so": "2a5b4c1a6311873c59132b2ceaaf3c26258a17350b7cd27ea8782a47e3322981",
+  "scipy/linalg/_fblas.cpython-312-x86_64-linux-gnu.so": "d435d06d1822fe2e7a8b31fa0a889cdd209252b931715f1ecf6fab988e314f0f",
+  "scipy/linalg/_flapack.cpython-312-x86_64-linux-gnu.so": "00fc3e3414d7f42f023d5ba1f1b616d3d81da8da0f5cc6b17279af70be963b9c",
+  "sklearn/_loss/_loss.cpython-312-x86_64-linux-gnu.so": "2a5c738f03c9fe7bd02aa4bbc56173dd58c103b14cb5b0d86fe0613cf35d5250",
+  "sklearn/_loss/_loss.pyx.tp": "3ca0415f79fa01222de48b99629f05e1f59e7b974add14cd57232b24a81f12b0",
+  "sklearn/ensemble/_hist_gradient_boosting/_binning.cpython-312-x86_64-linux-gnu.so": "0d7b84ac454889e93364267343c34c17f72985b071a70940ff04df2219a239be",
+  "sklearn/ensemble/_hist_gradient_boosting/_bitset.cpython-312-x86_64-linux-gnu.so": "db0f727711d187f7b93bb6f2b3af6c368607b9ae3964bfa8c9e9bb1c1da49ad3",
+  "sklearn/ensemble/_hist_gradient_boosting/_gradient_boosting.cpython-312-x86_64-linux-gnu.so": "a5a94b9cff687acb7af81b1fa68e6327233a29fe3fdc2c2fca0e424f247b5004",
+  "sklearn/ensemble/_hist_gradient_boosting/_predictor.cpython-312-x86_64-linux-gnu.so": "75b53ea9df4a739c58d49046b2b2a84dde1dcacd3c1cc02f9039ce7febe46b9c",
+  "sklearn/ensemble/_hist_gradient_boosting/common.cpython-312-x86_64-linux-gnu.so": "5402434a1cdc6e9df6873561587ce454eaefd1651f594f18a66a5647bc306094",
+  "sklearn/ensemble/_hist_gradient_boosting/histogram.cpython-312-x86_64-linux-gnu.so": "3d0a085317c51ffbdf11b830581d43cea678c5037f77975ce75fb4756776aabd",
+  "sklearn/ensemble/_hist_gradient_boosting/splitting.cpython-312-x86_64-linux-gnu.so": "356beeec26db8df2f1008b0d0b2fab55bf5195de0668cbe511b8e33215ee1dbd",
+  "sklearn/utils/_openmp_helpers.cpython-312-x86_64-linux-gnu.so": "0d309c53a2efaef2be374628b5b79483521ef9ef9b30a882b8cf24ca67570e9b"
+ },
+ "byteorder": "little",
+ "cpu": {
+  "affinity_cpus": 2,
+  "cpuinfo.cache size": "1024 KB",
+  "cpuinfo.cpu cores": "1",
+  "cpuinfo.cpu family": "26",
+  "cpuinfo.flags": [
+   "3dnowprefetch",
+   "abm",
+   "adx",
+   "aes",
+   "aperfmperf",
+   "apic",
+   "arat",
+   "avx",
+   "avx2",
+   "avx512_bf16",
+   "avx512_bitalg",
+   "avx512_vbmi2",
+   "avx512_vnni",
+   "avx512_vp2intersect",
+   "avx512_vpopcntdq",
+   "avx512bw",
+   "avx512cd",
+   "avx512dq",
+   "avx512f",
+   "avx512ifma",
+   "avx512vbmi",
+   "avx512vl",
+   "avx_vnni",
+   "bmi1",
+   "bmi2",
+   "clflush",
+   "clflushopt",
+   "clwb",
+   "clzero",
+   "cmov",
+   "cmp_legacy",
+   "constant_tsc",
+   "cpuid",
+   "cr8_legacy",
+   "cx16",
+   "cx8",
+   "de",
+   "decodeassists",
+   "erms",
+   "extd_apicid",
+   "f16c",
+   "flushbyasid",
+   "fma",
+   "fpu",
+   "fsgsbase",
+   "fsrm",
+   "fxsr",
+   "fxsr_opt",
+   "gfni",
+   "ht",
+   "hypervisor",
+   "invpcid",
+   "lahf_lm",
+   "lm",
+   "mca",
+   "mce",
+   "misalignsse",
+   "mmx",
+   "mmxext",
+   "movbe",
+   "msr",
+   "mtrr",
+   "nonstop_tsc",
+   "nopl",
+   "npt",
+   "nrip_save",
+   "nx",
+   "osvw",
+   "pae",
+   "pat",
+   "pausefilter",
+   "pcid",
+   "pclmulqdq",
+   "pdpe1gb",
+   "pfthreshold",
+   "pge",
+   "pni",
+   "popcnt",
+   "pse",
+   "pse36",
+   "rdpid",
+   "rdpru",
+   "rdrand",
+   "rdseed",
+   "rdtscp",
+   "rep_good",
+   "sep",
+   "sha_ni",
+   "smap",
+   "smep",
+   "sse",
+   "sse2",
+   "sse4_1",
+   "sse4_2",
+   "sse4a",
+   "ssse3",
+   "svm",
+   "syscall",
+   "topoext",
+   "tsc",
+   "tsc_known_freq",
+   "tsc_reliable",
+   "tsc_scale",
+   "umip",
+   "user_shstk",
+   "v_vmsave_vmload",
+   "vaes",
+   "vmcb_clean",
+   "vme",
+   "vmmcall",
+   "vpclmulqdq",
+   "x2apic",
+   "xgetbv1",
+   "xsave",
+   "xsavec",
+   "xsaveerptr",
+   "xsaveopt",
+   "xsaves",
+   "xtopology"
+  ],
+  "cpuinfo.microcode": "0xffffffff",
+  "cpuinfo.model": "2",
+  "cpuinfo.model name": "AMD EPYC 9V45 96-Core Processor",
+  "cpuinfo.siblings": "2",
+  "cpuinfo.stepping": "1",
+  "cpuinfo.vendor_id": "AuthenticAMD",
+  "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  2\nOn-line CPU(s) list:                     0,1\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 9V45 96-Core Processor\nCPU family:                              26\nModel:                                   2\nThread(s) per core:                      2\nCore(s) per socket:                      1\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5192.19\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves user_shstk avx_vnni avx512_bf16 clzero xsaveerptr rdpru arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm avx512_vp2intersect\nVirtualization:                          AMD-V\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               48 KiB (1 instance)\nL1i cache:                               32 KiB (1 instance)\nL2 cache:                                1 MiB (1 instance)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0,1\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable: No microcode\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected",
+  "os_cpu_count": 2,
+  "os_release": "PRETTY_NAME=\"Ubuntu 26.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"26.04\"\nVERSION=\"26.04.1 LTS (Resolute Raccoon)\"\nVERSION_CODENAME=resolute\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=resolute\nLOGO=ubuntu-logo\n"
+ },
+ "distributions": [
+  "PyYAML==6.0.3",
+  "Pygments==2.21.0",
+  "annotated-doc==0.0.5",
+  "annotated-types==0.8.0",
+  "anyio==4.16.0",
+  "ast_serialize==0.13.1",
+  "cachebox==5.2.3",
+  "certifi==2026.10.23",
+  "charset-normalizer==3.5.2",
+  "click==8.5.0",
+  "cloudpickle==3.1.2",
+  "colorama==0.4.6",
+  "deepdiff==9.1.0",
+  "et_xmlfile==2.0.0",
+  "fastapi==0.141.1",
+  "geojson==3.3.0",
+  "h11==0.16.0",
+  "httpcore==1.0.9",
+  "httpx==0.28.1",
+  "hypothesis==6.170.5",
+  "idna==3.20",
+  "iniconfig==2.3.1",
+  "joblib==1.6.0",
+  "librt==0.16.0",
+  "lightgbm==4.7.0",
+  "llvmlite==0.50.0",
+  "mypy==2.4.0",
+  "mypy_extensions==1.1.0",
+  "narwhals==2.28.0",
+  "networkx==3.7",
+  "numba==0.68.1",
+  "numpy==2.4.6",
+  "openpyxl==3.1.5",
+  "orderly-set==5.5.0",
+  "packaging==26.3",
+  "pandapower==3.5.6",
+  "pandas==2.3.3",
+  "pandera==0.35.0",
+  "pathspec==1.1.1",
+  "pip==26.3",
+  "pluggy==1.7.0",
+  "pydantic==2.14.1",
+  "pydantic_core==2.50.1",
+  "pytest==9.2.0",
+  "python-dateutil==4.0.0",
+  "pytz==2026.6",
+  "requests==2.34.2",
+  "ruff==0.17.1",
+  "scikit-learn==1.7.2",
+  "scipy==1.18.1",
+  "sortedcontainers==2.4.0",
+  "starlette==1.10.0",
+  "threadpoolctl==3.7.0",
+  "tqdm==4.70.1",
+  "typeguard==4.6.0",
+  "types-PyYAML==6.0.12.20260906",
+  "typing-inspect==0.9.0",
+  "typing-inspection==0.4.4",
+  "typing_extensions==4.16.0",
+  "tzdata==2026.6",
+  "urjasetu==0.2.0",
+  "urjasetu==0.2.0",
+  "urjasetu==0.2.0",
+  "urllib3==2.8.0",
+  "uvicorn==0.54.0"
+ ],
+ "distributions_sha256": "bc9fb584164e7bc232a00518dcc09aba8980470f6f552ad00db97dee4b491bb6",
+ "float_info": "sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1)",
+ "git_head": "84226b327505eb2605f9d4ab83deee76131c1dd8",
+ "git_status_porcelain": "",
+ "lab_fingerprints": {
+  "harness_fp": "2be1bca6bb1d2685e69421fd74b476eaa6cb4c5ddb75e9873a1fc2fd1ab15f37",
+  "measurement_fp": "4816468cb4b4d6edfc955b6d98372cf5ebb057501542e132b8417dbce86fdbdd",
+  "orchestration_fp": "b4b8c0f7296b8eab4a8b5c1672ec62d79d8c60770832c1e686f4d1fddbbb3a09",
+  "physics_fp": "895f470603ec6c4859671280989d1b7cd832208946fbba0b319d3532a1795697"
+ },
+ "label": "SIMULATED diagnostic; synthetic data",
+ "libc": [
+  "glibc",
+  "2.43"
+ ],
+ "mac_ver": "",
+ "numeric_env": {
+  "KMP_DUPLICATE_LIB_OK": "True",
+  "KMP_INIT_AT_FORK": "FALSE"
+ },
+ "numpy": {
+  "cpu_baseline": [
+   "X86_V2"
+  ],
+  "cpu_dispatch": [
+   "X86_V3",
+   "X86_V4",
+   "AVX512_ICL",
+   "AVX512_SPR"
+  ],
+  "cpu_features_available": [
+   "AVX",
+   "AVX2",
+   "AVX512BF16",
+   "AVX512BITALG",
+   "AVX512BW",
+   "AVX512CD",
+   "AVX512DQ",
+   "AVX512F",
+   "AVX512IFMA",
+   "AVX512VBMI",
+   "AVX512VBMI2",
+   "AVX512VL",
+   "AVX512VNNI",
+   "AVX512VPOPCNTDQ",
+   "AVX512_CLX",
+   "AVX512_CNL",
+   "AVX512_ICL",
+   "AVX512_SKX",
+   "BMI",
+   "BMI2",
+   "CX16",
+   "F16C",
+   "FMA3",
+   "GFNI",
+   "LAHF",
+   "LZCNT",
+   "MMX",
+   "MOVBE",
+   "POPCNT",
+   "SSE",
+   "SSE2",
+   "SSE3",
+   "SSE41",
+   "SSE42",
+   "SSSE3",
+   "VAES",
+   "VPCLMULQDQ",
+   "X86_V2",
+   "X86_V3",
+   "X86_V4"
+  ],
+  "show_config": {
+   "Build Dependencies": {
+    "blas": {
+     "detection method": "pkgconfig",
+     "found": true,
+     "include directory": "/opt/_internal/cpython-3.12.12/lib/python3.12/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.12.12/lib/python3.12/site-packages/scipy_openblas64/lib",
+     "name": "scipy-openblas",
+     "openblas configuration": "OpenBLAS 0.3.31.188.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+     "pc file directory": "/project/.openblas",
+     "version": "0.3.31.188.0"
+    },
+    "lapack": {
+     "detection method": "pkgconfig",
+     "found": true,
+     "include directory": "/opt/_internal/cpython-3.12.12/lib/python3.12/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.12.12/lib/python3.12/site-packages/scipy_openblas64/lib",
+     "name": "scipy-openblas",
+     "openblas configuration": "OpenBLAS 0.3.31.188.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+     "pc file directory": "/project/.openblas",
+     "version": "0.3.31.188.0"
+    }
+   },
+   "Compilers": {
+    "c": {
+     "commands": "cc",
+     "linker": "ld.bfd",
+     "name": "gcc",
+     "version": "14.2.1"
+    },
+    "c++": {
+     "commands": "c++",
+     "linker": "ld.bfd",
+     "name": "gcc",
+     "version": "14.2.1"
+    },
+    "cython": {
+     "commands": "cython",
+     "linker": "cython",
+     "name": "cython",
+     "version": "3.2.4"
+    }
+   },
+   "Machine Information": {
+    "build": {
+     "cpu": "x86_64",
+     "endian": "little",
+     "family": "x86_64",
+     "system": "linux"
+    },
+    "host": {
+     "cpu": "x86_64",
+     "endian": "little",
+     "family": "x86_64",
+     "system": "linux"
+    }
+   },
+   "Python Information": {
+    "path": "/tmp/build-env-tgi5ymto/bin/python",
+    "version": "3.12"
+   },
+   "SIMD Extensions": {
+    "baseline": [
+     "X86_V2"
+    ],
+    "found": [
+     "X86_V3",
+     "X86_V4",
+     "AVX512_ICL"
+    ],
+    "not found": [
+     "AVX512_SPR"
+    ]
+   }
+  },
+  "show_runtime": "[{'numpy_version': '2.4.6',\n  'python': '3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]',\n  'uname': uname_result(system='Linux', node='runnervmr193z', release='7.0.0-1024-azure', version='#25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026', machine='x86_64')},\n {'simd_extensions': {'baseline': ['X86_V2'],\n                      'found': ['X86_V3', 'X86_V4', 'AVX512_ICL'],\n                      'not_found': ['AVX512_SPR']}},\n {'ignore_floating_point_errors_in_matmul': False},\n {'architecture': 'SkylakeX',\n  'filepath': '/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-5f890258.so',\n  'internal_api': 'openblas',\n  'num_threads': 2,\n  'prefix': 'libscipy_openblas',\n  'threading_layer': 'pthreads',\n  'user_api': 'blas',\n  'version': '0.3.31.dev'},\n {'filepath': '/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0',\n  'internal_api': 'openmp',\n  'num_threads': 2,\n  'prefix': 'libgomp',\n  'user_api': 'openmp',\n  'version': None},\n {'architecture': 'SkylakeX',\n  'filepath': '/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so',\n  'internal_api': 'openblas',\n  'num_threads': 2,\n  'prefix': 'libscipy_openblas',\n  'threading_layer': 'pthreads',\n  'user_api': 'blas',\n  'version': '0.3.31.188.0'}]\n",
+  "version": "2.4.6"
+ },
+ "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+ "python": {
+  "build": [
+   "main",
+   "Oct 26 2026 02:48:44"
+  ],
+  "compiler": "GCC 15.2.0",
+  "implementation": "CPython",
+  "version": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]"
+ },
+ "reference_platform": {
+  "actual": {
+   "machine": "x86_64",
+   "numpy": "2.4.6",
+   "python": "3.12",
+   "scikit-learn": "1.7.2",
+   "scipy": "1.18.1",
+   "system": "Linux"
+  },
+  "expected": {
+   "machine": "arm64",
+   "numpy": "2.4.6",
+   "python": "3.12",
+   "scikit-learn": "1.7.2",
+   "scipy": "1.18.1",
+   "system": "Darwin"
+  },
+  "is_reference": false,
+  "mismatches": {
+   "machine": {
+    "actual": "x86_64",
+    "expected": "arm64"
+   },
+   "system": {
+    "actual": "Linux",
+    "expected": "Darwin"
+   }
+  }
+ },
+ "scipy": {
+  "show_config": {
+   "Build Dependencies": {
+    "blas": {
+     "cython blas ilp64": false,
+     "detection method": "pkgconfig",
+     "found": true,
+     "has ilp64": false,
+     "include directory": "/opt/_internal/cpython-3.12.13/lib/python3.12/site-packages/scipy_openblas32/include",
+     "lib directory": "/opt/_internal/cpython-3.12.13/lib/python3.12/site-packages/scipy_openblas32/lib",
+     "name": "scipy-openblas",
+     "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+     "pc file directory": "/project/.openblas",
+     "version": "0.3.31.dev"
+    },
+    "lapack": {
+     "detection method": "pkgconfig",
+     "found": true,
+     "has ilp64": false,
+     "include directory": "/opt/_internal/cpython-3.12.13/lib/python3.12/site-packages/scipy_openblas32/include",
+     "lib directory": "/opt/_internal/cpython-3.12.13/lib/python3.12/site-packages/scipy_openblas32/lib",
+     "name": "scipy-openblas",
+     "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+     "pc file directory": "/project/.openblas",
+     "version": "0.3.31.dev"
+    },
+    "pybind11": {
+     "detection method": "config-tool",
+     "include directory": "unknown",
+     "name": "pybind11",
+     "version": "3.0.4"
+    }
+   },
+   "Compilers": {
+    "c": {
+     "commands": "cc",
+     "linker": "ld.bfd",
+     "name": "gcc",
+     "version": "14.2.1"
+    },
+    "c++": {
+     "commands": "c++",
+     "linker": "ld.bfd",
+     "name": "gcc",
+     "version": "14.2.1"
+    },
+    "cython": {
+     "commands": "cython",
+     "linker": "cython",
+     "name": "cython",
+     "version": "3.2.9"
+    },
+    "fortran": {
+     "commands": "gfortran",
+     "linker": "ld.bfd",
+     "name": "gcc",
+     "version": "14.2.1"
+    },
+    "pythran": {
+     "include directory": "../../../tmp/build-env-3zxzwx9o/lib/python3.12/site-packages/pythran",
+     "version": "0.19.0"
+    }
+   },
+   "Machine Information": {
+    "build": {
+     "cpu": "x86_64",
+     "endian": "little",
+     "family": "x86_64",
+     "system": "linux"
+    },
+    "cross-compiled": false,
+    "host": {
+     "cpu": "x86_64",
+     "endian": "little",
+     "family": "x86_64",
+     "system": "linux"
+    }
+   },
+   "Python Information": {
+    "path": "/tmp/build-env-3zxzwx9o/bin/python",
+    "version": "3.12"
+   }
+  },
+  "version": "1.18.1"
+ },
+ "sklearn": {
+  "openmp_effective_n_threads": 1,
+  "openmp_enabled": true,
+  "version": "1.7.2"
+ },
+ "threadpoolctl": {
+  "info": [
+   {
+    "architecture": "SkylakeX",
+    "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+    "internal_api": "openblas",
+    "num_threads": 2,
+    "prefix": "libscipy_openblas",
+    "threading_layer": "pthreads",
+    "user_api": "blas",
+    "version": "0.3.31.dev"
+   },
+   {
+    "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+    "internal_api": "openmp",
+    "num_threads": 2,
+    "prefix": "libgomp",
+    "user_api": "openmp",
+    "version": null
+   },
+   {
+    "architecture": "SkylakeX",
+    "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+    "internal_api": "openblas",
+    "num_threads": 2,
+    "prefix": "libscipy_openblas",
+    "threading_layer": "pthreads",
+    "user_api": "blas",
+    "version": "0.3.31.188.0"
+   }
+  ],
+  "version": "3.7.0"
+ },
+ "tool": "stage5k-trace-2",
+ "uname": {
+  "machine": "x86_64",
+  "node": "runnervmr193z",
+  "processor": "",
+  "release": "7.0.0-1024-azure",
+  "system": "Linux",
+  "version": "#25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026"
+ }
+}

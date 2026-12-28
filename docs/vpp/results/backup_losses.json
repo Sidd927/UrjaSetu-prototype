@@ -1,0 +1,150 @@
+{
+ "label": "SIMULATED on SYNTHETIC neighbourhoods. Explains a published result; not a test.",
+ "code_fingerprint": "76019a8d91ed3c69e36622619aeb46cc3f9eccf8343826e96934780ca105c26c",
+ "summary": {
+  "faults": {
+   "home_hours_lost": 4.0,
+   "homes": 4,
+   "homes_that_had_run_an_event": 4,
+   "shortest_cut_hours_for_them": 3.75,
+   "longest_cut_hours_for_them": 4.25,
+   "returned_late": 0
+  },
+  "shedding": {
+   "home_hours_lost": 4.75,
+   "homes": 10,
+   "homes_that_had_run_an_event": 4,
+   "shortest_cut_hours_for_them": 3.75,
+   "longest_cut_hours_for_them": 5.75,
+   "returned_late": 0
+  }
+ },
+ "losses": [
+  {
+   "seed": 986001,
+   "condition": "faults",
+   "home": "T01-H073",
+   "home_hours_lost": 0.75,
+   "cut_hours": 4.25,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986003,
+   "condition": "faults",
+   "home": "T02-H046",
+   "home_hours_lost": 0.5,
+   "cut_hours": 3.75,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986003,
+   "condition": "shedding",
+   "home": "T02-H046",
+   "home_hours_lost": 0.5,
+   "cut_hours": 3.75,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986022,
+   "condition": "faults",
+   "home": "T01-H046",
+   "home_hours_lost": 0.75,
+   "cut_hours": 4.0,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986022,
+   "condition": "faults",
+   "home": "T01-H085",
+   "home_hours_lost": 2.0,
+   "cut_hours": 4.0,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986022,
+   "condition": "shedding",
+   "home": "T01-H046",
+   "home_hours_lost": 0.75,
+   "cut_hours": 4.0,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986022,
+   "condition": "shedding",
+   "home": "T01-H085",
+   "home_hours_lost": 1.25,
+   "cut_hours": 4.0,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986024,
+   "condition": "shedding",
+   "home": "T03-H095",
+   "home_hours_lost": 0.5,
+   "cut_hours": 5.75,
+   "ran_an_event_that_day_or_the_day_before": true,
+   "returned_late": false
+  },
+  {
+   "seed": 986027,
+   "condition": "shedding",
+   "home": "T01-H005",
+   "home_hours_lost": 0.25,
+   "cut_hours": 0.5,
+   "ran_an_event_that_day_or_the_day_before": false,
+   "returned_late": false
+  },
+  {
+   "seed": 986027,
+   "condition": "shedding",
+   "home": "T01-H012",
+   "home_hours_lost": 0.25,
+   "cut_hours": 0.5,
+   "ran_an_event_that_day_or_the_day_before": false,
+   "returned_late": false
+  },
+  {
+   "seed": 986027,
+   "condition": "shedding",
+   "home": "T01-H022",
+   "home_hours_lost": 0.25,
+   "cut_hours": 0.5,
+   "ran_an_event_that_day_or_the_day_before": false,
+   "returned_late": false
+  },
+  {
+   "seed": 986027,
+   "condition": "shedding",
+   "home": "T01-H046",
+   "home_hours_lost": 0.25,
+   "cut_hours": 0.5,
+   "ran_an_event_that_day_or_the_day_before": false,
+   "returned_late": false
+  },
+  {
+   "seed": 986027,
+   "condition": "shedding",
+   "home": "T01-H057",
+   "home_hours_lost": 0.25,
+   "cut_hours": 0.5,
+   "ran_an_event_that_day_or_the_day_before": false,
+   "returned_late": false
+  },
+  {
+   "seed": 986027,
+   "condition": "shedding",
+   "home": "T01-H078",
+   "home_hours_lost": 0.5,
+   "cut_hours": 0.5,
+   "ran_an_event_that_day_or_the_day_before": false,
+   "returned_late": false
+  }
+ ]
+}

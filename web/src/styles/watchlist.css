@@ -1,0 +1,12 @@
+/* Transformer watch-list page (/watchlist), Phase 4. Builds on flex.css and the tokens in system.css. */
+.assetcard { border: 1px solid var(--rule-2); border-radius: var(--r3); padding: var(--s4); background: var(--panel); display: grid; gap: var(--s3); }
+.assetcard header { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); flex-wrap: wrap; }
+.assetcard h3 { margin: 0; font-size: 1.15rem; }
+.flextable.watch tr.on, .flextable tr.on { background: var(--blue-soft); }
+.flextable tr.oracle { color: var(--text-2); font-style: italic; }
+.flextable abbr { text-decoration: none; font-weight: 600; }
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--blue); text-decoration: underline; cursor: pointer; }
+.linkbtn[aria-pressed="true"] { font-weight: 600; color: var(--text); text-decoration: none; }
+.outcome-banner { margin: 0; padding: var(--s3) var(--s4); border: 1px dashed var(--amber-mark); background: var(--amber-soft); border-radius: var(--r2); max-width: 110ch; }
+.gateblock { margin-top: var(--s4); }
+.gateblock + .gateblock { border-top: 1px solid var(--rule); padding-top: var(--s4); }

@@ -1,0 +1,31 @@
+{
+ "config_hash": "8a4534af459e77d04d484fb27d121c7dfd29d78fb9f75176e7daedd190ea0914",
+ "decisions": {
+  "baseline": {
+   "n_outcomes": 0,
+   "n_selected": 0,
+   "n_trips": 8,
+   "sha256": "1ae93c281639423d4ab564639d7a2f3234d60845eabe3ccc73aca18202a99b8e"
+  },
+  "urjasetu": {
+   "n_outcomes": 58,
+   "n_selected": 58,
+   "n_trips": 5,
+   "sha256": "f12b0da426c865a45e19ead12394159c01fc5c6fb770861028e3e11c7fa0c875"
+  }
+ },
+ "harmonic_features": "tod-harmonics-canonical-v2",
+ "label": "SIMULATED, synthetic: Stage 5L frozen v2 forecast of tests/lab/conftest.py small_cfg (seed 4242), made on the reference Mac (macOS arm64, numpy 2.4.6, scikit-learn 1.7.2)",
+ "p50_sha256": "c1e8f975e473561ce10264a9307db7cb84eba07f4e3189ec28ebb74656ab1c8a",
+ "p50_shape": [
+  10,
+  2,
+  96
+ ],
+ "physics_fp": "f4051e2ff36c3d8f6439c6ef9b6a6e1e605c1fe639ab09f854375344658b7e53",
+ "q_hex": [
+  "-0x1.734a70fc96558p+0",
+  "0x1.1418e8b8bc632p+1"
+ ],
+ "selected_model": "gbm"
+}

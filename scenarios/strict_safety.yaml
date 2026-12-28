@@ -1,0 +1,5 @@
+description: >-
+  Policy comparison: assume battery health 0.55 when it cannot be measured (EP-1/EP-2), which in effect
+  excludes every home without battery-side telemetry. Removes the reserve breaches seen with degraded
+  batteries, at the cost of most of the flexibility. A human policy decision, not an engineering default.
+devices: {assumed_soh_when_unknown: 0.55}

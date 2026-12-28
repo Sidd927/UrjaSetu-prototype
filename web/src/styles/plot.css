@@ -1,0 +1,13 @@
+/* evening plot (shared by the landing preview and the simulator) */
+.eplot-readout { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; font-size: var(--fs-sm); min-height: 24px; margin-bottom: 6px; }
+.eplot-readout .sw { display: inline-block; width: 12px; height: 3px; margin-right: 6px; vertical-align: middle; }
+.eplot-readout b { font-size: 1.05rem; }
+.eplot-readout .out { color: var(--red); font-style: normal; font-weight: 600; }
+.eplot.ink .eplot-readout { color: var(--on-ink-2); }
+.eplot.ink .eplot-readout b { color: var(--on-ink); }
+.eplot.ink .eplot-readout .out { color: var(--red-ink); }
+.eplot-time { font-weight: 600; font-size: 1.05rem; min-width: 3.2em; }
+.eplot-svg { width: 100%; height: auto; cursor: crosshair; touch-action: pan-y; }
+.eplot-tick { font-family: var(--font-num); font-size: 11.5px; }
+.eplot-lane { font-family: var(--font-num); font-size: 9.5px; font-weight: 600; letter-spacing: 0.03em; }
+

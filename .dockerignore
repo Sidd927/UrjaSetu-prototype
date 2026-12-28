@@ -1,0 +1,24 @@
+# local secrets (live-call credentials) never enter the build context
+**/.env
+**/.env.*
+.git
+.venv
+**/node_modules
+web/dist
+console/dist
+web/test-results
+web/playwright-report
+runs
+out
+data
+dataverse_files
+.qa
+.playwright-mcp
+.claude
+.mypy_cache
+.ruff_cache
+.pytest_cache
+.hypothesis
+**/__pycache__
+docs/screenshots
+submission/ASSETS

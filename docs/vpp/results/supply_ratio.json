@@ -1,0 +1,71 @@
+{
+ "label": "SIMULATED on SYNTHETIC neighbourhoods. Exploratory, development seeds, no pass mark.",
+ "code_fingerprint": "76019a8d91ed3c69e36622619aeb46cc3f9eccf8343826e96934780ca105c26c",
+ "seeds": [
+  985001,
+  985020,
+  20
+ ],
+ "ratios": [
+  {
+   "ratio": 1.0,
+   "neighbourhoods_with_events": 20,
+   "shortage_covered": 0.10150979126202686,
+   "events": 241.0,
+   "started": 7232.0,
+   "delivered_kwh": 1543.226908444413,
+   "gap_kwh": 7754.062233424431,
+   "gap_kwh_none": 8630.102095732185,
+   "breaches": 7.0,
+   "harm_h": 0.0
+  },
+  {
+   "ratio": 1.03,
+   "neighbourhoods_with_events": 19,
+   "shortage_covered": 0.10923813330219412,
+   "events": 168.0,
+   "started": 4949.0,
+   "delivered_kwh": 1018.6917342630387,
+   "gap_kwh": 4301.154123043045,
+   "gap_kwh_none": 4828.623994635175,
+   "breaches": 5.0,
+   "harm_h": 0.0
+  },
+  {
+   "ratio": 1.06,
+   "neighbourhoods_with_events": 16,
+   "shortage_covered": 0.1096014005128021,
+   "events": 110.0,
+   "started": 2994.0,
+   "delivered_kwh": 599.2816042474752,
+   "gap_kwh": 2291.8915382636255,
+   "gap_kwh_none": 2574.0062255079706,
+   "breaches": 0.0,
+   "harm_h": 0.0
+  },
+  {
+   "ratio": 1.1,
+   "neighbourhoods_with_events": 12,
+   "shortage_covered": 0.11726915271072236,
+   "events": 58.0,
+   "started": 1432.0,
+   "delivered_kwh": 287.9993321045792,
+   "gap_kwh": 912.1424220217367,
+   "gap_kwh_none": 1033.318847781039,
+   "breaches": 0.0,
+   "harm_h": 0.0
+  },
+  {
+   "ratio": 1.15,
+   "neighbourhoods_with_events": 7,
+   "shortage_covered": 0.0651877466181161,
+   "events": 34.0,
+   "started": 669.0,
+   "delivered_kwh": 134.7613094957151,
+   "gap_kwh": 301.24073263211005,
+   "gap_kwh_none": 322.2473085288592,
+   "breaches": 1.0,
+   "harm_h": 0.0
+  }
+ ]
+}

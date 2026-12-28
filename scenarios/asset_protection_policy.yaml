@@ -1,0 +1,4 @@
+description: >-
+  Policy comparison: dispatch whenever a DT is forecast above 95% of rating (asset protection) instead of
+  only on trip-risk/shortfall evenings. More events, more wear and rebound.
+dispatch: {trigger_loading: 0.95, target_loading: 0.95}

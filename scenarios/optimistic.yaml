@@ -1,0 +1,4 @@
+description: >-
+  Optimistic physical case: 90% consent, 60% behavioural compliance, 98% reachability, healthier batteries.
+fleet: {participation_rate: 0.9, soh_mean: 0.85}
+devices: {ep1_compliance: 0.6, comm_availability: 0.98}

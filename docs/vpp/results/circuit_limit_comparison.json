@@ -1,0 +1,44 @@
+{
+ "label": "SYNTHETIC AND SIMULATED. Three synthetic days, 40 homes, seed 42. Not a benchmark and not field data.",
+ "correction": "C-01",
+ "rows": {
+  "old": {
+   "limit": "whole home (earlier, wrong)",
+   "hours_with_a_target": 7,
+   "target_kwh": 18.58,
+   "approved_calls": 76,
+   "events": 29,
+   "delivered_kwh": 15.16,
+   "kwh_per_event": 0.523,
+   "events_above_the_backed_up_load": 28,
+   "clipped_to_the_backed_up_load_kwh": 5.66,
+   "reserve_breaches": 0
+  },
+  "corrected_same_target": {
+   "limit": "backed-up circuit, earlier target",
+   "hours_with_a_target": 7,
+   "target_kwh": 18.58,
+   "approved_calls": 92,
+   "events": 33,
+   "delivered_kwh": 6.58,
+   "kwh_per_event": 0.199,
+   "events_above_the_backed_up_load": 0,
+   "clipped_to_the_backed_up_load_kwh": 6.58,
+   "reserve_breaches": 0
+  },
+  "current": {
+   "limit": "backed-up circuit, target based on it",
+   "hours_with_a_target": 4,
+   "target_kwh": 6.04,
+   "approved_calls": 63,
+   "events": 25,
+   "delivered_kwh": 5.01,
+   "kwh_per_event": 0.2,
+   "events_above_the_backed_up_load": 0,
+   "clipped_to_the_backed_up_load_kwh": 5.01,
+   "reserve_breaches": 0
+  }
+ },
+ "old_events_clipped_kwh": 5.66,
+ "old_overstatement_factor": 2.68
+}

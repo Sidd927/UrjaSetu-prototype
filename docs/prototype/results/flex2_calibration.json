@@ -1,0 +1,2285 @@
+{
+ "version": "flex2-calibration-1.0",
+ "seeds": [
+  941001,
+  941002,
+  941003,
+  941004,
+  941005,
+  941006,
+  941007,
+  941008,
+  941009,
+  941010,
+  941011,
+  941012,
+  941013,
+  941014,
+  941015,
+  941016,
+  941017,
+  941018,
+  941019,
+  941020,
+  941021,
+  941022,
+  941023,
+  941024,
+  941025,
+  941026,
+  941027,
+  941028,
+  941029,
+  941030
+ ],
+ "validation_seeds": [
+  942001,
+  942002,
+  942003,
+  942004,
+  942005,
+  942006,
+  942007,
+  942008,
+  942009,
+  942010,
+  942011,
+  942012,
+  942013,
+  942014,
+  942015,
+  942016,
+  942017,
+  942018,
+  942019,
+  942020
+ ],
+ "days": 30,
+ "search_space": [
+  [
+   "firm_pu",
+   1.05,
+   1.2,
+   0.004
+  ],
+  [
+   "unavail_sd_pu",
+   0.005,
+   0.04,
+   0.0025
+  ],
+  [
+   "demand_day_sd",
+   0.005,
+   0.04,
+   0.0025
+  ],
+  [
+   "night_firm_offset_pu",
+   -0.08,
+   0.0,
+   0.0025
+  ],
+  [
+   "curtail_trigger_pu",
+   0.0,
+   0.03,
+   0.001
+  ],
+  [
+   "curtail_fraction",
+   0.5,
+   1.0,
+   0.02
+  ],
+  [
+   "surplus_absorb_pu",
+   0.0,
+   0.08,
+   0.002
+  ],
+  [
+   "solar_clear_mean",
+   0.5,
+   0.95,
+   0.01
+  ],
+  [
+   "wind_day_sd",
+   0.2,
+   0.8,
+   0.025
+  ]
+ ],
+ "halvings": 2,
+ "max_passes": 60,
+ "weights": {
+  "evening_blocks_short_share": 1.0,
+  "evening_mean_deficit_when_short_pu": 1.0,
+  "evening_worst_deficit_pu": 1.0,
+  "curtailment_days_share": 1.0,
+  "curtailment_events_per_month": 1.0,
+  "curtailed_energy_share": 1.0,
+  "curtailed_energy_nonsolar_share": 1.0,
+  "curtailed_energy_evening_share": 1.0,
+  "solar_curtailment_days_share": 1.0,
+  "solar_mean_pu": 1.0,
+  "wind_mean_pu": 1.0
+ },
+ "scale_floor": 0.01,
+ "tolerance": {
+  "relative": 0.2,
+  "absolute": 0.0
+ },
+ "start_params": {
+  "firm_pu": 1.119,
+  "unavail_sd_pu": 0.015,
+  "demand_day_sd": 0.015,
+  "night_firm_offset_pu": -0.0325,
+  "curtail_trigger_pu": 0.011,
+  "curtail_fraction": 0.89,
+  "surplus_absorb_pu": 0.032,
+  "solar_clear_mean": 0.8,
+  "wind_day_sd": 0.45
+ },
+ "selected_params": {
+  "firm_pu": 1.119,
+  "unavail_sd_pu": 0.010625,
+  "demand_day_sd": 0.015,
+  "night_firm_offset_pu": -0.03375,
+  "curtail_trigger_pu": 0.0115,
+  "curtail_fraction": 1.0,
+  "surplus_absorb_pu": 0.028,
+  "solar_clear_mean": 0.8,
+  "wind_day_sd": 0.3375
+ },
+ "start_objective": 0.03314010318639233,
+ "selected_objective": 0.0028904407762261075,
+ "evaluations": 196,
+ "passes": 12,
+ "fit_check_calibration_seeds": {
+  "rows": {
+   "evening_blocks_short_share": {
+    "target": 0.64,
+    "simulated_mean": 0.6405555555555555,
+    "abs_error": 0.0005555555555555314,
+    "tolerance": 0.128,
+    "within_tolerance": true,
+    "source": "Table 3.8: MSEDCL short in 64% of 18:00-20:00 blocks"
+   },
+   "evening_mean_deficit_when_short_pu": {
+    "target": 0.024571986161625124,
+    "simulated_mean": 0.025007757253125727,
+    "abs_error": 0.0004357710915006037,
+    "tolerance": 0.004914397232325025,
+    "within_tolerance": true,
+    "source": "Table 3.8: 554 MW average when short"
+   },
+   "evening_worst_deficit_pu": {
+    "target": 0.07296194446908542,
+    "simulated_mean": 0.07305014446411073,
+    "abs_error": 8.819999502530929e-05,
+    "tolerance": 0.014592388893817086,
+    "within_tolerance": true,
+    "source": "Table 3.8: 1,645 MW worst block"
+   },
+   "curtailment_days_share": {
+    "target": 0.5666666666666667,
+    "simulated_mean": 0.5611111111111112,
+    "abs_error": -0.005555555555555425,
+    "tolerance": 0.11333333333333334,
+    "within_tolerance": true,
+    "source": "Table 1.1: load curtailment on 17 of 30 days"
+   },
+   "curtailment_events_per_month": {
+    "target": 29.0,
+    "simulated_mean": 29.566666666666666,
+    "abs_error": 0.5666666666666664,
+    "tolerance": 5.800000000000001,
+    "within_tolerance": true,
+    "source": "Table 1.1: 29 events"
+   },
+   "curtailed_energy_share": {
+    "target": 0.002671594899279246,
+    "simulated_mean": 0.00221839351715503,
+    "abs_error": -0.0004532013821242158,
+    "tolerance": 0.0005343189798558492,
+    "within_tolerance": true,
+    "source": "Table 1.1 / Table 2.2: 43.368 MU of ~16,233 MU"
+   },
+   "curtailed_energy_nonsolar_share": {
+    "target": 0.9976958525345622,
+    "simulated_mean": 1.0,
+    "abs_error": 0.0023041474654378336,
+    "tolerance": 0.19953917050691244,
+    "within_tolerance": true,
+    "source": "Table 3.5 energy column: 26.20 + 17.10 of 43.40 MU"
+   },
+   "curtailed_energy_evening_share": {
+    "target": 0.6036866359447005,
+    "simulated_mean": 0.6005572726837252,
+    "abs_error": -0.0031293632609753486,
+    "tolerance": 0.1207373271889401,
+    "within_tolerance": true,
+    "source": "Table 3.5: evening non-solar 26.20 MU"
+   },
+   "solar_curtailment_days_share": {
+    "target": 0.13333333333333333,
+    "simulated_mean": 0.13333333333333333,
+    "abs_error": 0.0,
+    "tolerance": 0.02666666666666667,
+    "within_tolerance": true,
+    "source": "Table 3.7: solar curtailed on 4 days"
+   },
+   "solar_mean_pu": {
+    "target": 0.04969530042493694,
+    "simulated_mean": 0.049783010586179656,
+    "abs_error": 8.771016124271835e-05,
+    "tolerance": 0.009939060084987388,
+    "within_tolerance": true,
+    "source": "Table 2.5: solar 944 MU in Sep (state mean 26,383 MW)"
+   },
+   "wind_mean_pu": {
+    "target": 0.0362712521109974,
+    "simulated_mean": 0.03636402553651489,
+    "abs_error": 9.277342551748669e-05,
+    "tolerance": 0.0072542504221994805,
+    "within_tolerance": true,
+    "source": "Table 2.5: wind 689 MU in Sep"
+   }
+  },
+  "n_within": 11,
+  "n": 11
+ },
+ "validation": {
+  "objective_selected": 0.045957529329854356,
+  "objective_v1_start": 0.052460906744223344,
+  "fit": {
+   "rows": {
+    "evening_blocks_short_share": {
+     "target": 0.64,
+     "simulated_mean": 0.6695833333333333,
+     "abs_error": 0.029583333333333295,
+     "tolerance": 0.128,
+     "within_tolerance": true,
+     "source": "Table 3.8: MSEDCL short in 64% of 18:00-20:00 blocks"
+    },
+    "evening_mean_deficit_when_short_pu": {
+     "target": 0.024571986161625124,
+     "simulated_mean": 0.02446888336621406,
+     "abs_error": -0.00010310279541106415,
+     "tolerance": 0.004914397232325025,
+     "within_tolerance": true,
+     "source": "Table 3.8: 554 MW average when short"
+    },
+    "evening_worst_deficit_pu": {
+     "target": 0.07296194446908542,
+     "simulated_mean": 0.06933564515047445,
+     "abs_error": -0.0036262993186109704,
+     "tolerance": 0.014592388893817086,
+     "within_tolerance": true,
+     "source": "Table 3.8: 1,645 MW worst block"
+    },
+    "curtailment_days_share": {
+     "target": 0.5666666666666667,
+     "simulated_mean": 0.6133333333333333,
+     "abs_error": 0.046666666666666634,
+     "tolerance": 0.11333333333333334,
+     "within_tolerance": true,
+     "source": "Table 1.1: load curtailment on 17 of 30 days"
+    },
+    "curtailment_events_per_month": {
+     "target": 29.0,
+     "simulated_mean": 32.6,
+     "abs_error": 3.6000000000000014,
+     "tolerance": 5.800000000000001,
+     "within_tolerance": true,
+     "source": "Table 1.1: 29 events"
+    },
+    "curtailed_energy_share": {
+     "target": 0.002671594899279246,
+     "simulated_mean": 0.0022331521061941416,
+     "abs_error": -0.00043844279308510436,
+     "tolerance": 0.0005343189798558492,
+     "within_tolerance": true,
+     "source": "Table 1.1 / Table 2.2: 43.368 MU of ~16,233 MU"
+    },
+    "curtailed_energy_nonsolar_share": {
+     "target": 0.9976958525345622,
+     "simulated_mean": 1.0,
+     "abs_error": 0.0023041474654378336,
+     "tolerance": 0.19953917050691244,
+     "within_tolerance": true,
+     "source": "Table 3.5 energy column: 26.20 + 17.10 of 43.40 MU"
+    },
+    "curtailed_energy_evening_share": {
+     "target": 0.6036866359447005,
+     "simulated_mean": 0.5824971345282717,
+     "abs_error": -0.021189501416428835,
+     "tolerance": 0.1207373271889401,
+     "within_tolerance": true,
+     "source": "Table 3.5: evening non-solar 26.20 MU"
+    },
+    "solar_curtailment_days_share": {
+     "target": 0.13333333333333333,
+     "simulated_mean": 0.15000000000000002,
+     "abs_error": 0.01666666666666669,
+     "tolerance": 0.02666666666666667,
+     "within_tolerance": true,
+     "source": "Table 3.7: solar curtailed on 4 days"
+    },
+    "solar_mean_pu": {
+     "target": 0.04969530042493694,
+     "simulated_mean": 0.050572067134069365,
+     "abs_error": 0.0008767667091324274,
+     "tolerance": 0.009939060084987388,
+     "within_tolerance": true,
+     "source": "Table 2.5: solar 944 MU in Sep (state mean 26,383 MW)"
+    },
+    "wind_mean_pu": {
+     "target": 0.0362712521109974,
+     "simulated_mean": 0.03651423251963067,
+     "abs_error": 0.00024298040863326986,
+     "tolerance": 0.0072542504221994805,
+     "within_tolerance": true,
+     "source": "Table 2.5: wind 689 MU in Sep"
+    }
+   },
+   "n_within": 11,
+   "n": 11
+  }
+ },
+ "log": [
+  {
+   "eval": 0,
+   "params": {
+    "firm_pu": 1.119,
+    "unavail_sd_pu": 0.015,
+    "demand_day_sd": 0.015,
+    "night_firm_offset_pu": -0.0325,
+    "curtail_trigger_pu": 0.011,
+    "curtail_fraction": 0.89,
+    "surplus_absorb_pu": 0.032,
+    "solar_clear_mean": 0.8,
+    "wind_day_sd": 0.45
+   },
+   "objective": 0.03314010318639233,
+   "accepted": true,
+   "note": "start (v1 values)"
+  },
+  {
+   "eval": 1,
+   "pass": 1,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.16012106588999453,
+   "accepted": false
+  },
+  {
+   "eval": 2,
+   "pass": 1,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.04413476983018974,
+   "accepted": false
+  },
+  {
+   "eval": 3,
+   "pass": 1,
+   "param": "unavail_sd_pu",
+   "value": 0.0125,
+   "objective": 0.028741865420604633,
+   "accepted": true
+  },
+  {
+   "eval": 4,
+   "pass": 1,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.030009546799719327,
+   "accepted": false
+  },
+  {
+   "eval": 5,
+   "pass": 1,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.046073750028589426,
+   "accepted": false
+  },
+  {
+   "eval": 6,
+   "pass": 1,
+   "param": "night_firm_offset_pu",
+   "value": -0.035,
+   "objective": 0.0419251703913135,
+   "accepted": false
+  },
+  {
+   "eval": 7,
+   "pass": 1,
+   "param": "night_firm_offset_pu",
+   "value": -0.03,
+   "objective": 0.032811445284324815,
+   "accepted": false
+  },
+  {
+   "eval": 8,
+   "pass": 1,
+   "param": "curtail_trigger_pu",
+   "value": 0.01,
+   "objective": 0.032604519458581366,
+   "accepted": false
+  },
+  {
+   "eval": 9,
+   "pass": 1,
+   "param": "curtail_trigger_pu",
+   "value": 0.012,
+   "objective": 0.027354798203981033,
+   "accepted": true
+  },
+  {
+   "eval": 10,
+   "pass": 1,
+   "param": "curtail_fraction",
+   "value": 0.87,
+   "objective": 0.027849976008844434,
+   "accepted": false
+  },
+  {
+   "eval": 11,
+   "pass": 1,
+   "param": "curtail_fraction",
+   "value": 0.91,
+   "objective": 0.026908241056998246,
+   "accepted": true
+  },
+  {
+   "eval": 12,
+   "pass": 1,
+   "param": "surplus_absorb_pu",
+   "value": 0.03,
+   "objective": 0.020241574390331602,
+   "accepted": true
+  },
+  {
+   "eval": 13,
+   "pass": 1,
+   "param": "solar_clear_mean",
+   "value": 0.79,
+   "objective": 0.0217688078809948,
+   "accepted": false
+  },
+  {
+   "eval": 14,
+   "pass": 1,
+   "param": "solar_clear_mean",
+   "value": 0.81,
+   "objective": 0.021187577509867557,
+   "accepted": false
+  },
+  {
+   "eval": 15,
+   "pass": 1,
+   "param": "wind_day_sd",
+   "value": 0.425,
+   "objective": 0.01727741048346242,
+   "accepted": true
+  },
+  {
+   "eval": 16,
+   "pass": 2,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.10372245709415066,
+   "accepted": false
+  },
+  {
+   "eval": 17,
+   "pass": 2,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.07144338273066124,
+   "accepted": false
+  },
+  {
+   "eval": 18,
+   "pass": 2,
+   "param": "unavail_sd_pu",
+   "value": 0.01,
+   "objective": 0.017110862742683152,
+   "accepted": true
+  },
+  {
+   "eval": 19,
+   "pass": 2,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.020174072147005073,
+   "accepted": false
+  },
+  {
+   "eval": 20,
+   "pass": 2,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.025770745219693504,
+   "accepted": false
+  },
+  {
+   "eval": 21,
+   "pass": 2,
+   "param": "night_firm_offset_pu",
+   "value": -0.035,
+   "objective": 0.016629712968506766,
+   "accepted": true
+  },
+  {
+   "eval": 22,
+   "pass": 2,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.0236285335126167,
+   "accepted": false
+  },
+  {
+   "eval": 23,
+   "pass": 2,
+   "param": "curtail_trigger_pu",
+   "value": 0.013,
+   "objective": 0.017092581519437027,
+   "accepted": false
+  },
+  {
+   "eval": 24,
+   "pass": 2,
+   "param": "curtail_fraction",
+   "value": 0.89,
+   "objective": 0.0171083217232106,
+   "accepted": false
+  },
+  {
+   "eval": 25,
+   "pass": 2,
+   "param": "curtail_fraction",
+   "value": 0.93,
+   "objective": 0.016197908909781886,
+   "accepted": true
+  },
+  {
+   "eval": 26,
+   "pass": 2,
+   "param": "surplus_absorb_pu",
+   "value": 0.028,
+   "objective": 0.014531242243115253,
+   "accepted": true
+  },
+  {
+   "eval": 27,
+   "pass": 2,
+   "param": "solar_clear_mean",
+   "value": 0.79,
+   "objective": 0.012912798679078847,
+   "accepted": true
+  },
+  {
+   "eval": 28,
+   "pass": 2,
+   "param": "wind_day_sd",
+   "value": 0.4,
+   "objective": 0.009268231164465028,
+   "accepted": true
+  },
+  {
+   "eval": 29,
+   "pass": 3,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.11164793665781188,
+   "accepted": false
+  },
+  {
+   "eval": 30,
+   "pass": 3,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.06997565750779071,
+   "accepted": false
+  },
+  {
+   "eval": 31,
+   "pass": 3,
+   "param": "unavail_sd_pu",
+   "value": 0.0075,
+   "objective": 0.00899194047129405,
+   "accepted": true
+  },
+  {
+   "eval": 32,
+   "pass": 3,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.023480076691783695,
+   "accepted": false
+  },
+  {
+   "eval": 33,
+   "pass": 3,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.017765481037977662,
+   "accepted": false
+  },
+  {
+   "eval": 34,
+   "pass": 3,
+   "param": "night_firm_offset_pu",
+   "value": -0.0375,
+   "objective": 0.022769074715778555,
+   "accepted": false
+  },
+  {
+   "eval": 35,
+   "pass": 3,
+   "param": "night_firm_offset_pu",
+   "value": -0.0325,
+   "objective": 0.010707791808384168,
+   "accepted": false
+  },
+  {
+   "eval": 36,
+   "pass": 3,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.011390902304805297,
+   "accepted": false
+  },
+  {
+   "eval": 37,
+   "pass": 3,
+   "param": "curtail_trigger_pu",
+   "value": 0.013,
+   "objective": 0.010173749612887419,
+   "accepted": false
+  },
+  {
+   "eval": 38,
+   "pass": 3,
+   "param": "curtail_fraction",
+   "value": 0.91,
+   "objective": 0.00952834974361923,
+   "accepted": false
+  },
+  {
+   "eval": 39,
+   "pass": 3,
+   "param": "curtail_fraction",
+   "value": 0.95,
+   "objective": 0.008496338201362258,
+   "accepted": true
+  },
+  {
+   "eval": 40,
+   "pass": 3,
+   "param": "surplus_absorb_pu",
+   "value": 0.026,
+   "objective": 0.011829671534695605,
+   "accepted": false
+  },
+  {
+   "eval": 41,
+   "pass": 3,
+   "param": "surplus_absorb_pu",
+   "value": 0.03,
+   "objective": 0.023010227090251127,
+   "accepted": false
+  },
+  {
+   "eval": 42,
+   "pass": 3,
+   "param": "solar_clear_mean",
+   "value": 0.78,
+   "objective": 0.013352685902509778,
+   "accepted": false
+  },
+  {
+   "eval": 43,
+   "pass": 3,
+   "param": "solar_clear_mean",
+   "value": 0.8,
+   "objective": 0.007922684723173815,
+   "accepted": true
+  },
+  {
+   "eval": 44,
+   "pass": 3,
+   "param": "wind_day_sd",
+   "value": 0.375,
+   "objective": 0.006274035342567817,
+   "accepted": true
+  },
+  {
+   "eval": 45,
+   "pass": 4,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.0840883098404991,
+   "accepted": false
+  },
+  {
+   "eval": 46,
+   "pass": 4,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.08422044281465098,
+   "accepted": false
+  },
+  {
+   "eval": 47,
+   "pass": 4,
+   "param": "unavail_sd_pu",
+   "value": 0.005,
+   "objective": 0.006759078944554688,
+   "accepted": false
+  },
+  {
+   "eval": 48,
+   "pass": 4,
+   "param": "unavail_sd_pu",
+   "value": 0.01,
+   "objective": 0.006782862195188918,
+   "accepted": false
+  },
+  {
+   "eval": 49,
+   "pass": 4,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.018390730019012393,
+   "accepted": false
+  },
+  {
+   "eval": 50,
+   "pass": 4,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.014796631846122224,
+   "accepted": false
+  },
+  {
+   "eval": 51,
+   "pass": 4,
+   "param": "night_firm_offset_pu",
+   "value": -0.0375,
+   "objective": 0.019649153127017892,
+   "accepted": false
+  },
+  {
+   "eval": 52,
+   "pass": 4,
+   "param": "night_firm_offset_pu",
+   "value": -0.0325,
+   "objective": 0.010794748749690806,
+   "accepted": false
+  },
+  {
+   "eval": 53,
+   "pass": 4,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.010141467387617804,
+   "accepted": false
+  },
+  {
+   "eval": 54,
+   "pass": 4,
+   "param": "curtail_trigger_pu",
+   "value": 0.013,
+   "objective": 0.008876909861840252,
+   "accepted": false
+  },
+  {
+   "eval": 55,
+   "pass": 4,
+   "param": "curtail_fraction",
+   "value": 0.93,
+   "objective": 0.006805222097522219,
+   "accepted": false
+  },
+  {
+   "eval": 56,
+   "pass": 4,
+   "param": "curtail_fraction",
+   "value": 0.97,
+   "objective": 0.005781567190821313,
+   "accepted": true
+  },
+  {
+   "eval": 57,
+   "pass": 4,
+   "param": "surplus_absorb_pu",
+   "value": 0.026,
+   "objective": 0.01723990052415462,
+   "accepted": false
+  },
+  {
+   "eval": 58,
+   "pass": 4,
+   "param": "surplus_absorb_pu",
+   "value": 0.03,
+   "objective": 0.01911490052415461,
+   "accepted": false
+  },
+  {
+   "eval": 59,
+   "pass": 4,
+   "param": "solar_clear_mean",
+   "value": 0.79,
+   "objective": 0.0073280399171220005,
+   "accepted": false
+  },
+  {
+   "eval": 60,
+   "pass": 4,
+   "param": "solar_clear_mean",
+   "value": 0.81,
+   "objective": 0.006754541338858427,
+   "accepted": false
+  },
+  {
+   "eval": 61,
+   "pass": 4,
+   "param": "wind_day_sd",
+   "value": 0.35,
+   "objective": 0.005726423385337857,
+   "accepted": true
+  },
+  {
+   "eval": 62,
+   "pass": 5,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.08710807720089171,
+   "accepted": false
+  },
+  {
+   "eval": 63,
+   "pass": 5,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.08207916677584293,
+   "accepted": false
+  },
+  {
+   "eval": 64,
+   "pass": 5,
+   "param": "unavail_sd_pu",
+   "value": 0.005,
+   "objective": 0.007708009105840764,
+   "accepted": false
+  },
+  {
+   "eval": 65,
+   "pass": 5,
+   "param": "unavail_sd_pu",
+   "value": 0.01,
+   "objective": 0.0053914609141049105,
+   "accepted": true
+  },
+  {
+   "eval": 66,
+   "pass": 5,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.01448283667110172,
+   "accepted": false
+  },
+  {
+   "eval": 67,
+   "pass": 5,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.0175173378961419,
+   "accepted": false
+  },
+  {
+   "eval": 68,
+   "pass": 5,
+   "param": "night_firm_offset_pu",
+   "value": -0.0375,
+   "objective": 0.02382469218883268,
+   "accepted": false
+  },
+  {
+   "eval": 69,
+   "pass": 5,
+   "param": "night_firm_offset_pu",
+   "value": -0.0325,
+   "objective": 0.008163896427601748,
+   "accepted": false
+  },
+  {
+   "eval": 70,
+   "pass": 5,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.00761483317636247,
+   "accepted": false
+  },
+  {
+   "eval": 71,
+   "pass": 5,
+   "param": "curtail_trigger_pu",
+   "value": 0.013,
+   "objective": 0.0062004470677306115,
+   "accepted": false
+  },
+  {
+   "eval": 72,
+   "pass": 5,
+   "param": "curtail_fraction",
+   "value": 0.95,
+   "objective": 0.005846841531491944,
+   "accepted": false
+  },
+  {
+   "eval": 73,
+   "pass": 5,
+   "param": "curtail_fraction",
+   "value": 0.99,
+   "objective": 0.0049768555241380946,
+   "accepted": true
+  },
+  {
+   "eval": 74,
+   "pass": 5,
+   "param": "surplus_absorb_pu",
+   "value": 0.026,
+   "objective": 0.009143522190804795,
+   "accepted": false
+  },
+  {
+   "eval": 75,
+   "pass": 5,
+   "param": "surplus_absorb_pu",
+   "value": 0.03,
+   "objective": 0.020324077746360313,
+   "accepted": false
+  },
+  {
+   "eval": 76,
+   "pass": 5,
+   "param": "solar_clear_mean",
+   "value": 0.79,
+   "objective": 0.009230825025604036,
+   "accepted": false
+  },
+  {
+   "eval": 77,
+   "pass": 5,
+   "param": "solar_clear_mean",
+   "value": 0.81,
+   "objective": 0.005473062953184291,
+   "accepted": false
+  },
+  {
+   "eval": 78,
+   "pass": 5,
+   "param": "wind_day_sd",
+   "value": 0.325,
+   "objective": 0.005770494460755218,
+   "accepted": false
+  },
+  {
+   "eval": 79,
+   "pass": 5,
+   "param": "wind_day_sd",
+   "value": 0.375,
+   "objective": 0.005970666504574685,
+   "accepted": false
+  },
+  {
+   "eval": 80,
+   "pass": 6,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.09387372416616953,
+   "accepted": false
+  },
+  {
+   "eval": 81,
+   "pass": 6,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.076537742862512,
+   "accepted": false
+  },
+  {
+   "eval": 82,
+   "pass": 6,
+   "param": "unavail_sd_pu",
+   "value": 0.0075,
+   "objective": 0.005241216368535822,
+   "accepted": false
+  },
+  {
+   "eval": 83,
+   "pass": 6,
+   "param": "unavail_sd_pu",
+   "value": 0.0125,
+   "objective": 0.007722601932872095,
+   "accepted": false
+  },
+  {
+   "eval": 84,
+   "pass": 6,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.013948733207269885,
+   "accepted": false
+  },
+  {
+   "eval": 85,
+   "pass": 6,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.017272273723959165,
+   "accepted": false
+  },
+  {
+   "eval": 86,
+   "pass": 6,
+   "param": "night_firm_offset_pu",
+   "value": -0.0375,
+   "objective": 0.023540154462409504,
+   "accepted": false
+  },
+  {
+   "eval": 87,
+   "pass": 6,
+   "param": "night_firm_offset_pu",
+   "value": -0.0325,
+   "objective": 0.007658187053883464,
+   "accepted": false
+  },
+  {
+   "eval": 88,
+   "pass": 6,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.007233291205721248,
+   "accepted": false
+  },
+  {
+   "eval": 89,
+   "pass": 6,
+   "param": "curtail_trigger_pu",
+   "value": 0.013,
+   "objective": 0.005747201073713901,
+   "accepted": false
+  },
+  {
+   "eval": 90,
+   "pass": 6,
+   "param": "curtail_fraction",
+   "value": 0.97,
+   "objective": 0.0053914609141049105,
+   "accepted": false
+  },
+  {
+   "eval": 91,
+   "pass": 6,
+   "param": "curtail_fraction",
+   "value": 1.0,
+   "objective": 0.00478484353943727,
+   "accepted": true
+  },
+  {
+   "eval": 92,
+   "pass": 6,
+   "param": "surplus_absorb_pu",
+   "value": 0.026,
+   "objective": 0.00895151020610397,
+   "accepted": false
+  },
+  {
+   "eval": 93,
+   "pass": 6,
+   "param": "surplus_absorb_pu",
+   "value": 0.03,
+   "objective": 0.020132065761659487,
+   "accepted": false
+  },
+  {
+   "eval": 94,
+   "pass": 6,
+   "param": "solar_clear_mean",
+   "value": 0.79,
+   "objective": 0.009038813040903211,
+   "accepted": false
+  },
+  {
+   "eval": 95,
+   "pass": 6,
+   "param": "solar_clear_mean",
+   "value": 0.81,
+   "objective": 0.005281050968483466,
+   "accepted": false
+  },
+  {
+   "eval": 96,
+   "pass": 6,
+   "param": "wind_day_sd",
+   "value": 0.325,
+   "objective": 0.005560514735271722,
+   "accepted": false
+  },
+  {
+   "eval": 97,
+   "pass": 6,
+   "param": "wind_day_sd",
+   "value": 0.375,
+   "objective": 0.005794043469712632,
+   "accepted": false
+  },
+  {
+   "eval": 98,
+   "pass": 7,
+   "param": "firm_pu",
+   "value": 1.115,
+   "objective": 0.09394245561736729,
+   "accepted": false
+  },
+  {
+   "eval": 99,
+   "pass": 7,
+   "param": "firm_pu",
+   "value": 1.123,
+   "objective": 0.07621776818780863,
+   "accepted": false
+  },
+  {
+   "eval": 100,
+   "pass": 7,
+   "param": "unavail_sd_pu",
+   "value": 0.0075,
+   "objective": 0.005012487563651632,
+   "accepted": false
+  },
+  {
+   "eval": 101,
+   "pass": 7,
+   "param": "unavail_sd_pu",
+   "value": 0.0125,
+   "objective": 0.007583592400492467,
+   "accepted": false
+  },
+  {
+   "eval": 102,
+   "pass": 7,
+   "param": "demand_day_sd",
+   "value": 0.0125,
+   "objective": 0.013694497942562873,
+   "accepted": false
+  },
+  {
+   "eval": 103,
+   "pass": 7,
+   "param": "demand_day_sd",
+   "value": 0.0175,
+   "objective": 0.017168094139889876,
+   "accepted": false
+  },
+  {
+   "eval": 104,
+   "pass": 7,
+   "param": "night_firm_offset_pu",
+   "value": -0.0375,
+   "objective": 0.02341555724318999,
+   "accepted": false
+  },
+  {
+   "eval": 105,
+   "pass": 7,
+   "param": "night_firm_offset_pu",
+   "value": -0.0325,
+   "objective": 0.007418772600315796,
+   "accepted": false
+  },
+  {
+   "eval": 106,
+   "pass": 7,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.007058439861174446,
+   "accepted": false
+  },
+  {
+   "eval": 107,
+   "pass": 7,
+   "param": "curtail_trigger_pu",
+   "value": 0.013,
+   "objective": 0.005535107680328138,
+   "accepted": false
+  },
+  {
+   "eval": 108,
+   "pass": 7,
+   "param": "curtail_fraction",
+   "value": 0.98,
+   "objective": 0.005179061315693974,
+   "accepted": false
+  },
+  {
+   "eval": 109,
+   "pass": 7,
+   "param": "surplus_absorb_pu",
+   "value": 0.026,
+   "objective": 0.00895151020610397,
+   "accepted": false
+  },
+  {
+   "eval": 110,
+   "pass": 7,
+   "param": "surplus_absorb_pu",
+   "value": 0.03,
+   "objective": 0.020132065761659487,
+   "accepted": false
+  },
+  {
+   "eval": 111,
+   "pass": 7,
+   "param": "solar_clear_mean",
+   "value": 0.79,
+   "objective": 0.009038813040903211,
+   "accepted": false
+  },
+  {
+   "eval": 112,
+   "pass": 7,
+   "param": "solar_clear_mean",
+   "value": 0.81,
+   "objective": 0.005281050968483466,
+   "accepted": false
+  },
+  {
+   "eval": 113,
+   "pass": 7,
+   "param": "wind_day_sd",
+   "value": 0.325,
+   "objective": 0.005560514735271722,
+   "accepted": false
+  },
+  {
+   "eval": 114,
+   "pass": 7,
+   "param": "wind_day_sd",
+   "value": 0.375,
+   "objective": 0.005794043469712632,
+   "accepted": false
+  },
+  {
+   "eval": 115,
+   "pass": 8,
+   "param": "firm_pu",
+   "value": 1.117,
+   "objective": 0.030110552717116393,
+   "accepted": false
+  },
+  {
+   "eval": 116,
+   "pass": 8,
+   "param": "firm_pu",
+   "value": 1.121,
+   "objective": 0.018163233437002005,
+   "accepted": false
+  },
+  {
+   "eval": 117,
+   "pass": 8,
+   "param": "unavail_sd_pu",
+   "value": 0.00875,
+   "objective": 0.005361183664280189,
+   "accepted": false
+  },
+  {
+   "eval": 118,
+   "pass": 8,
+   "param": "unavail_sd_pu",
+   "value": 0.01125,
+   "objective": 0.005690774894835077,
+   "accepted": false
+  },
+  {
+   "eval": 119,
+   "pass": 8,
+   "param": "demand_day_sd",
+   "value": 0.01375,
+   "objective": 0.00722115486608402,
+   "accepted": false
+  },
+  {
+   "eval": 120,
+   "pass": 8,
+   "param": "demand_day_sd",
+   "value": 0.01625,
+   "objective": 0.007502880884688192,
+   "accepted": false
+  },
+  {
+   "eval": 121,
+   "pass": 8,
+   "param": "night_firm_offset_pu",
+   "value": -0.03625,
+   "objective": 0.010192917040583463,
+   "accepted": false
+  },
+  {
+   "eval": 122,
+   "pass": 8,
+   "param": "night_firm_offset_pu",
+   "value": -0.03375,
+   "objective": 0.0038199420334615545,
+   "accepted": true
+  },
+  {
+   "eval": 123,
+   "pass": 8,
+   "param": "curtail_trigger_pu",
+   "value": 0.0115,
+   "objective": 0.003488727774472976,
+   "accepted": true
+  },
+  {
+   "eval": 124,
+   "pass": 8,
+   "param": "curtail_fraction",
+   "value": 0.99,
+   "objective": 0.0036985421292592188,
+   "accepted": false
+  },
+  {
+   "eval": 125,
+   "pass": 8,
+   "param": "surplus_absorb_pu",
+   "value": 0.027,
+   "objective": 0.0043220611078063405,
+   "accepted": false
+  },
+  {
+   "eval": 126,
+   "pass": 8,
+   "param": "surplus_absorb_pu",
+   "value": 0.029,
+   "objective": 0.00661372777447295,
+   "accepted": false
+  },
+  {
+   "eval": 127,
+   "pass": 8,
+   "param": "solar_clear_mean",
+   "value": 0.795,
+   "objective": 0.004957717761310464,
+   "accepted": false
+  },
+  {
+   "eval": 128,
+   "pass": 8,
+   "param": "solar_clear_mean",
+   "value": 0.805,
+   "objective": 0.003535330151296084,
+   "accepted": false
+  },
+  {
+   "eval": 129,
+   "pass": 8,
+   "param": "wind_day_sd",
+   "value": 0.3375,
+   "objective": 0.0036726176303520934,
+   "accepted": false
+  },
+  {
+   "eval": 130,
+   "pass": 8,
+   "param": "wind_day_sd",
+   "value": 0.3625,
+   "objective": 0.004163355880601079,
+   "accepted": false
+  },
+  {
+   "eval": 131,
+   "pass": 9,
+   "param": "firm_pu",
+   "value": 1.117,
+   "objective": 0.02530110624506251,
+   "accepted": false
+  },
+  {
+   "eval": 132,
+   "pass": 9,
+   "param": "firm_pu",
+   "value": 1.121,
+   "objective": 0.01988367912903188,
+   "accepted": false
+  },
+  {
+   "eval": 133,
+   "pass": 9,
+   "param": "unavail_sd_pu",
+   "value": 0.00875,
+   "objective": 0.004260957448625358,
+   "accepted": false
+  },
+  {
+   "eval": 134,
+   "pass": 9,
+   "param": "unavail_sd_pu",
+   "value": 0.01125,
+   "objective": 0.004103440575748668,
+   "accepted": false
+  },
+  {
+   "eval": 135,
+   "pass": 9,
+   "param": "demand_day_sd",
+   "value": 0.01375,
+   "objective": 0.006547382255517817,
+   "accepted": false
+  },
+  {
+   "eval": 136,
+   "pass": 9,
+   "param": "demand_day_sd",
+   "value": 0.01625,
+   "objective": 0.006095590352259118,
+   "accepted": false
+  },
+  {
+   "eval": 137,
+   "pass": 9,
+   "param": "night_firm_offset_pu",
+   "value": -0.035,
+   "objective": 0.005585489036433161,
+   "accepted": false
+  },
+  {
+   "eval": 138,
+   "pass": 9,
+   "param": "night_firm_offset_pu",
+   "value": -0.0325,
+   "objective": 0.005018364520331584,
+   "accepted": false
+  },
+  {
+   "eval": 139,
+   "pass": 9,
+   "param": "curtail_trigger_pu",
+   "value": 0.011,
+   "objective": 0.003888203203802396,
+   "accepted": false
+  },
+  {
+   "eval": 140,
+   "pass": 9,
+   "param": "curtail_trigger_pu",
+   "value": 0.012,
+   "objective": 0.0038199420334615545,
+   "accepted": false
+  },
+  {
+   "eval": 141,
+   "pass": 9,
+   "param": "curtail_fraction",
+   "value": 0.99,
+   "objective": 0.0036985421292592188,
+   "accepted": false
+  },
+  {
+   "eval": 142,
+   "pass": 9,
+   "param": "surplus_absorb_pu",
+   "value": 0.027,
+   "objective": 0.0043220611078063405,
+   "accepted": false
+  },
+  {
+   "eval": 143,
+   "pass": 9,
+   "param": "surplus_absorb_pu",
+   "value": 0.029,
+   "objective": 0.00661372777447295,
+   "accepted": false
+  },
+  {
+   "eval": 144,
+   "pass": 9,
+   "param": "solar_clear_mean",
+   "value": 0.795,
+   "objective": 0.004957717761310464,
+   "accepted": false
+  },
+  {
+   "eval": 145,
+   "pass": 9,
+   "param": "solar_clear_mean",
+   "value": 0.805,
+   "objective": 0.003535330151296084,
+   "accepted": false
+  },
+  {
+   "eval": 146,
+   "pass": 9,
+   "param": "wind_day_sd",
+   "value": 0.3375,
+   "objective": 0.0036726176303520934,
+   "accepted": false
+  },
+  {
+   "eval": 147,
+   "pass": 9,
+   "param": "wind_day_sd",
+   "value": 0.3625,
+   "objective": 0.004163355880601079,
+   "accepted": false
+  },
+  {
+   "eval": 148,
+   "pass": 10,
+   "param": "firm_pu",
+   "value": 1.118,
+   "objective": 0.007269457568520501,
+   "accepted": false
+  },
+  {
+   "eval": 149,
+   "pass": 10,
+   "param": "firm_pu",
+   "value": 1.12,
+   "objective": 0.006132893268361207,
+   "accepted": false
+  },
+  {
+   "eval": 150,
+   "pass": 10,
+   "param": "unavail_sd_pu",
+   "value": 0.009375,
+   "objective": 0.004034230967944376,
+   "accepted": false
+  },
+  {
+   "eval": 151,
+   "pass": 10,
+   "param": "unavail_sd_pu",
+   "value": 0.010625,
+   "objective": 0.0031351091451366888,
+   "accepted": true
+  },
+  {
+   "eval": 152,
+   "pass": 10,
+   "param": "demand_day_sd",
+   "value": 0.014375,
+   "objective": 0.0034751710990266354,
+   "accepted": false
+  },
+  {
+   "eval": 153,
+   "pass": 10,
+   "param": "demand_day_sd",
+   "value": 0.015625,
+   "objective": 0.004454094573904591,
+   "accepted": false
+  },
+  {
+   "eval": 154,
+   "pass": 10,
+   "param": "night_firm_offset_pu",
+   "value": -0.034375,
+   "objective": 0.00367697622301706,
+   "accepted": false
+  },
+  {
+   "eval": 155,
+   "pass": 10,
+   "param": "night_firm_offset_pu",
+   "value": -0.033125,
+   "objective": 0.0032853203314942773,
+   "accepted": false
+  },
+  {
+   "eval": 156,
+   "pass": 10,
+   "param": "curtail_trigger_pu",
+   "value": 0.01125,
+   "objective": 0.0033813150920937885,
+   "accepted": false
+  },
+  {
+   "eval": 157,
+   "pass": 10,
+   "param": "curtail_trigger_pu",
+   "value": 0.01175,
+   "objective": 0.003256548746049235,
+   "accepted": false
+  },
+  {
+   "eval": 158,
+   "pass": 10,
+   "param": "curtail_fraction",
+   "value": 0.995,
+   "objective": 0.0032326549811187945,
+   "accepted": false
+  },
+  {
+   "eval": 159,
+   "pass": 10,
+   "param": "surplus_absorb_pu",
+   "value": 0.0275,
+   "objective": 0.0037601091451366967,
+   "accepted": false
+  },
+  {
+   "eval": 160,
+   "pass": 10,
+   "param": "surplus_absorb_pu",
+   "value": 0.0285,
+   "objective": 0.003412886922914463,
+   "accepted": false
+  },
+  {
+   "eval": 161,
+   "pass": 10,
+   "param": "solar_clear_mean",
+   "value": 0.7975,
+   "objective": 0.0032074875676220073,
+   "accepted": false
+  },
+  {
+   "eval": 162,
+   "pass": 10,
+   "param": "solar_clear_mean",
+   "value": 0.8025,
+   "objective": 0.003771520956069148,
+   "accepted": false
+  },
+  {
+   "eval": 163,
+   "pass": 10,
+   "param": "wind_day_sd",
+   "value": 0.34375,
+   "objective": 0.0030637642583431074,
+   "accepted": true
+  },
+  {
+   "eval": 164,
+   "pass": 11,
+   "param": "firm_pu",
+   "value": 1.118,
+   "objective": 0.007762888744059151,
+   "accepted": false
+  },
+  {
+   "eval": 165,
+   "pass": 11,
+   "param": "firm_pu",
+   "value": 1.12,
+   "objective": 0.0065674112575823855,
+   "accepted": false
+  },
+  {
+   "eval": 166,
+   "pass": 11,
+   "param": "unavail_sd_pu",
+   "value": 0.01,
+   "objective": 0.0033741072386377796,
+   "accepted": false
+  },
+  {
+   "eval": 167,
+   "pass": 11,
+   "param": "unavail_sd_pu",
+   "value": 0.01125,
+   "objective": 0.00327917348996201,
+   "accepted": false
+  },
+  {
+   "eval": 168,
+   "pass": 11,
+   "param": "demand_day_sd",
+   "value": 0.014375,
+   "objective": 0.003344210036758248,
+   "accepted": false
+  },
+  {
+   "eval": 169,
+   "pass": 11,
+   "param": "demand_day_sd",
+   "value": 0.015625,
+   "objective": 0.0038639342404834867,
+   "accepted": false
+  },
+  {
+   "eval": 170,
+   "pass": 11,
+   "param": "night_firm_offset_pu",
+   "value": -0.034375,
+   "objective": 0.00369852844557465,
+   "accepted": false
+  },
+  {
+   "eval": 171,
+   "pass": 11,
+   "param": "night_firm_offset_pu",
+   "value": -0.033125,
+   "objective": 0.003163736047517047,
+   "accepted": false
+  },
+  {
+   "eval": 172,
+   "pass": 11,
+   "param": "curtail_trigger_pu",
+   "value": 0.01125,
+   "objective": 0.0032275222405249125,
+   "accepted": false
+  },
+  {
+   "eval": 173,
+   "pass": 11,
+   "param": "curtail_trigger_pu",
+   "value": 0.01175,
+   "objective": 0.003122602971508751,
+   "accepted": false
+  },
+  {
+   "eval": 174,
+   "pass": 11,
+   "param": "curtail_fraction",
+   "value": 0.995,
+   "objective": 0.0031634533835153134,
+   "accepted": false
+  },
+  {
+   "eval": 175,
+   "pass": 11,
+   "param": "surplus_absorb_pu",
+   "value": 0.0275,
+   "objective": 0.0033415420361208887,
+   "accepted": false
+  },
+  {
+   "eval": 176,
+   "pass": 11,
+   "param": "surplus_absorb_pu",
+   "value": 0.0285,
+   "objective": 0.003341542036120875,
+   "accepted": false
+  },
+  {
+   "eval": 177,
+   "pass": 11,
+   "param": "solar_clear_mean",
+   "value": 0.7975,
+   "objective": 0.003135397437236774,
+   "accepted": false
+  },
+  {
+   "eval": 178,
+   "pass": 11,
+   "param": "solar_clear_mean",
+   "value": 0.8025,
+   "objective": 0.0033536983434000202,
+   "accepted": false
+  },
+  {
+   "eval": 179,
+   "pass": 11,
+   "param": "wind_day_sd",
+   "value": 0.3375,
+   "objective": 0.0028904407762261075,
+   "accepted": true
+  },
+  {
+   "eval": 180,
+   "pass": 12,
+   "param": "firm_pu",
+   "value": 1.118,
+   "objective": 0.007257699698714463,
+   "accepted": false
+  },
+  {
+   "eval": 181,
+   "pass": 12,
+   "param": "firm_pu",
+   "value": 1.12,
+   "objective": 0.005840490419334841,
+   "accepted": false
+  },
+  {
+   "eval": 182,
+   "pass": 12,
+   "param": "unavail_sd_pu",
+   "value": 0.01,
+   "objective": 0.0036726176303520934,
+   "accepted": false
+  },
+  {
+   "eval": 183,
+   "pass": 12,
+   "param": "unavail_sd_pu",
+   "value": 0.01125,
+   "objective": 0.0030460332214237154,
+   "accepted": false
+  },
+  {
+   "eval": 184,
+   "pass": 12,
+   "param": "demand_day_sd",
+   "value": 0.014375,
+   "objective": 0.0037824433390242136,
+   "accepted": false
+  },
+  {
+   "eval": 185,
+   "pass": 12,
+   "param": "demand_day_sd",
+   "value": 0.015625,
+   "objective": 0.0036174548256902726,
+   "accepted": false
+  },
+  {
+   "eval": 186,
+   "pass": 12,
+   "param": "night_firm_offset_pu",
+   "value": -0.034375,
+   "objective": 0.003526898668584155,
+   "accepted": false
+  },
+  {
+   "eval": 187,
+   "pass": 12,
+   "param": "night_firm_offset_pu",
+   "value": -0.033125,
+   "objective": 0.0030743291539055946,
+   "accepted": false
+  },
+  {
+   "eval": 188,
+   "pass": 12,
+   "param": "curtail_trigger_pu",
+   "value": 0.01125,
+   "objective": 0.00324211391047722,
+   "accepted": false
+  },
+  {
+   "eval": 189,
+   "pass": 12,
+   "param": "curtail_trigger_pu",
+   "value": 0.01175,
+   "objective": 0.0030363183320186895,
+   "accepted": false
+  },
+  {
+   "eval": 190,
+   "pass": 12,
+   "param": "curtail_fraction",
+   "value": 0.995,
+   "objective": 0.002992208994482356,
+   "accepted": false
+  },
+  {
+   "eval": 191,
+   "pass": 12,
+   "param": "surplus_absorb_pu",
+   "value": 0.0275,
+   "objective": 0.0029598852206705563,
+   "accepted": false
+  },
+  {
+   "eval": 192,
+   "pass": 12,
+   "param": "surplus_absorb_pu",
+   "value": 0.0285,
+   "objective": 0.0040015518873372045,
+   "accepted": false
+  },
+  {
+   "eval": 193,
+   "pass": 12,
+   "param": "solar_clear_mean",
+   "value": 0.7975,
+   "objective": 0.0035167839574343123,
+   "accepted": false
+  },
+  {
+   "eval": 194,
+   "pass": 12,
+   "param": "solar_clear_mean",
+   "value": 0.8025,
+   "objective": 0.0029728862019048575,
+   "accepted": false
+  },
+  {
+   "eval": 195,
+   "pass": 12,
+   "param": "wind_day_sd",
+   "value": 0.33125,
+   "objective": 0.00294633945149381,
+   "accepted": false
+  },
+  {
+   "eval": 196,
+   "pass": 12,
+   "param": "wind_day_sd",
+   "value": 0.34375,
+   "objective": 0.0030637642583431074,
+   "accepted": false
+  }
+ ],
+ "note": "CALIBRATED SYNTHETIC generator: matches MSLDC Sep-2026 monthly summary statistics on average; it does not reproduce the hourly trace. Policy outcomes are never used here.",
+ "message_budget_trigger": {
+  "target_days_per_month": 8.0,
+  "selected_ratio": 3.8,
+  "seeds": [
+   941001,
+   941002,
+   941003,
+   941004,
+   941005,
+   941006,
+   941007,
+   941008,
+   941009,
+   941010,
+   941011,
+   941012,
+   941013,
+   941014,
+   941015,
+   941016,
+   941017,
+   941018,
+   941019,
+   941020,
+   941021,
+   941022,
+   941023,
+   941024,
+   941025,
+   941026,
+   941027,
+   941028,
+   941029,
+   941030
+  ],
+  "grid": [
+   {
+    "ratio": 0.25,
+    "advisory_days_per_month": 21.166666666666668
+   },
+   {
+    "ratio": 0.3,
+    "advisory_days_per_month": 21.066666666666666
+   },
+   {
+    "ratio": 0.35,
+    "advisory_days_per_month": 21.0
+   },
+   {
+    "ratio": 0.4,
+    "advisory_days_per_month": 20.8
+   },
+   {
+    "ratio": 0.45,
+    "advisory_days_per_month": 20.633333333333333
+   },
+   {
+    "ratio": 0.5,
+    "advisory_days_per_month": 20.466666666666665
+   },
+   {
+    "ratio": 0.55,
+    "advisory_days_per_month": 20.333333333333332
+   },
+   {
+    "ratio": 0.6,
+    "advisory_days_per_month": 20.266666666666666
+   },
+   {
+    "ratio": 0.65,
+    "advisory_days_per_month": 20.033333333333335
+   },
+   {
+    "ratio": 0.7,
+    "advisory_days_per_month": 19.733333333333334
+   },
+   {
+    "ratio": 0.75,
+    "advisory_days_per_month": 19.466666666666665
+   },
+   {
+    "ratio": 0.8,
+    "advisory_days_per_month": 19.266666666666666
+   },
+   {
+    "ratio": 0.85,
+    "advisory_days_per_month": 19.133333333333333
+   },
+   {
+    "ratio": 0.9,
+    "advisory_days_per_month": 18.933333333333334
+   },
+   {
+    "ratio": 0.95,
+    "advisory_days_per_month": 18.733333333333334
+   },
+   {
+    "ratio": 1.0,
+    "advisory_days_per_month": 18.633333333333333
+   },
+   {
+    "ratio": 1.05,
+    "advisory_days_per_month": 18.566666666666666
+   },
+   {
+    "ratio": 1.1,
+    "advisory_days_per_month": 18.366666666666667
+   },
+   {
+    "ratio": 1.15,
+    "advisory_days_per_month": 18.166666666666668
+   },
+   {
+    "ratio": 1.2,
+    "advisory_days_per_month": 18.0
+   },
+   {
+    "ratio": 1.25,
+    "advisory_days_per_month": 17.866666666666667
+   },
+   {
+    "ratio": 1.3,
+    "advisory_days_per_month": 17.533333333333335
+   },
+   {
+    "ratio": 1.35,
+    "advisory_days_per_month": 17.333333333333332
+   },
+   {
+    "ratio": 1.4,
+    "advisory_days_per_month": 17.033333333333335
+   },
+   {
+    "ratio": 1.45,
+    "advisory_days_per_month": 16.9
+   },
+   {
+    "ratio": 1.5,
+    "advisory_days_per_month": 16.766666666666666
+   },
+   {
+    "ratio": 1.55,
+    "advisory_days_per_month": 16.633333333333333
+   },
+   {
+    "ratio": 1.6,
+    "advisory_days_per_month": 16.366666666666667
+   },
+   {
+    "ratio": 1.65,
+    "advisory_days_per_month": 16.2
+   },
+   {
+    "ratio": 1.7,
+    "advisory_days_per_month": 15.866666666666667
+   },
+   {
+    "ratio": 1.75,
+    "advisory_days_per_month": 15.6
+   },
+   {
+    "ratio": 1.8,
+    "advisory_days_per_month": 15.433333333333334
+   },
+   {
+    "ratio": 1.85,
+    "advisory_days_per_month": 15.166666666666666
+   },
+   {
+    "ratio": 1.9,
+    "advisory_days_per_month": 14.8
+   },
+   {
+    "ratio": 1.95,
+    "advisory_days_per_month": 14.633333333333333
+   },
+   {
+    "ratio": 2.0,
+    "advisory_days_per_month": 14.333333333333334
+   },
+   {
+    "ratio": 2.05,
+    "advisory_days_per_month": 14.066666666666666
+   },
+   {
+    "ratio": 2.1,
+    "advisory_days_per_month": 13.9
+   },
+   {
+    "ratio": 2.15,
+    "advisory_days_per_month": 13.766666666666667
+   },
+   {
+    "ratio": 2.2,
+    "advisory_days_per_month": 13.5
+   },
+   {
+    "ratio": 2.25,
+    "advisory_days_per_month": 13.333333333333334
+   },
+   {
+    "ratio": 2.3,
+    "advisory_days_per_month": 13.333333333333334
+   },
+   {
+    "ratio": 2.35,
+    "advisory_days_per_month": 13.2
+   },
+   {
+    "ratio": 2.4,
+    "advisory_days_per_month": 12.933333333333334
+   },
+   {
+    "ratio": 2.45,
+    "advisory_days_per_month": 12.666666666666666
+   },
+   {
+    "ratio": 2.5,
+    "advisory_days_per_month": 12.5
+   },
+   {
+    "ratio": 2.55,
+    "advisory_days_per_month": 12.2
+   },
+   {
+    "ratio": 2.6,
+    "advisory_days_per_month": 11.9
+   },
+   {
+    "ratio": 2.65,
+    "advisory_days_per_month": 11.733333333333333
+   },
+   {
+    "ratio": 2.7,
+    "advisory_days_per_month": 11.6
+   },
+   {
+    "ratio": 2.75,
+    "advisory_days_per_month": 11.366666666666667
+   },
+   {
+    "ratio": 2.8,
+    "advisory_days_per_month": 11.2
+   },
+   {
+    "ratio": 2.85,
+    "advisory_days_per_month": 11.0
+   },
+   {
+    "ratio": 2.9,
+    "advisory_days_per_month": 10.833333333333334
+   },
+   {
+    "ratio": 2.95,
+    "advisory_days_per_month": 10.7
+   },
+   {
+    "ratio": 3.0,
+    "advisory_days_per_month": 10.466666666666667
+   },
+   {
+    "ratio": 3.05,
+    "advisory_days_per_month": 10.233333333333333
+   },
+   {
+    "ratio": 3.1,
+    "advisory_days_per_month": 10.033333333333333
+   },
+   {
+    "ratio": 3.15,
+    "advisory_days_per_month": 9.933333333333334
+   },
+   {
+    "ratio": 3.2,
+    "advisory_days_per_month": 9.866666666666667
+   },
+   {
+    "ratio": 3.25,
+    "advisory_days_per_month": 9.666666666666666
+   },
+   {
+    "ratio": 3.3,
+    "advisory_days_per_month": 9.566666666666666
+   },
+   {
+    "ratio": 3.35,
+    "advisory_days_per_month": 9.366666666666667
+   },
+   {
+    "ratio": 3.4,
+    "advisory_days_per_month": 9.3
+   },
+   {
+    "ratio": 3.45,
+    "advisory_days_per_month": 9.133333333333333
+   },
+   {
+    "ratio": 3.5,
+    "advisory_days_per_month": 8.833333333333334
+   },
+   {
+    "ratio": 3.55,
+    "advisory_days_per_month": 8.733333333333333
+   },
+   {
+    "ratio": 3.6,
+    "advisory_days_per_month": 8.5
+   },
+   {
+    "ratio": 3.65,
+    "advisory_days_per_month": 8.4
+   },
+   {
+    "ratio": 3.7,
+    "advisory_days_per_month": 8.233333333333333
+   },
+   {
+    "ratio": 3.75,
+    "advisory_days_per_month": 8.133333333333333
+   },
+   {
+    "ratio": 3.8,
+    "advisory_days_per_month": 7.966666666666667
+   },
+   {
+    "ratio": 3.85,
+    "advisory_days_per_month": 7.8
+   },
+   {
+    "ratio": 3.9,
+    "advisory_days_per_month": 7.566666666666666
+   },
+   {
+    "ratio": 3.95,
+    "advisory_days_per_month": 7.333333333333333
+   },
+   {
+    "ratio": 4.0,
+    "advisory_days_per_month": 6.933333333333334
+   }
+  ],
+  "rule": "smallest grid ratio with mean advisory days per month <= target"
+ },
+ "selected_equals_committed": true,
+ "label": "SIMULATED - synthetic households, calibrated synthetic system context, simulated messages; no real household, SMS/IVR, utility or device was contacted"
+}

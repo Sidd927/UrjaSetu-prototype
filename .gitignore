@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.egg-info/
+build/
+dist/
+
+# Runtime artefacts (regenerate: see RUNNING.md)
+out/
+runs/
+deliverables/
+
+# Real datasets (licensed separately, downloaded by each user; see RUNNING.md)
+data/
+dataverse_files/
+
+# Frontends
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+console/node_modules/
+console/dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor / local tools
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.qa/
+.playwright-mcp/
+web/tsconfig.tsbuildinfo

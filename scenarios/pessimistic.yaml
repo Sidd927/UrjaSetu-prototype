@@ -1,0 +1,5 @@
+description: >-
+  Pessimistic physical case: 40% consent, 30% compliance, 85% reachability, older batteries, 1.3x charger rebound.
+fleet: {participation_rate: 0.4, soh_mean: 0.7}
+devices: {ep1_compliance: 0.3, comm_availability: 0.85}
+faults: {charger_current_multiplier: 1.3}

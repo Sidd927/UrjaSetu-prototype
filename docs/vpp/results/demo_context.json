@@ -1,0 +1,29 @@
+{
+ "label": "SIMULATED on SYNTHETIC homes. Not field data.",
+ "engine": "vpp-1.0",
+ "code_fingerprint": "76019a8d91ed3c69e36622619aeb46cc3f9eccf8343826e96934780ca105c26c",
+ "what": "The scripted 40-home evening, run for the demonstration seed and for 120 other seeds",
+ "others": 120,
+ "others_with_an_event": 52,
+ "demo": {
+  "seed": 2026,
+  "delivered_kwh": 2.1982934711315756,
+  "delivered_share_of_request": 0.8001762708858353,
+  "shortage_cut_kwh": 1.599557980045475,
+  "shortage_covered": 0.2665568746490123
+ },
+ "median": {
+  "delivered_kwh": 0.6943648516723941,
+  "delivered_share_of_request": 0.5302023694263533,
+  "shortage_cut_kwh": 0.2653532589345087,
+  "shortage_covered": 0.10856070628484618
+ },
+ "best_other": {
+  "delivered_kwh": 1.797570466646795,
+  "delivered_share_of_request": 2.687948847839959,
+  "shortage_cut_kwh": 1.1737566966115889,
+  "shortage_covered": 0.7612095531807829
+ },
+ "others_that_deliver_more": 0,
+ "others_made_worse": 0
+}

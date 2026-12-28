@@ -1,0 +1,20 @@
+/* Inspection-priority workbench page (/earlywarning), Phase 5. Builds on flex.css, watchlist.css and the tokens in system.css. */
+.ev-legend { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; gap: var(--s2); max-width: 110ch; }
+.ev-legend li { display: flex; gap: var(--s3); align-items: baseline; flex-wrap: wrap; }
+.ev-legend .tag { min-width: 15ch; justify-content: flex-start; }
+
+/* recommendation proposed / simulated action / authorised action / completed field action */
+.status-ladder { list-style: none; padding: 0; margin: var(--s3) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--s2); }
+.status-ladder li { border: 1px solid var(--rule-2); border-radius: var(--r2); padding: var(--s2) var(--s3); display: grid; gap: 2px; background: var(--panel); }
+.status-ladder li.on { border-color: var(--blue); background: var(--blue-soft); }
+.status-ladder li.none { color: var(--text-2); border-style: dashed; }
+.status-ladder .status-k { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.flextable td.kind-ours { font-weight: 600; }
+.flextable td.kind-hist { color: var(--text); }
+.flextable td.kind-ctl, .flextable td.kind-oracle { color: var(--text-2); }
+
+/* Gate descriptions sit beside their chip and wrap within their own column */
+.gateblock .hyps li > .small { flex: 1 1 20rem; }
+/* Erratum E2's declared reading of S-5, under its description; it explains the verdict and never changes it */
+.hyps .e2-note { display: block; margin-top: 2px; color: var(--text-2); }
