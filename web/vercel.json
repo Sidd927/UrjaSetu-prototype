@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://urjasetu-backend-h402.onrender.com/api/$1"
+    },
+    {
+      "source": "/console",
+      "destination": "https://urjasetu-backend-h402.onrender.com/console/"
+    },
+    {
+      "source": "/console/(.*)",
+      "destination": "https://urjasetu-backend-h402.onrender.com/console/$1"
+    },
+    {
+      "source": "/((?!api(?:/|$)|console(?:/|$)).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
